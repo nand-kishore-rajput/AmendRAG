@@ -2,7 +2,7 @@
 
 This is the literature for the master's thesis on scope-aware reconstruction of amended requirements. It has 80 papers in 20 themes, numbered 01 to 80 in theme order.
 
-Each paper has a folder named `NN-firstauthor-year-shortname`, where the year is the year used in the citation. The folder holds the paper as a PDF, `entry.md` (the entry below) and `entry.bib` (its BibTeX record). All records are collected in [`references.bib`](references.bib). The "Full text" column links to the source each PDF was downloaded from. The PDFs of 21, 29 and 60 are not in the repository, because they came through a university library subscription whose licence does not allow redistribution; use the link instead.
+Each paper has a folder named `NN-firstauthor-year-shortname`, where the year is the year used in the citation. The folder holds the paper as a PDF, `entry.md` (the entry below) and `entry.bib` (its BibTeX record). All records are collected in [`references.bib`](references.bib). The "Full text" column links to the source each PDF was downloaded from. The PDFs of 21, 29 and 60 are publisher copies obtained through a university library subscription.
 
 Last checked: 2026-12-14.
 
