@@ -309,3 +309,10 @@ tensorboard/
 Thumbs.db
 Desktop.ini
 $RECYCLE.BIN/
+
+# Literature PDFs: kept locally, not in git (size and publisher licences)
+literature/**/*.pdf
+
+# Local agent instructions and docs (not part of the repo)
+/CLAUDE.md
+/docs/
