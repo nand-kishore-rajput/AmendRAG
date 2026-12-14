@@ -310,6 +310,6 @@ Thumbs.db
 Desktop.ini
 $RECYCLE.BIN/
 
-# Local agent instructions and docs (not part of the repo)
+# Local agent instructions (not part of the repo). On macOS, docs/ and Docs/ are the same folder.
 /CLAUDE.md
-/docs/
+/[Dd]ocs/writing-style.md
