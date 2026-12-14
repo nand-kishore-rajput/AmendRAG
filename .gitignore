@@ -310,8 +310,10 @@ Thumbs.db
 Desktop.ini
 $RECYCLE.BIN/
 
-# Literature PDFs: kept locally, not in git (size and publisher licences)
-literature/**/*.pdf
+# Literature PDFs obtained through a university library subscription: licence forbids redistribution
+literature/21-ogawa-2008-japanese-consolidation/*.pdf
+literature/29-athan-2013-legalruleml/*.pdf
+literature/60-strotgen-2013-heideltime/*.pdf
 
 # Local agent instructions and docs (not part of the repo)
 /CLAUDE.md
