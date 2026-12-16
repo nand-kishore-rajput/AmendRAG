@@ -7,7 +7,7 @@
 | Venue | Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing: Industry Track (EMNLP 2024 Industry), pp. 881–893, Miami |
 | Theme | Long-context LLMs vs. RAG |
 | Type | peer-reviewed paper (industry track) |
-| Landing page | <https://aclanthology.org/2024.emnlp-industry.66/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2407.16833> (HTTP 200, latest v2, 17 Oct 2024; comment "Accepted to EMNLP 2024 industry track") |
+| Landing page | <https://aclanthology.org/2024.emnlp-industry.66/>: checked 2026-12-13: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2407.16833> (HTTP 200, latest v2, 17 Oct 2024; comment "Accepted to EMNLP 2024 industry track") |
 | Downloaded from | <https://aclanthology.org/2024.emnlp-industry.66.pdf> |
 | File | `56-li-2024-self-route/self-route.pdf` (13 pages) |
 | Code / data | none found (the paper uses public LongBench and ∞Bench data; no code link in the PDF) |

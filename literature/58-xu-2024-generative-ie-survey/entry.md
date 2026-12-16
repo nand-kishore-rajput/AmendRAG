@@ -7,7 +7,7 @@
 | Venue | Frontiers of Computer Science 18(6), article 186357 (Springer / Higher Education Press), DOI 10.1007/s11704-024-40555-y; also arXiv:2312.17617v3 |
 | Theme | LLM information extraction and structured output |
 | Type | survey |
-| Landing page | <https://arxiv.org/abs/2312.17617>: checked 2026-12-13 with Playwright: HTTP 200, title and ten authors match. Journal page <https://link.springer.com/article/10.1007/s11704-024-40555-y> (HTTP 200): same title and authors, vol. 18, issue 6, article 186357. Crossref lists a CC BY 4.0 licence. |
+| Landing page | <https://arxiv.org/abs/2312.17617>: checked 2026-12-13: HTTP 200, title and ten authors match. Journal page <https://link.springer.com/article/10.1007/s11704-024-40555-y> (HTTP 200): same title and authors, vol. 18, issue 6, article 186357. Crossref lists a CC BY 4.0 licence. |
 | Downloaded from | <https://arxiv.org/pdf/2312.17617v3> |
 | File | `58-xu-2024-generative-ie-survey/generative-ie-survey.pdf` (47 pages) |
 | Code / data | <https://github.com/quqxui/Awesome-LLM4IE-Papers> (opened 2026-12-13): the paper list the survey calls its "LLM4IE repository" (p. 1). No code or data of its own. |

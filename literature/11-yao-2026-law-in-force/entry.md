@@ -7,7 +7,7 @@
 | Venue | Proceedings of IJCNLP-AACL 2026 (15th IJCNLP and 5th AACL), Volume 1: Long Papers, pp. 879–893 |
 | Theme | Benchmarks |
 | Type | peer-reviewed paper (benchmark) |
-| Landing page | <https://aclanthology.org/2026.aacl-long.42/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match; DOI 10.18653/2026.aacl-long.42 (from page metadata) |
+| Landing page | <https://aclanthology.org/2026.aacl-long.42/>: checked 2026-12-13: HTTP 200, title and authors match; DOI 10.18653/2026.aacl-long.42 (from page metadata) |
 | Downloaded from | <https://aclanthology.org/2026.aacl-long.42.pdf> |
 | File | `11-yao-2026-law-in-force/law-in-force.pdf` (15 pages) |
 | Code / data | none found. App. A (p. 12) describes "released QA records" and an 805-row `amendment_pairs.csv`, but neither the paper nor the Anthology page gives a link, and a web search found no repository (2026-12-13). The source (eCFR/GovInfo) is public-domain US federal text. The paper itself is CC BY 4.0 (Anthology). |

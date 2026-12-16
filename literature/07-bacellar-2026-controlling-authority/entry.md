@@ -7,7 +7,7 @@
 | Venue | preprint (arXiv), v3, 28 Apr 2026 |
 | Theme | Version- and time-aware RAG |
 | Type | preprint (theory + benchmarks) |
-| Landing page | <https://arxiv.org/abs/2604.14488>: checked 2026-12-13 with Playwright: HTTP 200, title and author match |
+| Landing page | <https://arxiv.org/abs/2604.14488>: checked 2026-12-13: HTTP 200, title and author match |
 | Downloaded from | <https://arxiv.org/pdf/2604.14488v3> |
 | File | `07-bacellar-2026-controlling-authority/controlling-authority.pdf` (22 pages) |
 | Code / data | <https://github.com/andremir/car-retrieval> (opened 2026-12-13): MIT licence (repo-wide; no separate data licence). Datasets: FinSuperQA (1,000 synthetic SEC-compliance examples), GHSA security advisories (159 pairs), SCOTUS overruling pairs (122 pairs, 244 opinions), FDA drug recalls (500 pairs), plus a scorer and reference implementations. |

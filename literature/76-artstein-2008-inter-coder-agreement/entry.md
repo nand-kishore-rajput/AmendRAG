@@ -7,7 +7,7 @@
 | Venue | Computational Linguistics 34(4), pp. 555–596 (MIT Press) |
 | Theme | Significance, power and annotator agreement |
 | Type | survey (peer-reviewed journal article) |
-| Landing page | <https://aclanthology.org/J08-4004/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Anthology title carries the prefix "Survey Article:". DOI 10.1162/coli.07-034-R2. |
+| Landing page | <https://aclanthology.org/J08-4004/>: checked 2026-12-13: HTTP 200, title and authors match. Anthology title carries the prefix "Survey Article:". DOI 10.1162/coli.07-034-R2. |
 | Downloaded from | <https://aclanthology.org/J08-4004.pdf> |
 | File | `76-artstein-2008-inter-coder-agreement/inter-coder-agreement.pdf` (42 pages) |
 | Code / data | none found |

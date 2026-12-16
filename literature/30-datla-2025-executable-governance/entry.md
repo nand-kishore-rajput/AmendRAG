@@ -7,7 +7,7 @@
 | Venue | preprint (arXiv); accepted to the AAAI-26 AI Governance Workshop (per arXiv comment) |
 | Theme | Models of legal change and time |
 | Type | preprint (workshop paper) |
-| Landing page | <https://arxiv.org/abs/2512.04408>: checked 2026-12-13 with Playwright: HTTP 200, title and all six authors match. Only v1 exists (submitted 4 Dec 2025). arXiv comment: "Accepted to AAAI-26 AI Governance Workshop (in-person presentation); 10 pages, 5 figures" (read with WebFetch). |
+| Landing page | <https://arxiv.org/abs/2512.04408>: checked 2026-12-13: HTTP 200, title and all six authors match. Only v1 exists (submitted 4 Dec 2025). arXiv comment: "Accepted to AAAI-26 AI Governance Workshop (in-person presentation); 10 pages, 5 figures" (read with WebFetch). |
 | Downloaded from | <https://arxiv.org/pdf/2512.04408v1> |
 | File | `30-datla-2025-executable-governance/executable-governance.pdf` (7 pages) |
 | Code / data | <https://github.com/gautamvarmadatla/Policy-Tests-P2T-for-operationalizing-AI-governance> (opened 2026-12-14: HTTP 200, public repository with folders such as `Annotator Data`, `agents`, `policy_tests_out`) |

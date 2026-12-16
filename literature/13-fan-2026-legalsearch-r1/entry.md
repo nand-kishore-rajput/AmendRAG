@@ -7,7 +7,7 @@
 | Venue | Proceedings of the Natural Legal Language Processing Workshop 2026 (NLLP, co-located with EMNLP), p. 12, as a one-page abstract. The arXiv comment says "Accepted by EMNLP NLLP 2026". The full paper exists only on arXiv. |
 | Theme | Agentic retrieval |
 | Type | Peer-reviewed workshop abstract + full preprint |
-| Landing page | <https://arxiv.org/abs/2605.25920>: checked 2026-12-13 with Playwright: HTTP 200, title and 11 authors match. Also <https://aclanthology.org/2026.nllp-1.2/>: checked 2026-12-14, HTTP 200, same title and authors, pages 12–12, DOI 10.18653/2026.nllp-1.2 (as printed in the page metadata). |
+| Landing page | <https://arxiv.org/abs/2605.25920>: checked 2026-12-13: HTTP 200, title and 11 authors match. Also <https://aclanthology.org/2026.nllp-1.2/>: checked 2026-12-14, HTTP 200, same title and authors, pages 12–12, DOI 10.18653/2026.nllp-1.2 (as printed in the page metadata). |
 | Downloaded from | <https://arxiv.org/pdf/2605.25920v2> (full paper); <https://aclanthology.org/2026.nllp-1.2.pdf> (1-page abstract in the proceedings) |
 | File | `13-fan-2026-legalsearch-r1/legalsearch-r1.pdf` (18 pages, arXiv v2); `legalsearch-r1-nllp.pdf` (1 page, proceedings abstract) |
 | Code / data | <https://github.com/HKUST-KnowComp/LegalSearch-R1> (loads; "official code and dataset"). The arXiv abstract page links <https://github.com/AlexFanw/LegalSearch-R1>, which redirects there. |

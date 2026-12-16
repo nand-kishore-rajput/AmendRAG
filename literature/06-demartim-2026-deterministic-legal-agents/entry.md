@@ -7,7 +7,7 @@
 | Venue | preprint (arXiv) |
 | Theme | Version- and time-aware RAG / agentic |
 | Type | preprint (specification) |
-| Landing page | <https://arxiv.org/abs/2510.06002>: checked 2026-12-13 with Playwright: HTTP 200, title and author match |
+| Landing page | <https://arxiv.org/abs/2510.06002>: checked 2026-12-13: HTTP 200, title and author match |
 | Downloaded from | <https://arxiv.org/pdf/2510.06002v3> |
 | File | `06-demartim-2026-deterministic-legal-agents/deterministic-legal-agents.pdf` (31 pages) |
 | Code / data | <https://github.com/hmartim/sat-graph-api> (opened 2026-12-13): OpenAPI 3.x specification and docs, MIT licence. No implementation, graph data or evaluation data. arXiv licence CC BY 4.0. |

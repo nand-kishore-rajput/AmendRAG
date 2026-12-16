@@ -7,7 +7,7 @@
 | Venue | New Frontiers in Artificial Intelligence: JSAI 2007 Conference and Workshops, LNCS 4914, pp. 363–376, Springer |
 | Theme | Legal consolidation and German amendment drafting |
 | Type | peer-reviewed paper |
-| Landing page | <https://doi.org/10.1007/978-3-540-78197-4_34>: checked 2026-12-13 with Playwright: HTTP 200, title, all three authors and pages 363–376 match |
+| Landing page | <https://doi.org/10.1007/978-3-540-78197-4_34>: checked 2026-12-13: HTTP 200, title, all three authors and pages 363–376 match |
 | Downloaded from | <https://link.springer.com/content/pdf/10.1007/978-3-540-78197-4_34.pdf>. This is the publisher PDF, fetched 2026-12-14 through the University of Kaiserslautern library subscription. It is not open access. |
 | File | `21-ogawa-2008-japanese-consolidation/japanese-consolidation.pdf` (14 pages, licensed publisher copy) |
 | Code / data | none |

@@ -7,7 +7,7 @@
 | Venue | In O. Etzion, S. Jajodia & S. Sripada (Eds.), *Temporal Databases: Research and Practice*, LNCS 1399, pp. 367–405. Springer |
 | Theme | Temporal data and provenance |
 | Type | book chapter |
-| Landing page | <https://doi.org/10.1007/BFb0053710>: checked 2026-12-13 with Playwright: HTTP 200, title, all 26 authors, book title and pages 367–405 match |
+| Landing page | <https://doi.org/10.1007/BFb0053710>: checked 2026-12-13: HTTP 200, title, all 26 authors, book title and pages 367–405 match |
 | Downloaded from | <https://www2.cs.arizona.edu/~rts/pubs/LNCS1399.pdf> (publication page of co-author Richard T. Snodgrass, University of Arizona) |
 | File | `32-jensen-1998-temporal-glossary/temporal-glossary.pdf` (39 pages, scan of the Springer chapter) |
 | Code / data | none |

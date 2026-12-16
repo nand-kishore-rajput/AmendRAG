@@ -7,7 +7,7 @@
 | Venue | Frontiers in Physics, Vol. 9, Article 658463 (Social Physics section; Research Topic "The Physics of the Law") |
 | Theme | Legal consolidation and German amendment drafting |
 | Type | peer-reviewed paper (journal article, open access, CC BY) |
-| Landing page | <https://doi.org/10.3389/fphy.2021.658463> → <https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2021.658463/full>: checked 2026-12-13 with Playwright: HTTP 200, title, authors, volume 9 and article 658463 match |
+| Landing page | <https://doi.org/10.3389/fphy.2021.658463> → <https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2021.658463/full>: checked 2026-12-13: HTTP 200, title, authors, volume 9 and article 658463 match |
 | Downloaded from | <https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2021.658463/pdf> |
 | File | `24-coupette-2021-measuring-law/measuring-law.pdf` (23 pages) |
 | Code / data | Dataset (preprocessed graphs, US and DE): <https://doi.org/10.5281/zenodo.4660133> (checked via the Zenodo API: open access, licence CC BY-NC-ND 4.0, one 17.7 GB zip). Code: <https://github.com/QuantLaw/Measuring-Law-Over-Time> (public; GitHub reports licence "Other"), release <https://doi.org/10.5281/zenodo.4660191> (CC BY 4.0). Further repositories (legal-data-preprocessing, legal-data-clustering) are listed in the Data Availability Statement (pp. 21–22). |

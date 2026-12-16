@@ -7,7 +7,7 @@
 | Venue | Findings of the Association for Computational Linguistics: ACL 2024, pp. 2318–2335 (Bangkok, August 2024) |
 | Theme | Sparse, dense and hybrid retrieval |
 | Type | peer-reviewed paper |
-| Landing page | <https://arxiv.org/abs/2402.03216>: checked 2026-12-13 with Playwright: HTTP 200, title and all 6 authors match; latest version v5 (12 Dec 2025); no journal reference or comment on arXiv. Venue confirmed on <https://aclanthology.org/2024.findings-acl.137/> (checked 2026-12-13 with Playwright: HTTP 200, same six authors, pages 2318–2335, DOI 10.18653/v1/2024.findings-acl.137; PDF first page: "Findings of the Association for Computational Linguistics: ACL 2024, pages 2318–2335") |
+| Landing page | <https://arxiv.org/abs/2402.03216>: checked 2026-12-13: HTTP 200, title and all 6 authors match; latest version v5 (12 Dec 2025); no journal reference or comment on arXiv. Venue confirmed on <https://aclanthology.org/2024.findings-acl.137/> (checked 2026-12-13: HTTP 200, same six authors, pages 2318–2335, DOI 10.18653/v1/2024.findings-acl.137; PDF first page: "Findings of the Association for Computational Linguistics: ACL 2024, pages 2318–2335") |
 | Downloaded from | <https://arxiv.org/pdf/2402.03216v5> (main file); <https://aclanthology.org/2024.findings-acl.137.pdf> (published version) |
 | File | `45-chen-2024-bge-m3/bge-m3.pdf` (18 pages, arXiv v5) and `45-chen-2024-bge-m3/bge-m3-findings-acl2024.pdf` (18 pages, Findings version). A word-level diff shows the two differ only in headers, page numbers and a few reference fixes. Page numbers below are Findings pages |
 | Code / data | <https://github.com/FlagOpen/FlagEmbedding> (named in the paper; HTTP 200 on 2026-12-13); model <https://huggingface.co/BAAI/bge-m3> (HTTP 200 on 2026-12-13) |

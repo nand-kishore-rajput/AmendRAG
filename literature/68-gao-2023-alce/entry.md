@@ -7,7 +7,7 @@
 | Venue | Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing (EMNLP 2023), pp. 6465–6488; preprint arXiv:2305.14627 (v2, 31 Oct 2023) |
 | Theme | Attribution evaluation and LLM-as-judge |
 | Type | peer-reviewed paper / benchmark |
-| Landing page | <https://aclanthology.org/2023.emnlp-main.398/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. DOI 10.18653/v1/2023.emnlp-main.398. arXiv page <https://arxiv.org/abs/2305.14627> also HTTP 200. |
+| Landing page | <https://aclanthology.org/2023.emnlp-main.398/>: checked 2026-12-13: HTTP 200, title and authors match. DOI 10.18653/v1/2023.emnlp-main.398. arXiv page <https://arxiv.org/abs/2305.14627> also HTTP 200. |
 | Downloaded from | <https://aclanthology.org/2023.emnlp-main.398.pdf> |
 | File | `68-gao-2023-alce/alce.pdf` (24 pages) |
 | Code / data | <https://github.com/princeton-nlp/ALCE> (opened, HTTP 200) |

@@ -7,7 +7,7 @@
 | Venue | International Conference on Learning Representations (ICLR 2025), conference paper |
 | Theme | Temporal QA and temporal reasoning |
 | Type | peer-reviewed paper (benchmark) |
-| Landing page | <https://proceedings.iclr.cc/paper_files/paper/2025/hash/eb7295a8bc613b375726659c2ecd6f14-Abstract-Conference.html>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2406.09170> (HTTP 200, only v1, 13 Jun 2024, no venue comment). OpenReview was not checked: it showed a "Verifying your browser" page |
+| Landing page | <https://proceedings.iclr.cc/paper_files/paper/2025/hash/eb7295a8bc613b375726659c2ecd6f14-Abstract-Conference.html>: checked 2026-12-13: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2406.09170> (HTTP 200, only v1, 13 Jun 2024, no venue comment). OpenReview was not checked: it showed a "Verifying your browser" page |
 | Downloaded from | <https://proceedings.iclr.cc/paper_files/paper/2025/file/eb7295a8bc613b375726659c2ecd6f14-Paper-Conference.pdf> |
 | File | `49-fatemi-2025-test-of-time/test-of-time.pdf` (22 pages) |
 | Code / data | <https://huggingface.co/datasets/baharef/ToT> (opened, HTTP 200) |

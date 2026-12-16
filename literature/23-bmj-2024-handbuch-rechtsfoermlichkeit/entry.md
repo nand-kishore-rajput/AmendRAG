@@ -7,7 +7,7 @@
 | Venue | Published in the Bundesanzeiger as BAnz AT 31.10.2024 B4 (31 October 2024). Issued as recommendations under § 42(4) and § 62(2) GGO (p. 1). |
 | Theme | Legal consolidation and German amendment drafting |
 | Type | standard (official federal drafting guide) |
-| Landing page | <https://www.bmjv.de/SharedDocs/Downloads/DE/Fachpublikationen/HdR_2024.pdf> (official BMJV publication page): checked 2026-12-13 with Playwright: HTTP 200, title "Handbuch der Rechtsförmlichkeit", "4. vollständig überarbeitete Auflage 2024". The HTML edition <https://hdr4.bmj.de/Webs/HDR/DE/Home/home_node.html> also answered HTTP 200 with the same edition. <https://hdr.bmj.de/> refused the connection. |
+| Landing page | <https://www.bmjv.de/SharedDocs/Downloads/DE/Fachpublikationen/HdR_2024.pdf> (official BMJV publication page): checked 2026-12-13: HTTP 200, title "Handbuch der Rechtsförmlichkeit", "4. vollständig überarbeitete Auflage 2024". The HTML edition <https://hdr4.bmj.de/Webs/HDR/DE/Home/home_node.html> also answered HTTP 200 with the same edition. <https://hdr.bmj.de/> refused the connection. |
 | Downloaded from | <https://www.bmjv.de/SharedDocs/Downloads/DE/Fachpublikationen/HdR_2024.pdf?__blob=publicationFile&v=4> |
 | File | `23-bmj-2024-handbuch-rechtsfoermlichkeit/handbuch-rechtsfoermlichkeit.pdf` (412 pages; the Bundesanzeiger print, "Seite n von 412"; printed page numbers equal PDF page numbers) |
 | Code / data | none (the official Bundesanzeiger PDF of the same text also exists: <https://www.bundesanzeiger.de/pub/publication/E65nEInC0DOv7NpXRZh/content/240911001484M001/BAnzAT31102024B400.pdf>, HTTP 200, PDF, not saved) |

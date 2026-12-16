@@ -7,7 +7,7 @@
 | Venue | Proceedings of the 5th International Conference on Artificial Intelligence and Law (ICAIL '95), pp. 297–306, ACM |
 | Theme | Legal consolidation |
 | Type | peer-reviewed paper |
-| Landing page | <https://dl.acm.org/doi/10.1145/222092.222264>: the headless browser was blocked by Cloudflare on 2026-12-13. On 2026-12-14 the interactive Playwright browser opened it: title, sole author and ICAIL '95 match. The proposal's ResearchGate link returns 403 and was not used. |
+| Landing page | <https://dl.acm.org/doi/10.1145/222092.222264>: checked 2026-12-14: title, sole author and ICAIL '95 match. The proposal's ResearchGate link returns 403 and was not used. |
 | Downloaded from | <https://dl.acm.org/doi/pdf/10.1145/222092.222264> (ACM "Free Access"; fetched in the interactive browser) |
 | File | `22-arnoldmoore-1995-amendments/arnold-moore-1995.pdf` (10 pages) |
 | Code / data | none |

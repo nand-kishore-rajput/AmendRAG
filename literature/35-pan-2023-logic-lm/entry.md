@@ -7,7 +7,7 @@
 | Venue | Findings of the Association for Computational Linguistics: EMNLP 2023, pp. 3806–3824 |
 | Theme | Neuro-symbolic methods and rules as code |
 | Type | Peer-reviewed paper |
-| Landing page | <https://aclanthology.org/2023.findings-emnlp.248/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match; DOI 10.18653/v1/2023.findings-emnlp.248. arXiv <https://arxiv.org/abs/2305.12295> (v2, 19 Oct 2023; comment "EMNLP 2023 (Findings, long paper)") also checked. |
+| Landing page | <https://aclanthology.org/2023.findings-emnlp.248/>: checked 2026-12-13: HTTP 200, title and authors match; DOI 10.18653/v1/2023.findings-emnlp.248. arXiv <https://arxiv.org/abs/2305.12295> (v2, 19 Oct 2023; comment "EMNLP 2023 (Findings, long paper)") also checked. |
 | Downloaded from | <https://aclanthology.org/2023.findings-emnlp.248.pdf> |
 | File | `35-pan-2023-logic-lm/logic-lm.pdf` (19 pages) |
 | Code / data | <https://github.com/teacherpeterpan/Logic-LLM> (loads) |

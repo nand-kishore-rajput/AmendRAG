@@ -7,8 +7,8 @@
 | Venue | W3C Recommendation, 30 April 2013 (W3C Provenance Working Group) |
 | Theme | Temporal data and provenance |
 | Type | standard |
-| Landing page | <https://www.w3.org/TR/prov-o/>: checked 2026-12-13 with Playwright: HTTP 200, title "PROV-O: The PROV Ontology", "W3C Recommendation 30 April 2013", editors Lebo, Sahoo and McGuinness match. Dated version: <http://www.w3.org/TR/2013/REC-prov-o-20130430/>. |
-| Downloaded from | <https://www.w3.org/TR/2013/REC-prov-o-20130430/> (rendered to PDF with the helper's `printpdf`; W3C publishes no PDF) |
+| Landing page | <https://www.w3.org/TR/prov-o/>: checked 2026-12-13: HTTP 200, title "PROV-O: The PROV Ontology", "W3C Recommendation 30 April 2013", editors Lebo, Sahoo and McGuinness match. Dated version: <http://www.w3.org/TR/2013/REC-prov-o-20130430/>. |
+| Downloaded from | <https://www.w3.org/TR/2013/REC-prov-o-20130430/> (saved as PDF from the web page; W3C publishes no PDF) |
 | File | `34-lebo-2013-prov-o/prov-o.pdf` (60 pages, A4 print of the HTML) |
 | Code / data | OWL file of the ontology at the namespace <http://www.w3.org/ns/prov#> (listed in the spec, p. 2; not opened) |
 | Cite as | Lebo, T., Sahoo, S., & McGuinness, D. (Eds.). (2013). *PROV-O: The PROV Ontology* (W3C Recommendation, 30 April 2013). World Wide Web Consortium. https://www.w3.org/TR/2013/REC-prov-o-20130430/ |

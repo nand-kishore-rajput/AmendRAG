@@ -7,7 +7,7 @@
 | Venue | ICLR 2024; the PDF header reads "Published as a conference paper at ICLR 2024" |
 | Theme | Agentic retrieval; deciding when to retrieve and when to abstain |
 | Type | Peer-reviewed paper |
-| Landing page | <https://arxiv.org/abs/2310.11511>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match (arXiv v1 only). OpenReview <https://openreview.net/forum?id=hSyW5go0v8> returned a "Verifying your browser" page (BLOCKED for the headless browser). |
+| Landing page | <https://arxiv.org/abs/2310.11511>: checked 2026-12-13: HTTP 200, title and authors match (arXiv v1 only). OpenReview <https://openreview.net/forum?id=hSyW5go0v8> showed a "Verifying your browser" page and could not be checked. |
 | Downloaded from | <https://proceedings.iclr.cc/paper_files/paper/2024/file/25f7be9694d7b32d5cc670927b8091e1-Paper-Conference.pdf> |
 | File | `17-asai-2024-self-rag/self-rag.pdf` (30 pages, ICLR proceedings version) |
 | Code / data | <https://selfrag.github.io/> (project page, loads; links code, 7B and 13B models, data) |

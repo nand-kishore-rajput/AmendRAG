@@ -7,7 +7,7 @@
 | Venue | International Conference on Learning Representations (ICLR 2024), conference paper (spotlight, per arXiv comment) |
 | Theme | Knowledge conflicts and outdated context |
 | Type | peer-reviewed paper |
-| Landing page | <https://proceedings.iclr.cc/paper_files/paper/2024/hash/99261adc8a6356b38bcf999bba9a26dc-Abstract-Conference.html>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2305.13300> (HTTP 200, latest v4, 27 Feb 2024; comment "ICLR 2024 (Spotlight)"). OpenReview (<https://openreview.net/forum?id=auKAUJZMO6>, ID from the code repository's BibTeX) was not checked: it showed a "Verifying your browser" page |
+| Landing page | <https://proceedings.iclr.cc/paper_files/paper/2024/hash/99261adc8a6356b38bcf999bba9a26dc-Abstract-Conference.html>: checked 2026-12-13: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2305.13300> (HTTP 200, latest v4, 27 Feb 2024; comment "ICLR 2024 (Spotlight)"). OpenReview (<https://openreview.net/forum?id=auKAUJZMO6>, ID from the code repository's BibTeX) was not checked: it showed a "Verifying your browser" page |
 | Downloaded from | <https://proceedings.iclr.cc/paper_files/paper/2024/file/99261adc8a6356b38bcf999bba9a26dc-Paper-Conference.pdf> |
 | File | `53-xie-2024-knowledge-conflicts/knowledge-conflicts.pdf` (24 pages) |
 | Code / data | <https://github.com/OSU-NLP-Group/LLM-Knowledge-Conflict> (opened, HTTP 200) |

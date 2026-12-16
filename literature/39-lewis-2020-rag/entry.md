@@ -7,7 +7,7 @@
 | Venue | Advances in Neural Information Processing Systems 33 (NeurIPS 2020), pp. 9459–9474 |
 | Theme | Foundations: LLMs and RAG |
 | Type | peer-reviewed paper |
-| Landing page | <https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html>: checked 2026-12-13 with Playwright: HTTP 200, title and all 12 authors match; volume 33, pages 9459–9474. Also checked <https://arxiv.org/abs/2005.11401> (HTTP 200, latest v4 of 12 Apr 2021, comment "Accepted at NeurIPS 2020") |
+| Landing page | <https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html>: checked 2026-12-13: HTTP 200, title and all 12 authors match; volume 33, pages 9459–9474. Also checked <https://arxiv.org/abs/2005.11401> (HTTP 200, latest v4 of 12 Apr 2021, comment "Accepted at NeurIPS 2020") |
 | Downloaded from | <https://proceedings.neurips.cc/paper_files/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf> |
 | File | `39-lewis-2020-rag/rag.pdf` (16 pages, NeurIPS proceedings version, main paper and references) |
 | Code / data | Code link in the paper (footnote 1, p. 2), <https://github.com/huggingface/transformers/blob/master/examples/rag/>, returns HTTP 404 (checked 2026-12-13); the example has moved out of that path |

@@ -7,7 +7,7 @@
 | Venue | Transactions of the Association for Computational Linguistics, vol. 10, pp. 257–273 (published 3/2022) |
 | Theme | Temporal QA and temporal reasoning |
 | Type | peer-reviewed paper (journal) |
-| Landing page | <https://aclanthology.org/2022.tacl-1.15/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2106.15110> (HTTP 200, latest v2, 23 Apr 2022; comment "Version accepted to TACL"; journal-ref TACL 10, 257–273) |
+| Landing page | <https://aclanthology.org/2022.tacl-1.15/>: checked 2026-12-13: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2106.15110> (HTTP 200, latest v2, 23 Apr 2022; comment "Version accepted to TACL"; journal-ref TACL 10, 257–273) |
 | Downloaded from | <https://aclanthology.org/2022.tacl-1.15.pdf> |
 | File | `48-dhingra-2022-time-aware-lms/time-aware-lms.pdf` (17 pages) |
 | Code / data | TempLAMA: <https://github.com/google-research/language/tree/master/language/templama> (opened, HTTP 200) |

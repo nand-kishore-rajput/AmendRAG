@@ -7,7 +7,7 @@
 | Venue | preprint (arXiv, v2, 15 Oct 2026; no venue in the arXiv record or PDF) |
 | Theme | Benchmarks |
 | Type | benchmark (preprint) |
-| Landing page | <https://arxiv.org/abs/2608.14610>: checked 2026-12-13 with Playwright: HTTP 200, title and all ten authors match |
+| Landing page | <https://arxiv.org/abs/2608.14610>: checked 2026-12-13: HTTP 200, title and all ten authors match |
 | Downloaded from | <https://arxiv.org/pdf/2608.14610v2> |
 | File | `10-huang-2026-tald-bench/tald-bench.pdf` (19 pages) |
 | Code / data | none found. Footnote 1 (p. 1): "Our code and data will be released upon acceptance." The source judgments are public on China Judgments Online (wenshu.court.gov.cn); the authors note official judicial texts are excluded from copyright under Art. 5 of the PRC Copyright Law (p. 9). |

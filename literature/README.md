@@ -20,7 +20,7 @@ Suggested core papers: 01 to 14, 19, 23, 25, 26, 35, 50, 55 and 67.
 
 ## How each paper was checked
 
-1. The landing page was opened in a headless browser (Playwright) to confirm title, authors, year and venue.
+1. The landing page was opened to confirm title, authors, year and venue.
 2. The PDF came from arXiv, the ACL Anthology, conference proceedings, an author or institutional repository, or the publisher. Three papers (21, 29 and 60) are publisher copies obtained through the University of Kaiserslautern library subscription; their entries say so.
 3. The PDF was read. Every claim the thesis proposal makes about a paper was checked against it, and each number in an entry has a page or table reference.
 
@@ -177,7 +177,7 @@ Claims in the proposal that the papers do not support (details in each entry und
 | Venue | Preprint (arXiv); accepted to Findings of EACL 2027 per the arXiv comment |
 | Theme | Version- and time-aware RAG |
 | Type | Preprint (accepted conference paper) |
-| Landing page | <https://arxiv.org/abs/2510.08109>: checked 2026-12-13 with Playwright: HTTP 200, title matches. v2 has five authors, while the proposal cites three (v1). |
+| Landing page | <https://arxiv.org/abs/2510.08109>: checked 2026-12-13: HTTP 200, title matches. v2 has five authors, while the proposal cites three (v1). |
 | Downloaded from | <https://arxiv.org/pdf/2510.08109v2> and <https://arxiv.org/pdf/2510.08109v1> |
 | File | `01-stuhlmann-2026-versionrag/versionrag-v2.pdf` (28 pages); `versionrag-v1.pdf` (25 pages, the version the proposal cites) |
 | Code / data | <https://github.com/jofulab/versionrag> (loads); <https://huggingface.co/VersionRAG> (loads). The legal data is Crown copyright, released under the Open Government Licence v3.0. |
@@ -229,7 +229,7 @@ What this means for the proposal:
 | Venue | Findings of the Association for Computational Linguistics: EMNLP 2026, pp. 8414–8430 (ACL Anthology 2026.findings-emnlp.398); also arXiv:2609.11572v1 |
 | Theme | Version- and time-aware RAG |
 | Type | peer-reviewed paper (with synthetic benchmark) |
-| Landing page | <https://arxiv.org/abs/2609.11572>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Published version: <https://aclanthology.org/2026.findings-emnlp.398/> (HTTP 200, same title and six authors, DOI 10.18653/2026.findings-emnlp.398 as given in the page metadata) |
+| Landing page | <https://arxiv.org/abs/2609.11572>: checked 2026-12-13: HTTP 200, title and authors match. Published version: <https://aclanthology.org/2026.findings-emnlp.398/> (HTTP 200, same title and six authors, DOI 10.18653/2026.findings-emnlp.398 as given in the page metadata) |
 | Downloaded from | <https://arxiv.org/pdf/2609.11572v1> |
 | File | `02-nam-2026-timelyrag/timelyrag.pdf` (17 pages) |
 | Code / data | <https://github.com/kaist-dmlab/TimelyRAG> (opened 2026-12-13): code plus `datasets.zip` and `TimelyQABench_datasets.py`; README lists four domains with 30,000 documents and 3,000 queries each. No LICENSE file in the repo, although the paper's Ethics Statement (p. 10) says resources are released "under a permissive open-source license". Data are Korean and LLM-generated. |
@@ -263,7 +263,7 @@ The paper separates "disjoint-evolving" corpora (independent snapshots) from "ov
 | Venue | ICAIL 2026 (International Conference on Artificial Intelligence and Law, June 8–12, Singapore, ACM), per the PDF running header and the arXiv comment ("Accepted as full paper at ICAIL 2026. Nominated for the Best Paper Award") |
 | Theme | Version- and time-aware RAG |
 | Type | peer-reviewed paper (with benchmark) |
-| Landing page | <https://arxiv.org/abs/2605.23497>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. v1 22 May 2026; v2 25 Sep 2026 |
+| Landing page | <https://arxiv.org/abs/2605.23497>: checked 2026-12-13: HTTP 200, title and authors match. v1 22 May 2026; v2 25 Sep 2026 |
 | Downloaded from | <https://arxiv.org/pdf/2605.23497v2> |
 | File | `03-prior-2026-asking-old-friend/asking-old-friend.pdf` (10 pages) |
 | Code / data | <https://github.com/TUMLegalTech/temporal_bias> (opened 2026-12-13): `qa_set.xlsx` (the 312 QA pairs) and `Prompts/`. No LICENSE file and no licence in the sidebar, so reuse terms are unclear. The README says BauGB rows 19–35 duplicate rows 2–18 and that removing them leaves 295 distinct questions. Statute versions are not included; they come from buzer.de, a private site of unofficial consolidated versions. |
@@ -297,7 +297,7 @@ The paper studies two failure modes in German statutory QA: post-cutoff stalenes
 | Venue | preprint (arXiv). The PDF uses the AAAI template with a "Copyright © 2027, AAAI" line, but neither the PDF nor the arXiv comment ("9 pages, 1 figure, 3 tables") states an acceptance |
 | Theme | Version- and time-aware RAG |
 | Type | preprint (deployed system + benchmark) |
-| Landing page | <https://arxiv.org/abs/2609.18769>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match (v1, 16 Sep 2026) |
+| Landing page | <https://arxiv.org/abs/2609.18769>: checked 2026-12-13: HTTP 200, title and authors match (v1, 16 Sep 2026) |
 | Downloaded from | <https://arxiv.org/pdf/2609.18769v1> |
 | File | `04-wang-2026-deepknown/deepknown.pdf` (9 pages) |
 | Code / data | <https://github.com/ASI2030/normative-qa-benchmark> (opened 2026-12-13): the 460-question Chinese benchmark (`data/questions.json`), the 200-question subset, per-question answers, scores and judge rationales for both systems, and the scripts `make_subset.py` and `reproduce_200.py`. Licence per README: question set and records CC BY 4.0, scripts MIT. The ~73,000-document corpus and the DeepKnown system are not released; DeepKnown is a commercial service (<https://yun.dknowc.cn/wlcb/dknowc-chat/>). |
@@ -331,7 +331,7 @@ The paper describes DeepKnown, a commercial QA system for Chinese normative docu
 | Venue | arXiv preprint (v5, 11 Sep 2025). A 6-page version appears in *Legal Knowledge and Information Systems (JURIX 2025)*, Frontiers in Artificial Intelligence and Applications vol. 416, IOS Press, pp. 282–287, DOI 10.3233/FAIA251598, under a slightly different title: "… A Hierarchical, Temporal, and Deterministic Approach" |
 | Theme | Version- and time-aware RAG |
 | Type | preprint (extended version of a peer-reviewed short paper); conceptual framework |
-| Landing page | <https://arxiv.org/abs/2505.00039>: checked 2026-12-13 with Playwright: HTTP 200, title and author match. JURIX page <https://doi.org/10.3233/FAIA251598> → ebooks.iospress.nl: HTTP 200, title differs ("Hierarchical" instead of "Structural") |
+| Landing page | <https://arxiv.org/abs/2505.00039>: checked 2026-12-13: HTTP 200, title and author match. JURIX page <https://doi.org/10.3233/FAIA251598> → ebooks.iospress.nl: HTTP 200, title differs ("Hierarchical" instead of "Structural") |
 | Downloaded from | <https://arxiv.org/pdf/2505.00039v5> |
 | File | `05-demartim-2025-sat-graph-rag/sat-graph-rag.pdf` (22 pages) |
 | Code / data | None found for this paper; v5 describes only a "conceptual architecture" (arXiv comment). The follow-up API specification is at <https://github.com/hmartim/sat-graph-api> (MIT; see entry 06). arXiv licence CC BY 4.0. |
@@ -364,7 +364,7 @@ SAT-Graph RAG models statutes as a knowledge graph based on LRMoo. Abstract Norm
 | Venue | preprint (arXiv) |
 | Theme | Version- and time-aware RAG / agentic |
 | Type | preprint (specification) |
-| Landing page | <https://arxiv.org/abs/2510.06002>: checked 2026-12-13 with Playwright: HTTP 200, title and author match |
+| Landing page | <https://arxiv.org/abs/2510.06002>: checked 2026-12-13: HTTP 200, title and author match |
 | Downloaded from | <https://arxiv.org/pdf/2510.06002v3> |
 | File | `06-demartim-2026-deterministic-legal-agents/deterministic-legal-agents.pdf` (31 pages) |
 | Code / data | <https://github.com/hmartim/sat-graph-api> (opened 2026-12-13): OpenAPI 3.x specification and docs, MIT licence. No implementation, graph data or evaluation data. arXiv licence CC BY 4.0. |
@@ -397,7 +397,7 @@ The paper specifies the SAT-Graph API, a typed library of read-only primitives t
 | Venue | preprint (arXiv), v3, 28 Apr 2026 |
 | Theme | Version- and time-aware RAG |
 | Type | preprint (theory + benchmarks) |
-| Landing page | <https://arxiv.org/abs/2604.14488>: checked 2026-12-13 with Playwright: HTTP 200, title and author match |
+| Landing page | <https://arxiv.org/abs/2604.14488>: checked 2026-12-13: HTTP 200, title and author match |
 | Downloaded from | <https://arxiv.org/pdf/2604.14488v3> |
 | File | `07-bacellar-2026-controlling-authority/controlling-authority.pdf` (22 pages) |
 | Code / data | <https://github.com/andremir/car-retrieval> (opened 2026-12-13): MIT licence (repo-wide; no separate data licence). Datasets: FinSuperQA (1,000 synthetic SEC-compliance examples), GHSA security advisories (159 pairs), SCOTUS overruling pairs (122 pairs, 244 opinions), FDA drug recalls (500 pairs), plus a scorer and reference implementations. |
@@ -431,7 +431,7 @@ The paper formalises Controlling Authority Retrieval (CAR). In authority-governe
 | Venue | ICML 2026 Workshop on AI for Law (AI4Law), Seoul (per the PDF footer and the arXiv comment) |
 | Theme | Benchmarks: which version applies |
 | Type | benchmark (workshop paper) |
-| Landing page | <https://arxiv.org/abs/2608.09393>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match (v1, 10 Aug 2026) |
+| Landing page | <https://arxiv.org/abs/2608.09393>: checked 2026-12-13: HTTP 200, title and authors match (v1, 10 Aug 2026) |
 | Downloaded from | <https://arxiv.org/pdf/2608.09393v1> |
 | File | `08-cymbler-2026-fiscalqa-pro/fiscalqa-pro.pdf` (13 pages) |
 | Code / data | <https://github.com/rosecymbler/fiscal-fr-bench> (opened 2026-12-13): code MIT (`LICENSE`); data CC BY 4.0 (`LICENSE-DATA`), with Légifrance/Judilibre Etalab 2.0 attribution. It includes the 32,436 article-version corpus (Parquet), 69,208 jurisprudence links, R3 (221 questions), R2 (43) and R4 (209) tracks with nuggets, and all model responses. Not released: the end-to-end Cprod retriever (proprietary encoder, index and code; App. D, p. 12). Released under the name "Fiscal-FR-Bench v0" (p. 5, footnote 3). |
@@ -464,7 +464,7 @@ The paper names "temporal misgrounding": retrieving and citing the currently in-
 | Venue | preprint (arXiv, v3, 25 Aug 2026). The GitHub repo description says "[EACL'27 (Findings)]"; neither the PDF nor the arXiv record states an acceptance |
 | Theme | Benchmarks |
 | Type | benchmark (preprint) |
-| Landing page | <https://arxiv.org/abs/2608.08512>: checked 2026-12-13 with Playwright: HTTP 200, title and all seven authors match |
+| Landing page | <https://arxiv.org/abs/2608.08512>: checked 2026-12-13: HTTP 200, title and all seven authors match |
 | Downloaded from | <https://arxiv.org/pdf/2608.08512v3> |
 | File | `09-sobhani-2026-tide/tide.pdf` (36 pages) |
 | Code / data | <https://github.com/icsetepa44/TIDE> (pipeline code and a "TIDE DATA" folder; MIT licence) and <https://huggingface.co/datasets/mahbubhimel/TIDE> (HTTP 200, gated: users must accept conditions; card says MIT). Licence conflict: the paper (App. A.2.1, p. 13) says the data are released under CC BY-NC-SA 4.0 because the National Board of Revenue's permission covers academic research only. Treat the data as research-only and non-commercial. |
@@ -496,7 +496,7 @@ TIDE frames "version resolution" (finding the version in force on the queried da
 | Venue | preprint (arXiv, v2, 15 Oct 2026; no venue in the arXiv record or PDF) |
 | Theme | Benchmarks |
 | Type | benchmark (preprint) |
-| Landing page | <https://arxiv.org/abs/2608.14610>: checked 2026-12-13 with Playwright: HTTP 200, title and all ten authors match |
+| Landing page | <https://arxiv.org/abs/2608.14610>: checked 2026-12-13: HTTP 200, title and all ten authors match |
 | Downloaded from | <https://arxiv.org/pdf/2608.14610v2> |
 | File | `10-huang-2026-tald-bench/tald-bench.pdf` (19 pages) |
 | Code / data | none found. Footnote 1 (p. 1): "Our code and data will be released upon acceptance." The source judgments are public on China Judgments Online (wenshu.court.gov.cn); the authors note official judicial texts are excluded from copyright under Art. 5 of the PRC Copyright Law (p. 9). |
@@ -528,7 +528,7 @@ The paper defines Temporal Applicable-Law Determination (TALD): given case facts
 | Venue | Proceedings of IJCNLP-AACL 2026 (15th IJCNLP and 5th AACL), Volume 1: Long Papers, pp. 879–893 |
 | Theme | Benchmarks |
 | Type | peer-reviewed paper (benchmark) |
-| Landing page | <https://aclanthology.org/2026.aacl-long.42/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match; DOI 10.18653/2026.aacl-long.42 (from page metadata) |
+| Landing page | <https://aclanthology.org/2026.aacl-long.42/>: checked 2026-12-13: HTTP 200, title and authors match; DOI 10.18653/2026.aacl-long.42 (from page metadata) |
 | Downloaded from | <https://aclanthology.org/2026.aacl-long.42.pdf> |
 | File | `11-yao-2026-law-in-force/law-in-force.pdf` (15 pages) |
 | Code / data | none found. App. A (p. 12) describes "released QA records" and an 805-row `amendment_pairs.csv`, but neither the paper nor the Anthology page gives a link, and a web search found no repository (2026-12-13). The source (eCFR/GovInfo) is public-domain US federal text. The paper itself is CC BY 4.0 (Anthology). |
@@ -560,7 +560,7 @@ The paper defines law-in-force retrieval as retrieving evidence that matches the
 | Venue | Preprint (arXiv); "Submitted to Artificial Intelligence and Law" per the arXiv comment (not yet accepted) |
 | Theme | Benchmarks: which version applies |
 | Type | Preprint (benchmark / test bed) |
-| Landing page | <https://arxiv.org/abs/2611.24055>: checked 2026-12-13 with Playwright: HTTP 200, title and author match. Single author; v1 of 18 Nov 2026 is the only version. |
+| Landing page | <https://arxiv.org/abs/2611.24055>: checked 2026-12-13: HTTP 200, title and author match. Single author; v1 of 18 Nov 2026 is the only version. |
 | Downloaded from | <https://arxiv.org/pdf/2611.24055v1> |
 | File | `12-bae-2026-transitional-provisions/transitional-provisions.pdf` (51 pages) |
 | Code / data | <https://github.com/nepersoned/lextemporis> (loads; code, data, prompts and model responses). The repo title uses an older paper title ("LexTemporis: Grading Executable Legal Rules Against Answer Keys Independent of the Grader's Reading"). |
@@ -605,7 +605,7 @@ How it handles transitional applicability (the question on the list).
 | Venue | Proceedings of the Natural Legal Language Processing Workshop 2026 (NLLP, co-located with EMNLP), p. 12, as a one-page abstract. The arXiv comment says "Accepted by EMNLP NLLP 2026". The full paper exists only on arXiv. |
 | Theme | Agentic retrieval |
 | Type | Peer-reviewed workshop abstract + full preprint |
-| Landing page | <https://arxiv.org/abs/2605.25920>: checked 2026-12-13 with Playwright: HTTP 200, title and 11 authors match. Also <https://aclanthology.org/2026.nllp-1.2/>: checked 2026-12-14, HTTP 200, same title and authors, pages 12–12, DOI 10.18653/2026.nllp-1.2 (as printed in the page metadata). |
+| Landing page | <https://arxiv.org/abs/2605.25920>: checked 2026-12-13: HTTP 200, title and 11 authors match. Also <https://aclanthology.org/2026.nllp-1.2/>: checked 2026-12-14, HTTP 200, same title and authors, pages 12–12, DOI 10.18653/2026.nllp-1.2 (as printed in the page metadata). |
 | Downloaded from | <https://arxiv.org/pdf/2605.25920v2> (full paper); <https://aclanthology.org/2026.nllp-1.2.pdf> (1-page abstract in the proceedings) |
 | File | `13-fan-2026-legalsearch-r1/legalsearch-r1.pdf` (18 pages, arXiv v2); `legalsearch-r1-nllp.pdf` (1 page, proceedings abstract) |
 | Code / data | <https://github.com/HKUST-KnowComp/LegalSearch-R1> (loads; "official code and dataset"). The arXiv abstract page links <https://github.com/AlexFanw/LegalSearch-R1>, which redirects there. |
@@ -642,7 +642,7 @@ The paper argues that legal LLMs and search agents ignore which version of a sta
 | Venue | Preprint (arXiv); no venue given (no arXiv comment) |
 | Theme | Agentic retrieval |
 | Type | Preprint |
-| Landing page | <https://arxiv.org/abs/2610.18611>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. v1 of 13 Oct 2026 is the only version. |
+| Landing page | <https://arxiv.org/abs/2610.18611>: checked 2026-12-13: HTTP 200, title and authors match. v1 of 13 Oct 2026 is the only version. |
 | Downloaded from | <https://arxiv.org/pdf/2610.18611v1> |
 | File | `14-pang-2026-legal-r1/legal-r1.pdf` (21 pages) |
 | Code / data | <https://github.com/killerqueen-wonder/Legal-R1> (loads; "agentic retrieval for legal LLM") |
@@ -677,7 +677,7 @@ The paper treats legal QA as evidence construction: the answer must rest on vali
 | Venue | ICLR 2023 (the PDF header reads "Published as a conference paper at ICLR 2023") |
 | Theme | Agentic retrieval (foundation) |
 | Type | Peer-reviewed paper |
-| Landing page | <https://arxiv.org/abs/2210.03629>: checked 2026-12-13 with Playwright: HTTP 200, title and all seven authors match. The OpenReview forum <https://openreview.net/forum?id=WE_vluYUL-X> returned a "Verifying your browser" page (BLOCKED for the headless browser). |
+| Landing page | <https://arxiv.org/abs/2210.03629>: checked 2026-12-13: HTTP 200, title and all seven authors match. The OpenReview forum <https://openreview.net/forum?id=WE_vluYUL-X> showed a "Verifying your browser" page and could not be checked. |
 | Downloaded from | <https://arxiv.org/pdf/2210.03629v3> |
 | File | `15-yao-2023-react/react.pdf` (33 pages, incl. appendices) |
 | Code / data | <https://react-lm.github.io/> (project page, loads; links code) |
@@ -709,7 +709,7 @@ ReAct prompts an LLM to interleave free-form reasoning ("thoughts") with actions
 | Venue | Proceedings of the 61st Annual Meeting of the ACL (Volume 1: Long Papers), pp. 10014–10037 |
 | Theme | Agentic retrieval (foundation) |
 | Type | Peer-reviewed paper |
-| Landing page | <https://aclanthology.org/2023.acl-long.557/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match; DOI 10.18653/v1/2023.acl-long.557 |
+| Landing page | <https://aclanthology.org/2023.acl-long.557/>: checked 2026-12-13: HTTP 200, title and authors match; DOI 10.18653/v1/2023.acl-long.557 |
 | Downloaded from | <https://aclanthology.org/2023.acl-long.557.pdf> |
 | File | `16-trivedi-2023-ircot/ircot.pdf` (24 pages) |
 | Code / data | <https://github.com/stonybrooknlp/ircot> (loads) |
@@ -739,7 +739,7 @@ Citation (authors, ACL 2023, Anthology ID): confirmed. No issues.
 | Venue | ICLR 2024; the PDF header reads "Published as a conference paper at ICLR 2024" |
 | Theme | Agentic retrieval; deciding when to retrieve and when to abstain |
 | Type | Peer-reviewed paper |
-| Landing page | <https://arxiv.org/abs/2310.11511>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match (arXiv v1 only). OpenReview <https://openreview.net/forum?id=hSyW5go0v8> returned a "Verifying your browser" page (BLOCKED for the headless browser). |
+| Landing page | <https://arxiv.org/abs/2310.11511>: checked 2026-12-13: HTTP 200, title and authors match (arXiv v1 only). OpenReview <https://openreview.net/forum?id=hSyW5go0v8> showed a "Verifying your browser" page and could not be checked. |
 | Downloaded from | <https://proceedings.iclr.cc/paper_files/paper/2024/file/25f7be9694d7b32d5cc670927b8091e1-Paper-Conference.pdf> |
 | File | `17-asai-2024-self-rag/self-rag.pdf` (30 pages, ICLR proceedings version) |
 | Code / data | <https://selfrag.github.io/> (project page, loads; links code, 7B and 13B models, data) |
@@ -771,7 +771,7 @@ Self-RAG trains one LM (Llama2 7B/13B, on 150k instruction–output pairs) to em
 | Venue | Preprint (arXiv); no venue given |
 | Theme | Agentic retrieval (survey) |
 | Type | Survey (preprint) |
-| Landing page | <https://arxiv.org/abs/2501.09136>: checked 2026-12-13 with Playwright: HTTP 200, title and five authors match. Versions: v1 15 Jan 2025, v2 3 Feb 2025, v3 4 Feb 2025, v4 1 Apr 2026 (latest). |
+| Landing page | <https://arxiv.org/abs/2501.09136>: checked 2026-12-13: HTTP 200, title and five authors match. Versions: v1 15 Jan 2025, v2 3 Feb 2025, v3 4 Feb 2025, v4 1 Apr 2026 (latest). |
 | Downloaded from | <https://arxiv.org/pdf/2501.09136v4> |
 | File | `18-singh-2025-agentic-rag-survey/agentic-rag-survey.pdf` (42 pages, v4) |
 | Code / data | <https://github.com/asinghcsu/AgenticRAG-Survey> (loads; reading list) |
@@ -807,7 +807,7 @@ Taxonomy the thesis could use (Table 3, p. 33). Dimensions: agent cardinality (s
 | Venue | Proceedings of the Natural Legal Language Processing Workshop 2025 (NLLP 2025), pp. 396–407, ACL |
 | Theme | Legal consolidation |
 | Type | peer-reviewed paper (workshop) |
-| Landing page | <https://aclanthology.org/2025.nllp-1.29/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match |
+| Landing page | <https://aclanthology.org/2025.nllp-1.29/>: checked 2026-12-13: HTTP 200, title and authors match |
 | Downloaded from | <https://aclanthology.org/2025.nllp-1.29.pdf> |
 | File | `19-prior-2025-consolidation-risks/consolidation-risks.pdf` (12 pages) |
 | Code / data | No code or dataset link in the paper or on the landing page. The raw input is the daily archive <https://github.com/QuantLaw/gesetze-im-internet> (opened 2026-12-13: public, BSD-3-Clause, snapshots kept as git tags, 2,185 tags). The 908-pair benchmark itself was not found online. |
@@ -840,7 +840,7 @@ The paper tests whether an LLM can produce consolidated German federal statutes 
 | Venue | Proceedings of the Natural Legal Language Processing Workshop 2024 (NLLP 2024), pp. 166–175, ACL. Also posted as arXiv:2501.16794v1 (28 Jan 2025). |
 | Theme | Legal consolidation |
 | Type | peer-reviewed paper (workshop) |
-| Landing page | <https://aclanthology.org/2024.nllp-1.13/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match |
+| Landing page | <https://aclanthology.org/2024.nllp-1.13/>: checked 2026-12-13: HTTP 200, title and authors match |
 | Downloaded from | <https://aclanthology.org/2024.nllp-1.13.pdf> |
 | File | `20-etcheverry-2024-consolidation/consolidation.pdf` (10 pages) |
 | Code / data | Dataset: <https://huggingface.co/datasets/DoctrineAI/legal_consolidation> (link taken from the arXiv HTML footnote; checked via the HF API on 2026-12-13: public, not gated, French, licence "ludov.1.0" (presumably Etalab Licence Ouverte; LICENSE file not opened), last modified 2024-03-18). No code found. |
@@ -870,7 +870,7 @@ No proposal claims were given for this item. The citation (authors, title, venue
 | Venue | New Frontiers in Artificial Intelligence: JSAI 2007 Conference and Workshops, LNCS 4914, pp. 363–376, Springer |
 | Theme | Legal consolidation and German amendment drafting |
 | Type | peer-reviewed paper |
-| Landing page | <https://doi.org/10.1007/978-3-540-78197-4_34>: checked 2026-12-13 with Playwright: HTTP 200, title, all three authors and pages 363–376 match |
+| Landing page | <https://doi.org/10.1007/978-3-540-78197-4_34>: checked 2026-12-13: HTTP 200, title, all three authors and pages 363–376 match |
 | Downloaded from | <https://link.springer.com/content/pdf/10.1007/978-3-540-78197-4_34.pdf>. This is the publisher PDF, fetched 2026-12-14 through the University of Kaiserslautern library subscription. It is not open access. |
 | File | `21-ogawa-2008-japanese-consolidation/japanese-consolidation.pdf` (14 pages, licensed publisher copy) |
 | Code / data | none |
@@ -906,7 +906,7 @@ The citation in the proposal is confirmed (LNCS 4914, pp. 363–376). The DOI wa
 | Venue | Proceedings of the 5th International Conference on Artificial Intelligence and Law (ICAIL '95), pp. 297–306, ACM |
 | Theme | Legal consolidation |
 | Type | peer-reviewed paper |
-| Landing page | <https://dl.acm.org/doi/10.1145/222092.222264>: the headless browser was blocked by Cloudflare on 2026-12-13. On 2026-12-14 the interactive Playwright browser opened it: title, sole author and ICAIL '95 match. The proposal's ResearchGate link returns 403 and was not used. |
+| Landing page | <https://dl.acm.org/doi/10.1145/222092.222264>: checked 2026-12-14: title, sole author and ICAIL '95 match. The proposal's ResearchGate link returns 403 and was not used. |
 | Downloaded from | <https://dl.acm.org/doi/pdf/10.1145/222092.222264> (ACM "Free Access"; fetched in the interactive browser) |
 | File | `22-arnoldmoore-1995-amendments/arnold-moore-1995.pdf` (10 pages) |
 | Code / data | none |
@@ -941,7 +941,7 @@ The citation is confirmed on the ACM page and the PDF's first page. The DOI was 
 | Venue | Published in the Bundesanzeiger as BAnz AT 31.10.2024 B4 (31 October 2024). Issued as recommendations under § 42(4) and § 62(2) GGO (p. 1). |
 | Theme | Legal consolidation and German amendment drafting |
 | Type | standard (official federal drafting guide) |
-| Landing page | <https://www.bmjv.de/SharedDocs/Downloads/DE/Fachpublikationen/HdR_2024.pdf> (official BMJV publication page): checked 2026-12-13 with Playwright: HTTP 200, title "Handbuch der Rechtsförmlichkeit", "4. vollständig überarbeitete Auflage 2024". The HTML edition <https://hdr4.bmj.de/Webs/HDR/DE/Home/home_node.html> also answered HTTP 200 with the same edition. <https://hdr.bmj.de/> refused the connection. |
+| Landing page | <https://www.bmjv.de/SharedDocs/Downloads/DE/Fachpublikationen/HdR_2024.pdf> (official BMJV publication page): checked 2026-12-13: HTTP 200, title "Handbuch der Rechtsförmlichkeit", "4. vollständig überarbeitete Auflage 2024". The HTML edition <https://hdr4.bmj.de/Webs/HDR/DE/Home/home_node.html> also answered HTTP 200 with the same edition. <https://hdr.bmj.de/> refused the connection. |
 | Downloaded from | <https://www.bmjv.de/SharedDocs/Downloads/DE/Fachpublikationen/HdR_2024.pdf?__blob=publicationFile&v=4> |
 | File | `23-bmj-2024-handbuch-rechtsfoermlichkeit/handbuch-rechtsfoermlichkeit.pdf` (412 pages; the Bundesanzeiger print, "Seite n von 412"; printed page numbers equal PDF page numbers) |
 | Code / data | none (the official Bundesanzeiger PDF of the same text also exists: <https://www.bundesanzeiger.de/pub/publication/E65nEInC0DOv7NpXRZh/content/240911001484M001/BAnzAT31102024B400.pdf>, HTTP 200, PDF, not saved) |
@@ -990,7 +990,7 @@ The older verbs "aufheben", "voranstellen", "anfügen" and "fassen" were dropped
 | Venue | Frontiers in Physics, Vol. 9, Article 658463 (Social Physics section; Research Topic "The Physics of the Law") |
 | Theme | Legal consolidation and German amendment drafting |
 | Type | peer-reviewed paper (journal article, open access, CC BY) |
-| Landing page | <https://doi.org/10.3389/fphy.2021.658463> → <https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2021.658463/full>: checked 2026-12-13 with Playwright: HTTP 200, title, authors, volume 9 and article 658463 match |
+| Landing page | <https://doi.org/10.3389/fphy.2021.658463> → <https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2021.658463/full>: checked 2026-12-13: HTTP 200, title, authors, volume 9 and article 658463 match |
 | Downloaded from | <https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2021.658463/pdf> |
 | File | `24-coupette-2021-measuring-law/measuring-law.pdf` (23 pages) |
 | Code / data | Dataset (preprocessed graphs, US and DE): <https://doi.org/10.5281/zenodo.4660133> (checked via the Zenodo API: open access, licence CC BY-NC-ND 4.0, one 17.7 GB zip). Code: <https://github.com/QuantLaw/Measuring-Law-Over-Time> (public; GitHub reports licence "Other"), release <https://doi.org/10.5281/zenodo.4660191> (CC BY 4.0). Further repositories (legal-data-preprocessing, legal-data-clustering) are listed in the Data Availability Statement (pp. 21–22). |
@@ -1022,7 +1022,7 @@ Authors, volume (9) and article number (658463) are confirmed against the PDF (p
 | Venue | Legal Knowledge and Information Systems: JURIX 2010 (ed. R. Winkels), Frontiers in Artificial Intelligence and Applications vol. 223, IOS Press, pp. 159–162 (short paper) |
 | Theme | Models of legal change and time |
 | Type | peer-reviewed paper (4-page short paper) |
-| Landing page | <https://doi.org/10.3233/978-1-60750-682-9-159> (resolves to <https://ebooks.iospress.nl/publication/6309>): checked 2026-12-13 with Playwright: HTTP 200, title, authors, pages 159–162 and FAIA vol. 223 match. Not open access at IOS Press (guest access shows the abstract only). |
+| Landing page | <https://doi.org/10.3233/978-1-60750-682-9-159> (resolves to <https://ebooks.iospress.nl/publication/6309>): checked 2026-12-13: HTTP 200, title, authors, pages 159–162 and FAIA vol. 223 match. Not open access at IOS Press (guest access shows the abstract only). |
 | Downloaded from | <http://www.governatori.net/papers/2010/jurix2010dimensions.pdf> (author's copy, linked from <http://www.governatori.net/publications.html>) |
 | File | `25-palmirani-2010-temporal-dimensions/temporal-dimensions.pdf` (4 pages) |
 | Code / data | none found |
@@ -1039,7 +1039,7 @@ The paper extends LKIF-Rules, the rule markup language of the ESTRELLA project, 
 
 ### Checks
 
-Proposal claim "Distinguishes a norm's time in force, its efficacy and its application": confirmed (p. 1, point b; `timeType` values `inforce`, `efficacy`, `application` on p. 2). Citation (authors, year, pages 159–162, IOS Press) confirmed against the IOS Press page. The academia.edu link from the proposal could not be opened: it shows a Cloudflare bot check (BLOCKED, <https://www.academia.edu/73798237/Temporal_Dimensions_in_Rules_Modelling>); a web search listing for that URL shows the same title and abstract, so it very likely points to this paper, but this was not verified on the page itself. The PDF was taken from the second author's website, not from academia.edu. The EUI Cadmus record gives a wrong DOI suffix (…-163); the correct DOI per IOS Press is 10.3233/978-1-60750-682-9-159. The author copy has a JURIX 2010 / IOS Press footer but no page numbers.
+Proposal claim "Distinguishes a norm's time in force, its efficacy and its application": confirmed (p. 1, point b; `timeType` values `inforce`, `efficacy`, `application` on p. 2). Citation (authors, year, pages 159–162, IOS Press) confirmed against the IOS Press page. The academia.edu link from the proposal could not be opened: it shows an access-check page (<https://www.academia.edu/73798237/Temporal_Dimensions_in_Rules_Modelling>); a web search listing for that URL shows the same title and abstract, so it very likely points to this paper, but this was not verified on the page itself. The PDF was taken from the second author's website, not from academia.edu. The EUI Cadmus record gives a wrong DOI suffix (…-163); the correct DOI per IOS Press is 10.3233/978-1-60750-682-9-159. The author copy has a JURIX 2010 / IOS Press footer but no page numbers.
 
 ---
 
@@ -1052,7 +1052,7 @@ Proposal claim "Distinguishes a norm's time in force, its efficacy and its appli
 | Venue | Legal Knowledge and Information Systems: JURIX 2005, the Eighteenth Annual Conference (eds. M.-F. Moens and P. Spyns), Frontiers in Artificial Intelligence and Applications vol. 134, IOS Press, pp. 13–22 |
 | Theme | Models of legal change and time |
 | Type | peer-reviewed paper |
-| Landing page | <https://jurix.nl/pdf/j05-03.pdf>: checked 2026-12-13 with Playwright: HTTP 200, serves the PDF directly (JURIX Foundation site); title and all five authors match. No IOS Press DOI page was found for this volume. Pages 13–22 confirmed from the DBLP table of contents (<https://vldb.org/dblp/db/conf/jurix/jurix2005.html>, via WebFetch) and the first author's publication list (<http://www.governatori.net/publications.html>). |
+| Landing page | <https://jurix.nl/pdf/j05-03.pdf>: checked 2026-12-13: HTTP 200, serves the PDF directly (JURIX Foundation site); title and all five authors match. No IOS Press DOI page was found for this volume. Pages 13–22 confirmed from the DBLP table of contents (<https://vldb.org/dblp/db/conf/jurix/jurix2005.html>, via WebFetch) and the first author's publication list (<http://www.governatori.net/publications.html>). |
 | Downloaded from | <https://jurix.nl/pdf/j05-03.pdf> |
 | File | `26-governatori-2005-norm-modifications/norm-modifications.pdf` (10 pages) |
 | Code / data | none found |
@@ -1082,7 +1082,7 @@ Proposal claim "Splits norm modifications into changes of text, scope and time":
 | Venue | Logic Journal of the IGPL 18(1), pp. 157–194 (Oxford University Press) |
 | Theme | Models of legal change and time |
 | Type | peer-reviewed paper (journal article) |
-| Landing page | <https://doi.org/10.1093/jigpal/jzp075>: checked 2026-12-13 with Playwright: BLOCKED (redirects to academic.oup.com, HTTP 403, Cloudflare "Just a moment…" page), so title and authors could not be confirmed on the publisher page. Volume 18(1), pages 157–194 and the DOI are confirmed by the first author's publication list (<http://www.governatori.net/publications.html>) and by DBLP (journals/igpl/GovernatoriR10, seen in search results; dblp.org itself returned a bot block). |
+| Landing page | <https://doi.org/10.1093/jigpal/jzp075>: checked 2026-12-13: not accessible (redirects to academic.oup.com, HTTP 403), so title and authors could not be confirmed on the publisher page. Volume 18(1), pages 157–194 and the DOI are confirmed by the first author's publication list (<http://www.governatori.net/publications.html>) and by DBLP (journals/igpl/GovernatoriR10, seen in search results; the dblp.org page did not load). |
 | Downloaded from | <http://www.governatori.net/papers/2010/igpl10normchange.pdf> (author's preprint, linked from the author's publication list) |
 | File | `27-governatori-2010-abrogation-annulment/abrogation-annulment.pdf` (41 pages) |
 | Code / data | none found |
@@ -1099,7 +1099,7 @@ The paper asks how to represent two kinds of norm removal in Defeasible Logic: a
 
 ### Checks
 
-The proposal's description ("formalises abrogation vs. annulment") is confirmed. Citation details (authors, Logic Journal of the IGPL 18(1):157–194, 2010, DOI 10.1093/jigpal/jzp075) agree with the author's list and DBLP. The downloaded file is the authors' preprint; its first page states "This is the preprint version of the article … accepted for publication in the Logic Journal of the IGLP [sic] © Oxford University Press, 2010" (p. 1), so its page numbers (1–41) differ from the journal's 157–194. Access: the publisher page is behind a Cloudflare check for automated browsers and is paywalled; use the university library via the DOI for the version of record.
+The proposal's description ("formalises abrogation vs. annulment") is confirmed. Citation details (authors, Logic Journal of the IGPL 18(1):157–194, 2010, DOI 10.1093/jigpal/jzp075) agree with the author's list and DBLP. The downloaded file is the authors' preprint; its first page states "This is the preprint version of the article … accepted for publication in the Logic Journal of the IGLP [sic] © Oxford University Press, 2010" (p. 1), so its page numbers (1–41) differ from the journal's 157–194. Access: the publisher page is paywalled; use the university library via the DOI for the version of record.
 
 ---
 
@@ -1112,7 +1112,7 @@ The proposal's description ("formalises abrogation vs. annulment") is confirmed.
 | Venue | Data & Knowledge Engineering 54(3), pp. 327–354 (Elsevier) |
 | Theme | Models of legal change and time |
 | Type | peer-reviewed paper (journal article) |
-| Landing page | <https://doi.org/10.1016/j.datak.2004.11.002>: checked 2026-12-13 with Playwright: resolves to linkinghub.elsevier.com (HTTP 200), but ScienceDirect served an error page ("There was a problem providing the content you requested"), which blocks automated browsers, so the publisher page could not be read. Title, the three authors, volume 54(3) and the DOI are confirmed by the first author's publication list (<https://www-db.disi.unibo.it/people/fgrandi/papers/pubs.html>) and by DBLP (journals/dke/GrandiMT05, seen in search results; dblp.org returned a bot block). Pages 327–354 come from DBLP; the author's list has a typo ("pp. 327-254"). |
+| Landing page | <https://doi.org/10.1016/j.datak.2004.11.002>: checked 2026-12-13: resolves to linkinghub.elsevier.com (HTTP 200), but ScienceDirect served an error page ("There was a problem providing the content you requested"), so the publisher page could not be read. Title, the three authors, volume 54(3) and the DOI are confirmed by the first author's publication list (<https://www-db.disi.unibo.it/people/fgrandi/papers/pubs.html>) and by DBLP (journals/dke/GrandiMT05, seen in search results; the dblp.org page did not load). Pages 327–354 come from DBLP; the author's list has a typo ("pp. 327-254"). |
 | Downloaded from | <https://www-db.disi.unibo.it/people/fgrandi/papers/DKE-TNorm.pdf> (author's preprint, linked from the author's publication list) |
 | File | `28-grandi-2005-temporal-xml-norms/temporal-xml-norms.pdf` (33 pages) |
 | Code / data | none found |
@@ -1142,7 +1142,7 @@ Authors: the full list is Fabio Grandi, Federica Mandreoli, Paolo Tiberio (three
 | Venue | RuleML 2013 (Theory, Practice, and Applications of Rules on the Web), L. Morgenstern et al. (eds.), LNCS 8035, pp. 13–18, Springer (tutorial paper) |
 | Theme | Models of legal change and time |
 | Type | peer-reviewed paper (6-page tutorial) |
-| Landing page | <https://doi.org/10.1007/978-3-642-39617-5_4> → <https://link.springer.com/chapter/10.1007/978-3-642-39617-5_4>: checked 2026-12-13 with Playwright: HTTP 200, title and all six authors match, pp. 13–18 |
+| Landing page | <https://doi.org/10.1007/978-3-642-39617-5_4> → <https://link.springer.com/chapter/10.1007/978-3-642-39617-5_4>: checked 2026-12-13: HTTP 200, title and all six authors match, pp. 13–18 |
 | Downloaded from | <https://link.springer.com/content/pdf/10.1007/978-3-642-39617-5_4.pdf>. This is the publisher PDF, fetched 2026-12-14 through the University of Kaiserslautern library subscription. It is not open access. |
 | File | `29-athan-2013-legalruleml/legalruleml.pdf` (6 pages, licensed publisher copy) |
 | Code / data | The OASIS LegalRuleML Core Specification is the standard this tutorial introduces (not opened here). |
@@ -1196,7 +1196,7 @@ So it names applicability only to exclude it from those parameters; it does not 
 | Venue | preprint (arXiv); accepted to the AAAI-26 AI Governance Workshop (per arXiv comment) |
 | Theme | Models of legal change and time |
 | Type | preprint (workshop paper) |
-| Landing page | <https://arxiv.org/abs/2512.04408>: checked 2026-12-13 with Playwright: HTTP 200, title and all six authors match. Only v1 exists (submitted 4 Dec 2025). arXiv comment: "Accepted to AAAI-26 AI Governance Workshop (in-person presentation); 10 pages, 5 figures" (read with WebFetch). |
+| Landing page | <https://arxiv.org/abs/2512.04408>: checked 2026-12-13: HTTP 200, title and all six authors match. Only v1 exists (submitted 4 Dec 2025). arXiv comment: "Accepted to AAAI-26 AI Governance Workshop (in-person presentation); 10 pages, 5 figures" (read with WebFetch). |
 | Downloaded from | <https://arxiv.org/pdf/2512.04408v1> |
 | File | `30-datla-2025-executable-governance/executable-governance.pdf` (7 pages) |
 | Code / data | <https://github.com/gautamvarmadatla/Policy-Tests-P2T-for-operationalizing-AI-governance> (opened 2026-12-14: HTTP 200, public repository with folders such as `Annotator Data`, `agents`, `policy_tests_out`) |
@@ -1228,7 +1228,7 @@ Proposal claim "LLM extraction of rules with scope, conditions and exceptions": 
 | Venue | Communications of the ACM 26(11), 832–843 |
 | Theme | Temporal data and provenance |
 | Type | peer-reviewed paper |
-| Landing page | <https://doi.org/10.1145/182.358434>: checked 2026-12-13 with Playwright: HTTP 403, Cloudflare "Just a moment..." bot check on dl.acm.org (BLOCKED). Title, author, volume, issue and pages confirmed through Crossref metadata (api.crossref.org/works/10.1145/182.358434) instead |
+| Landing page | <https://doi.org/10.1145/182.358434>: checked 2026-12-13: HTTP 403 on dl.acm.org. Title, author, volume, issue and pages confirmed through Crossref metadata (api.crossref.org/works/10.1145/182.358434) instead |
 | Downloaded from | <https://dl.acm.org/doi/pdf/10.1145/182.358434> (CACM version, ACM open archive; fetched 2026-12-14 in the interactive browser) and <https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemId=10182&itemFileId=22361> (UR Research, University of Rochester institutional repository; link found through the Semantic Scholar open-access record) |
 | File | `31-allen-1983-temporal-intervals/allen-1983-cacm.pdf` (12 pages, the published CACM article); also `temporal-intervals-tr86.pdf` (45 pages, the author's technical report) |
 | Code / data | none found |
@@ -1245,7 +1245,7 @@ Allen argues that date lines and time instants cannot represent temporal knowled
 
 ### Checks
 
-Citation confirmed against Crossref: single author James F. Allen, CACM 26(11), 832–843, November 1983. The claim "interval relations for validity periods and scopes" fits the paper (thirteen relations, PDF p. 8). Access: the ACM DL landing page and PDF (https://dl.acm.org/doi/pdf/10.1145/182.358434) returned HTTP 403 behind Cloudflare; the ACM DL itself should offer the PDF (pre-2001 ACM backfile) when opened in a normal browser. No PDF is hosted on Allen's own home page (cs.rochester.edu/u/james lists the paper without a link). The saved file is the Rochester technical report TR 86 (revised, October 1983), which says "To appear, Commun. of the ACM, 1984" on PDF p. 2; page numbers in this entry are PDF pages of that report, not CACM pages. The repository record page for the file could not be located (the itemId in the link does not map to a public view page). A third-party copy of the CACM version exists at cse.unl.edu (a course page, not the author's), which was not used.
+Citation confirmed against Crossref: single author James F. Allen, CACM 26(11), 832–843, November 1983. The claim "interval relations for validity periods and scopes" fits the paper (thirteen relations, PDF p. 8). Access: the ACM DL landing page and PDF (https://dl.acm.org/doi/pdf/10.1145/182.358434) returned HTTP 403 on 2026-12-13; the ACM DL normally offers the PDF (pre-2001 ACM backfile). No PDF is hosted on Allen's own home page (cs.rochester.edu/u/james lists the paper without a link). The saved file is the Rochester technical report TR 86 (revised, October 1983), which says "To appear, Commun. of the ACM, 1984" on PDF p. 2; page numbers in this entry are PDF pages of that report, not CACM pages. The repository record page for the file could not be located (the itemId in the link does not map to a public view page). A third-party copy of the CACM version exists at cse.unl.edu (a course page, not the author's), which was not used.
 - Update 2026-12-14: the published CACM PDF was fetched from the ACM DL with the interactive browser and added. Page references in this entry refer to the technical report unless they say otherwise.
 
 ---
@@ -1259,7 +1259,7 @@ Citation confirmed against Crossref: single author James F. Allen, CACM 26(11), 
 | Venue | In O. Etzion, S. Jajodia & S. Sripada (Eds.), *Temporal Databases: Research and Practice*, LNCS 1399, pp. 367–405. Springer |
 | Theme | Temporal data and provenance |
 | Type | book chapter |
-| Landing page | <https://doi.org/10.1007/BFb0053710>: checked 2026-12-13 with Playwright: HTTP 200, title, all 26 authors, book title and pages 367–405 match |
+| Landing page | <https://doi.org/10.1007/BFb0053710>: checked 2026-12-13: HTTP 200, title, all 26 authors, book title and pages 367–405 match |
 | Downloaded from | <https://www2.cs.arizona.edu/~rts/pubs/LNCS1399.pdf> (publication page of co-author Richard T. Snodgrass, University of Arizona) |
 | File | `32-jensen-1998-temporal-glossary/temporal-glossary.pdf` (39 pages, scan of the Springer chapter) |
 | Code / data | none |
@@ -1289,7 +1289,7 @@ Used the glossary itself, not the Snodgrass (1999) book: a legal open copy exist
 | Venue | Database Theory — ICDT 2001 (8th International Conference on Database Theory), LNCS 1973, pp. 316–330. Springer |
 | Theme | Temporal data and provenance |
 | Type | peer-reviewed paper |
-| Landing page | <https://doi.org/10.1007/3-540-44503-X_20>: checked 2026-12-13 with Playwright: HTTP 200 (Springer Nature Link), title, authors, ICDT 2001 and pages 316–330 match. Note: Springer's metadata lists the third author as "Wang-Chiew, Tan" (given and family name swapped) |
+| Landing page | <https://doi.org/10.1007/3-540-44503-X_20>: checked 2026-12-13: HTTP 200 (Springer Nature Link), title, authors, ICDT 2001 and pages 316–330 match. Note: Springer's metadata lists the third author as "Wang-Chiew, Tan" (given and family name swapped) |
 | Downloaded from | <https://homepages.inf.ed.ac.uk/opb/papers/ICDT2001.pdf> (Peter Buneman's own publication list, University of Edinburgh) |
 | File | `33-buneman-2001-why-where-provenance/why-where-provenance.pdf` (15 pages, authors' version with its own page numbers 1–15) |
 | Code / data | none |
@@ -1319,8 +1319,8 @@ Citation confirmed: Buneman, Khanna & Tan, ICDT 2001, LNCS 1973, pp. 316–330, 
 | Venue | W3C Recommendation, 30 April 2013 (W3C Provenance Working Group) |
 | Theme | Temporal data and provenance |
 | Type | standard |
-| Landing page | <https://www.w3.org/TR/prov-o/>: checked 2026-12-13 with Playwright: HTTP 200, title "PROV-O: The PROV Ontology", "W3C Recommendation 30 April 2013", editors Lebo, Sahoo and McGuinness match. Dated version: <http://www.w3.org/TR/2013/REC-prov-o-20130430/>. |
-| Downloaded from | <https://www.w3.org/TR/2013/REC-prov-o-20130430/> (rendered to PDF with the helper's `printpdf`; W3C publishes no PDF) |
+| Landing page | <https://www.w3.org/TR/prov-o/>: checked 2026-12-13: HTTP 200, title "PROV-O: The PROV Ontology", "W3C Recommendation 30 April 2013", editors Lebo, Sahoo and McGuinness match. Dated version: <http://www.w3.org/TR/2013/REC-prov-o-20130430/>. |
+| Downloaded from | <https://www.w3.org/TR/2013/REC-prov-o-20130430/> (saved as PDF from the web page; W3C publishes no PDF) |
 | File | `34-lebo-2013-prov-o/prov-o.pdf` (60 pages, A4 print of the HTML) |
 | Code / data | OWL file of the ontology at the namespace <http://www.w3.org/ns/prov#> (listed in the spec, p. 2; not opened) |
 | Cite as | Lebo, T., Sahoo, S., & McGuinness, D. (Eds.). (2013). *PROV-O: The PROV Ontology* (W3C Recommendation, 30 April 2013). World Wide Web Consortium. https://www.w3.org/TR/2013/REC-prov-o-20130430/ |
@@ -1351,7 +1351,7 @@ Editors confirmed: Timothy Lebo, Satya Sahoo, Deborah McGuinness (spec p. 1). Da
 | Venue | Findings of the Association for Computational Linguistics: EMNLP 2023, pp. 3806–3824 |
 | Theme | Neuro-symbolic methods and rules as code |
 | Type | Peer-reviewed paper |
-| Landing page | <https://aclanthology.org/2023.findings-emnlp.248/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match; DOI 10.18653/v1/2023.findings-emnlp.248. arXiv <https://arxiv.org/abs/2305.12295> (v2, 19 Oct 2023; comment "EMNLP 2023 (Findings, long paper)") also checked. |
+| Landing page | <https://aclanthology.org/2023.findings-emnlp.248/>: checked 2026-12-13: HTTP 200, title and authors match; DOI 10.18653/v1/2023.findings-emnlp.248. arXiv <https://arxiv.org/abs/2305.12295> (v2, 19 Oct 2023; comment "EMNLP 2023 (Findings, long paper)") also checked. |
 | Downloaded from | <https://aclanthology.org/2023.findings-emnlp.248.pdf> |
 | File | `35-pan-2023-logic-lm/logic-lm.pdf` (19 pages) |
 | Code / data | <https://github.com/teacherpeterpan/Logic-LLM> (loads) |
@@ -1381,10 +1381,10 @@ Logic-LM splits logical reasoning into three stages: an LLM *problem formulator*
 |---|---|
 | Authors | Denis Merigoux, Nicolas Chataing, Jonathan Protzenko |
 | Year | 2021 |
-| Venue | Proceedings of the ACM on Programming Languages 5 (ICFP), Article 77, 29 pp. (article number from a search result quoting the HAL record; the ACM page was blocked, see Checks) |
+| Venue | Proceedings of the ACM on Programming Languages 5 (ICFP), Article 77, 29 pp. (article number from a search result quoting the HAL record; the ACM page was not accessible, see Checks) |
 | Theme | Neuro-symbolic methods and rules as code |
 | Type | Peer-reviewed paper (journal-published conference paper) |
-| Landing page | <https://arxiv.org/abs/2103.03198>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match; links DOI 10.1145/3473582. 🚫 BLOCKED: <https://doi.org/10.1145/3473582> → dl.acm.org showed a Cloudflare "Just a moment..." page (HTTP 403). HAL (hal.inria.fr/hal-03159939) and DBLP were blocked by an Anubis bot check. Microsoft Research page <https://www.microsoft.com/en-us/research/publication/catala-a-programming-language-for-the-law/> loads and says "ICFP 2021, July 2021". |
+| Landing page | <https://arxiv.org/abs/2103.03198>: checked 2026-12-13: HTTP 200, title and authors match; links DOI 10.1145/3473582. Not accessible: <https://doi.org/10.1145/3473582> → dl.acm.org (HTTP 403). HAL (hal.inria.fr/hal-03159939) and DBLP did not load. Microsoft Research page <https://www.microsoft.com/en-us/research/publication/catala-a-programming-language-for-the-law/> loads and says "ICFP 2021, July 2021". |
 | Downloaded from | <https://arxiv.org/pdf/2103.03198v2> |
 | File | `36-merigoux-2021-catala/catala.pdf` (29 pages, arXiv v2 of 2 Jul 2021) |
 | Code / data | <https://github.com/CatalaLang/catala> (loads; compiler); artifact <https://doi.org/10.5281/zenodo.4775161> (loads; Zenodo, v1.0.0, 20 May 2021) |
@@ -1408,7 +1408,7 @@ How Catala handles exceptions and legal change over time (the question on the li
 ### Checks
 
 - Citation (authors, 2021, PACMPL 5 ICFP, arXiv:2103.03198): confirmed from the arXiv page (DOI 10.1145/3473582) and the Microsoft Research page (ICFP 2021). Article number 77 (pp. 77:1–29) comes from a web-search result quoting the HAL record; I could not open ACM, HAL or DBLP to confirm it.
-- BLOCKED: <https://doi.org/10.1145/3473582> (ACM DL, Cloudflare). The publisher's open-access PDF (<https://dl.acm.org/doi/pdf/10.1145/3473582>) was also blocked; arXiv v2 (2 Jul 2021) was used instead. arXiv v2 carries no PACMPL header, so page layout and minor wording may differ from the published version.
+- Not accessible: <https://doi.org/10.1145/3473582> (ACM DL, HTTP 403). The publisher's open-access PDF (<https://dl.acm.org/doi/pdf/10.1145/3473582>) was also not accessible; arXiv v2 (2 Jul 2021) was used instead. arXiv v2 carries no PACMPL header, so page layout and minor wording may differ from the published version.
 - "Note how Catala handles exceptions and legal change over time": exceptions confirmed as the core feature; change over time not addressed in this paper (see above).
 
 ---
@@ -1424,7 +1424,7 @@ How Catala handles exceptions and legal change over time (the question on the li
 | Venue | preprint (arXiv), cs.CL |
 | Theme | Temporal memory and knowledge graphs (contrast only) |
 | Type | preprint (industry system paper) |
-| Landing page | <https://arxiv.org/abs/2501.13956>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match; no later version |
+| Landing page | <https://arxiv.org/abs/2501.13956>: checked 2026-12-13: HTTP 200, title and authors match; no later version |
 | Downloaded from | <https://arxiv.org/pdf/2501.13956v1> |
 | File | `37-rasmussen-2025-zep/zep.pdf` (12 pages) |
 | Code / data | Graphiti engine: <https://github.com/getzep/graphiti> (opened 2026-12-13: HTTP 200, Apache-2.0). Zep itself is a commercial service. Benchmarks used: DMR (from MemGPT) and LongMemEval. The paper says its experiment notebooks "will be made publicly available" (p. 5); not checked further. |
@@ -1456,7 +1456,7 @@ Zep is a memory layer for LLM agents built on Graphiti, a temporally aware knowl
 | Venue | Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026), main conference, pp. 23325–23345, ACL |
 | Theme | Temporal memory and knowledge graphs (contrast only) |
 | Type | peer-reviewed paper |
-| Landing page | <https://aclanthology.org/2026.emnlp-main.1014/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match |
+| Landing page | <https://aclanthology.org/2026.emnlp-main.1014/>: checked 2026-12-13: HTTP 200, title and authors match |
 | Downloaded from | <https://aclanthology.org/2026.emnlp-main.1014.pdf> |
 | File | `38-liao-2026-cogmem/cogmem.pdf` (21 pages) |
 | Code / data | Code: <https://github.com/Silent-Rain02/CogMem> (from the abstract; checked via the GitHub API on 2026-12-13: public, MIT, last push 2026-11-16). Benchmarks: LoCoMo and LongMemEval. |
@@ -1492,7 +1492,7 @@ CogMem is a training-free memory architecture for long-term dialogue agents. It 
 | Venue | Advances in Neural Information Processing Systems 33 (NeurIPS 2020), pp. 9459–9474 |
 | Theme | Foundations: LLMs and RAG |
 | Type | peer-reviewed paper |
-| Landing page | <https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html>: checked 2026-12-13 with Playwright: HTTP 200, title and all 12 authors match; volume 33, pages 9459–9474. Also checked <https://arxiv.org/abs/2005.11401> (HTTP 200, latest v4 of 12 Apr 2021, comment "Accepted at NeurIPS 2020") |
+| Landing page | <https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html>: checked 2026-12-13: HTTP 200, title and all 12 authors match; volume 33, pages 9459–9474. Also checked <https://arxiv.org/abs/2005.11401> (HTTP 200, latest v4 of 12 Apr 2021, comment "Accepted at NeurIPS 2020") |
 | Downloaded from | <https://proceedings.neurips.cc/paper_files/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf> |
 | File | `39-lewis-2020-rag/rag.pdf` (16 pages, NeurIPS proceedings version, main paper and references) |
 | Code / data | Code link in the paper (footnote 1, p. 2), <https://github.com/huggingface/transformers/blob/master/examples/rag/>, returns HTTP 404 (checked 2026-12-13); the example has moved out of that path |
@@ -1522,7 +1522,7 @@ Page numbers 9459–9474 confirmed on the NeurIPS landing page (citation_firstpa
 | Venue | preprint (arXiv); arXiv comment "Ongoing Work"; no journal reference |
 | Theme | Foundations: LLMs and RAG |
 | Type | survey (preprint) |
-| Landing page | <https://arxiv.org/abs/2312.10997>: checked 2026-12-13 with Playwright: HTTP 200, title and all 10 authors match; latest version v5 (27 Mar 2024) |
+| Landing page | <https://arxiv.org/abs/2312.10997>: checked 2026-12-13: HTTP 200, title and all 10 authors match; latest version v5 (27 Mar 2024) |
 | Downloaded from | <https://arxiv.org/pdf/2312.10997v5> |
 | File | `40-gao-2024-rag-survey/rag-survey.pdf` (21 pages, arXiv v5) |
 | Code / data | <https://github.com/Tongji-KGLLM/RAG-Survey> (resource list named in footnote 1, p. 1; HTTP 200 on 2026-12-13) |
@@ -1552,7 +1552,7 @@ Citation "Gao, Y., et al. (2023), arXiv:2312.10997" confirmed; the latest versio
 | Venue | ACM Transactions on Information Systems 43(2), pp. 1–55, DOI 10.1145/3703155; arXiv comment "Accepted by ACM Transactions on Information Systems (TOIS)" |
 | Theme | Foundations: LLMs and RAG |
 | Type | survey (peer-reviewed journal article) |
-| Landing page | <https://arxiv.org/abs/2311.05232>: checked 2026-12-13 with Playwright: HTTP 200, title and all 11 authors match; latest v2 (19 Nov 2024); related DOI 10.1145/3703155. Journal volume, issue and pages taken from Crossref (api.crossref.org/works/10.1145/3703155); the ACM DL page itself was not opened (dl.acm.org shows a Cloudflare check to the helper) |
+| Landing page | <https://arxiv.org/abs/2311.05232>: checked 2026-12-13: HTTP 200, title and all 11 authors match; latest v2 (19 Nov 2024); related DOI 10.1145/3703155. Journal volume, issue and pages taken from Crossref (api.crossref.org/works/10.1145/3703155); the ACM DL page itself was not opened (dl.acm.org returned HTTP 403) |
 | Downloaded from | <https://arxiv.org/pdf/2311.05232v2> |
 | File | `41-huang-2025-hallucination-survey/hallucination-survey.pdf` (58 pages, arXiv v2 in ACM TOIS format) |
 | Code / data | none found in the PDF |
@@ -1569,7 +1569,7 @@ The survey proposes a taxonomy that splits LLM hallucination into *factuality* h
 
 ### Checks
 
-Venue and year verified: ACM TOIS, volume 43, issue 2, pages 1–55, published online 24 January 2025 (Crossref), so "ACM Transactions on Information Systems (2025)" is correct. The arXiv v2 PDF carries a placeholder ACM footer ("Vol. 1, No. 1, Article 1, January 2024", p. 1); do not cite those numbers. The article number could not be verified (not in the Crossref record I read, and the ACM page is behind a bot check).
+Venue and year verified: ACM TOIS, volume 43, issue 2, pages 1–55, published online 24 January 2025 (Crossref), so "ACM Transactions on Information Systems (2025)" is correct. The arXiv v2 PDF carries a placeholder ACM footer ("Vol. 1, No. 1, Article 1, January 2024", p. 1); do not cite those numbers. The article number could not be verified (not in the Crossref record, and the ACM page was not accessible).
 
 ---
 
@@ -1584,7 +1584,7 @@ Venue and year verified: ACM TOIS, volume 43, issue 2, pages 1–55, published o
 | Venue | Foundations and Trends in Information Retrieval 3(4), 333–389 (as printed on p. 333 of the PDF) |
 | Theme | Sparse, dense and hybrid retrieval |
 | Type | survey (peer-reviewed monograph) |
-| Landing page | <https://doi.org/10.1561/1500000019>: checked 2026-12-13 with Playwright: HTTP 403, redirects to www.emerald.com (the FnT journals are now on Emerald) and shows a Cloudflare "Just a moment..." bot check (BLOCKED). nowpublishers.com/article/Details/INR-019 redirects to the same blocked page. Title and authors confirmed through Crossref and the PDF itself |
+| Landing page | <https://doi.org/10.1561/1500000019>: checked 2026-12-13: HTTP 403, redirects to www.emerald.com (the FnT journals are now on Emerald) and the page did not load. nowpublishers.com/article/Details/INR-019 redirects to the same page. Title and authors confirmed through Crossref and the PDF itself |
 | Downloaded from | <https://www.staff.city.ac.uk/~sbrp622/papers/foundations_bm25_review.pdf> (first author Stephen Robertson's own staff site at City, University of London) |
 | File | `42-robertson-2009-bm25/bm25.pdf` (59 pages; publisher-typeset version with the FnTIR header "Vol. 3, No. 4 (2009) 333–389", DOI 10.1561/1500000019) |
 | Code / data | none (the monograph lists open-source implementations in Section 3.9, p. 369) |
@@ -1601,7 +1601,7 @@ The monograph presents the Probabilistic Relevance Framework (PRF), the 1970s–
 
 ### Checks
 
-Citation confirmed against the PDF: FnTIR Vol. 3, No. 4 (2009), pp. 333–389, DOI 10.1561/1500000019. Discrepancy: the current Crossref record (publisher now Emerald) gives volume 4, issue 1–2, pages 1–174 and a 17 Sep 2009 date; this conflicts with the printed header and looks like a metadata error after the move to Emerald, so cite 3(4), 333–389. Access: the publisher page is BLOCKED by a Cloudflare check; the copy used is the first author's self-hosted PDF of the typeset version. The file name "foundations_bm25_review.pdf" suggests a review copy, but its header, DOI and page numbering (333–389) match the published version; I did not compare it line by line with the publisher PDF.
+Citation confirmed against the PDF: FnTIR Vol. 3, No. 4 (2009), pp. 333–389, DOI 10.1561/1500000019. Discrepancy: the current Crossref record (publisher now Emerald) gives volume 4, issue 1–2, pages 1–174 and a 17 Sep 2009 date; this conflicts with the printed header and looks like a metadata error after the move to Emerald, so cite 3(4), 333–389. Access: the publisher page was not accessible; the copy used is the first author's self-hosted PDF of the typeset version. The file name "foundations_bm25_review.pdf" suggests a review copy, but its header, DOI and page numbering (333–389) match the published version; I did not compare it line by line with the publisher PDF.
 
 ---
 
@@ -1614,7 +1614,7 @@ Citation confirmed against the PDF: FnTIR Vol. 3, No. 4 (2009), pp. 333–389, D
 | Venue | Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP), pp. 6769–6781 |
 | Theme | Sparse, dense and hybrid retrieval |
 | Type | peer-reviewed paper |
-| Landing page | <https://aclanthology.org/2020.emnlp-main.550/>: checked 2026-12-13 with Playwright: HTTP 200, title and all 8 authors match; EMNLP 2020, pages 6769–6781, DOI 10.18653/v1/2020.emnlp-main.550 |
+| Landing page | <https://aclanthology.org/2020.emnlp-main.550/>: checked 2026-12-13: HTTP 200, title and all 8 authors match; EMNLP 2020, pages 6769–6781, DOI 10.18653/v1/2020.emnlp-main.550 |
 | Downloaded from | <https://aclanthology.org/2020.emnlp-main.550.pdf> |
 | File | `43-karpukhin-2020-dpr/dpr.pdf` (13 pages, ACL Anthology version) |
 | Code / data | <https://github.com/facebookresearch/DPR> (named in the paper, footnote 1; HTTP 200 on 2026-12-13; archived by the owner on 31 Oct 2023, read-only) |
@@ -1644,7 +1644,7 @@ Citation confirmed: EMNLP 2020, ACL Anthology 2020.emnlp-main.550, pages 6769–
 | Venue | Proceedings of the 32nd International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR '09), Boston, pp. 758–759 (short paper / poster, 2 pages) |
 | Theme | Sparse, dense and hybrid retrieval |
 | Type | peer-reviewed paper (2-page short paper) |
-| Landing page | <https://doi.org/10.1145/1571941.1572114>: checked 2026-12-13 with Playwright: HTTP 403, Cloudflare "Just a moment..." bot check on dl.acm.org (BLOCKED). Title, three authors, proceedings title and pages 758–759 confirmed through Crossref (api.crossref.org/works/10.1145/1571941.1572114) |
+| Landing page | <https://doi.org/10.1145/1571941.1572114>: checked 2026-12-13: HTTP 403 on dl.acm.org. Title, three authors, proceedings title and pages 758–759 confirmed through Crossref (api.crossref.org/works/10.1145/1571941.1572114) |
 | Downloaded from | <https://cormack.uwaterloo.ca/cormacksigir09-rrf.pdf> (first author's own home page at the University of Waterloo; the old URL plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf redirects there) |
 | File | `44-cormack-2009-rrf/rrf.pdf` (2 pages, author's copy with the SIGIR'09 copyright block but no proceedings page numbers) |
 | Code / data | none |
@@ -1661,7 +1661,7 @@ The authors look for an unsupervised way to combine rankings from several retrie
 
 ### Checks
 
-Citation confirmed through Crossref and the PDF: three authors, SIGIR 2009, DOI 10.1145/1571941.1572114, pages 758–759. The proposal's reason ("the fusion method in the hybrid baseline") fits the paper. Access: ACM DL BLOCKED by Cloudflare for the helper; the copy used is the first author's self-hosted PDF. The PDF lists Büttcher's affiliation as "Google, Redmond, WA", while Crossref says "Google, Mountain View, CA"; this does not affect the citation.
+Citation confirmed through Crossref and the PDF: three authors, SIGIR 2009, DOI 10.1145/1571941.1572114, pages 758–759. The proposal's reason ("the fusion method in the hybrid baseline") fits the paper. Access: the ACM DL page was not accessible (HTTP 403); the copy used is the first author's self-hosted PDF. The PDF lists Büttcher's affiliation as "Google, Redmond, WA", while Crossref says "Google, Mountain View, CA"; this does not affect the citation.
 
 ---
 
@@ -1674,7 +1674,7 @@ Citation confirmed through Crossref and the PDF: three authors, SIGIR 2009, DOI 
 | Venue | Findings of the Association for Computational Linguistics: ACL 2024, pp. 2318–2335 (Bangkok, August 2024) |
 | Theme | Sparse, dense and hybrid retrieval |
 | Type | peer-reviewed paper |
-| Landing page | <https://arxiv.org/abs/2402.03216>: checked 2026-12-13 with Playwright: HTTP 200, title and all 6 authors match; latest version v5 (12 Dec 2025); no journal reference or comment on arXiv. Venue confirmed on <https://aclanthology.org/2024.findings-acl.137/> (checked 2026-12-13 with Playwright: HTTP 200, same six authors, pages 2318–2335, DOI 10.18653/v1/2024.findings-acl.137; PDF first page: "Findings of the Association for Computational Linguistics: ACL 2024, pages 2318–2335") |
+| Landing page | <https://arxiv.org/abs/2402.03216>: checked 2026-12-13: HTTP 200, title and all 6 authors match; latest version v5 (12 Dec 2025); no journal reference or comment on arXiv. Venue confirmed on <https://aclanthology.org/2024.findings-acl.137/> (checked 2026-12-13: HTTP 200, same six authors, pages 2318–2335, DOI 10.18653/v1/2024.findings-acl.137; PDF first page: "Findings of the Association for Computational Linguistics: ACL 2024, pages 2318–2335") |
 | Downloaded from | <https://arxiv.org/pdf/2402.03216v5> (main file); <https://aclanthology.org/2024.findings-acl.137.pdf> (published version) |
 | File | `45-chen-2024-bge-m3/bge-m3.pdf` (18 pages, arXiv v5) and `45-chen-2024-bge-m3/bge-m3-findings-acl2024.pdf` (18 pages, Findings version). A word-level diff shows the two differ only in headers, page numbers and a few reference fixes. Page numbers below are Findings pages |
 | Code / data | <https://github.com/FlagOpen/FlagEmbedding> (named in the paper; HTTP 200 on 2026-12-13); model <https://huggingface.co/BAAI/bge-m3> (HTTP 200 on 2026-12-13) |
@@ -1706,7 +1706,7 @@ Venue confirmed: Findings of ACL 2024, pp. 2318–2335, DOI 10.18653/v1/2024.fin
 | Venue | NeurIPS 2021 Track on Datasets and Benchmarks (Proceedings of the NeurIPS Track on Datasets and Benchmarks, vol. 1, round 2) |
 | Theme | Temporal QA and temporal reasoning |
 | Type | peer-reviewed paper (benchmark) |
-| Landing page | <https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/hash/1f0e3dad99908345f7439f8ffabdffc4-Abstract-round2.html>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match (the page metadata lists William Yang Wang twice, a proceedings-site glitch). Also checked <https://arxiv.org/abs/2108.06314> (HTTP 200, latest v5, 25 Oct 2021; comment "Accepted to NeurIPS21 (dataset track)") and <https://neurips.cc/virtual/2021/29880> (HTTP 200) |
+| Landing page | <https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/hash/1f0e3dad99908345f7439f8ffabdffc4-Abstract-round2.html>: checked 2026-12-13: HTTP 200, title and authors match (the page metadata lists William Yang Wang twice, a proceedings-site glitch). Also checked <https://arxiv.org/abs/2108.06314> (HTTP 200, latest v5, 25 Oct 2021; comment "Accepted to NeurIPS21 (dataset track)") and <https://neurips.cc/virtual/2021/29880> (HTTP 200) |
 | Downloaded from | <https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/file/1f0e3dad99908345f7439f8ffabdffc4-Paper-round2.pdf> |
 | File | `46-chen-2021-timeqa/timeqa.pdf` (13 pages) |
 | Code / data | <https://github.com/wenhuchen/Time-Sensitive-QA> (opened, HTTP 200: "Code and Data for NeurIPS2021 Paper") |
@@ -1736,7 +1736,7 @@ Citation confirmed: authors, year and venue (NeurIPS 2021 Datasets and Benchmark
 | Venue | Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing (EMNLP 2021), pp. 7371–7387 |
 | Theme | Temporal QA and temporal reasoning |
 | Type | peer-reviewed paper (benchmark) |
-| Landing page | <https://aclanthology.org/2021.emnlp-main.586/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2109.06157> (HTTP 200, only v1, 13 Sep 2021; comment "Accepted at EMNLP 2021") |
+| Landing page | <https://aclanthology.org/2021.emnlp-main.586/>: checked 2026-12-13: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2109.06157> (HTTP 200, only v1, 13 Sep 2021; comment "Accepted at EMNLP 2021") |
 | Downloaded from | <https://aclanthology.org/2021.emnlp-main.586.pdf> |
 | File | `47-zhang-2021-situatedqa/situatedqa.pdf` (17 pages) |
 | Code / data | <https://situatedqa.github.io/> (opened, HTTP 200, project page with data, code and datasheet) |
@@ -1766,7 +1766,7 @@ Citation confirmed: authors, year and venue (EMNLP 2021 main) match. The "why" c
 | Venue | Transactions of the Association for Computational Linguistics, vol. 10, pp. 257–273 (published 3/2022) |
 | Theme | Temporal QA and temporal reasoning |
 | Type | peer-reviewed paper (journal) |
-| Landing page | <https://aclanthology.org/2022.tacl-1.15/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2106.15110> (HTTP 200, latest v2, 23 Apr 2022; comment "Version accepted to TACL"; journal-ref TACL 10, 257–273) |
+| Landing page | <https://aclanthology.org/2022.tacl-1.15/>: checked 2026-12-13: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2106.15110> (HTTP 200, latest v2, 23 Apr 2022; comment "Version accepted to TACL"; journal-ref TACL 10, 257–273) |
 | Downloaded from | <https://aclanthology.org/2022.tacl-1.15.pdf> |
 | File | `48-dhingra-2022-time-aware-lms/time-aware-lms.pdf` (17 pages) |
 | Code / data | TempLAMA: <https://github.com/google-research/language/tree/master/language/templama> (opened, HTTP 200) |
@@ -1796,7 +1796,7 @@ Citation confirmed: TACL vol. 10 (2022), pp. 257–273, DOI 10.1162/tacl_a_00459
 | Venue | International Conference on Learning Representations (ICLR 2025), conference paper |
 | Theme | Temporal QA and temporal reasoning |
 | Type | peer-reviewed paper (benchmark) |
-| Landing page | <https://proceedings.iclr.cc/paper_files/paper/2025/hash/eb7295a8bc613b375726659c2ecd6f14-Abstract-Conference.html>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2406.09170> (HTTP 200, only v1, 13 Jun 2024, no venue comment). OpenReview was not checked: it showed a "Verifying your browser" page |
+| Landing page | <https://proceedings.iclr.cc/paper_files/paper/2025/hash/eb7295a8bc613b375726659c2ecd6f14-Abstract-Conference.html>: checked 2026-12-13: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2406.09170> (HTTP 200, only v1, 13 Jun 2024, no venue comment). OpenReview was not checked: it showed a "Verifying your browser" page |
 | Downloaded from | <https://proceedings.iclr.cc/paper_files/paper/2025/file/eb7295a8bc613b375726659c2ecd6f14-Paper-Conference.pdf> |
 | File | `49-fatemi-2025-test-of-time/test-of-time.pdf` (22 pages) |
 | Code / data | <https://huggingface.co/datasets/baharef/ToT> (opened, HTTP 200) |
@@ -1828,7 +1828,7 @@ Proposal cites "Fatemi, B., et al. (2024) … arXiv:2406.09170" and asks to chec
 | Venue | Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (ACL 2022), Volume 1: Long Papers, pp. 3627–3637, Dublin |
 | Theme | Conditional answers and abstention |
 | Type | peer-reviewed paper (benchmark) |
-| Landing page | <https://aclanthology.org/2022.acl-long.253/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2110.06884> (HTTP 200, only v1, 13 Oct 2021, no venue comment) |
+| Landing page | <https://aclanthology.org/2022.acl-long.253/>: checked 2026-12-13: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2110.06884> (HTTP 200, only v1, 13 Oct 2021, no venue comment) |
 | Downloaded from | <https://aclanthology.org/2022.acl-long.253.pdf> |
 | File | `50-sun-2022-conditionalqa/conditionalqa.pdf` (11 pages) |
 | Code / data | <https://haitian-sun.github.io/conditionalqa/> (opened, HTTP 200, "ConditionalQA Homepage") |
@@ -1858,7 +1858,7 @@ Citation confirmed: authors, year and venue (ACL 2022, long papers) match. The "
 | Venue | Transactions of the Association for Computational Linguistics, vol. 13, pp. 529–556 (published 6/2025) |
 | Theme | Conditional answers and abstention |
 | Type | survey (peer-reviewed journal) |
-| Landing page | <https://aclanthology.org/2025.tacl-1.26/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2407.18418> (HTTP 200, latest v3, 12 Feb 2025; comment "TACL 2024") |
+| Landing page | <https://aclanthology.org/2025.tacl-1.26/>: checked 2026-12-13: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2407.18418> (HTTP 200, latest v3, 12 Feb 2025; comment "TACL 2024") |
 | Downloaded from | <https://aclanthology.org/2025.tacl-1.26.pdf> |
 | File | `51-wen-2025-abstention-survey/abstention-survey.pdf` (28 pages) |
 | Code / data | Paper list: <https://github.com/chenjux/abstention> (opened, HTTP 200) |
@@ -1890,7 +1890,7 @@ Proposal cites "Wen, B., et al. (2025) … TACL (verify)". Confirmed: TACL vol. 
 | Venue | Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing (EMNLP 2021), pp. 7052–7063 |
 | Theme | Knowledge conflicts and outdated context |
 | Type | peer-reviewed paper |
-| Landing page | <https://aclanthology.org/2021.emnlp-main.565/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2109.05052> (HTTP 200, latest v2, 12 Jan 2022; comment "Accepted to Empirical Methods in Natural Language Processing (EMNLP) 2021") |
+| Landing page | <https://aclanthology.org/2021.emnlp-main.565/>: checked 2026-12-13: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2109.05052> (HTTP 200, latest v2, 12 Jan 2022; comment "Accepted to Empirical Methods in Natural Language Processing (EMNLP) 2021") |
 | Downloaded from | <https://aclanthology.org/2021.emnlp-main.565.pdf> |
 | File | `52-longpre-2021-knowledge-conflicts/knowledge-conflicts.pdf` (12 pages) |
 | Code / data | <https://github.com/apple/ml-knowledge-conflicts> (opened, HTTP 200; now served as apple-aiml-research/ml-knowledge-conflicts) |
@@ -1920,7 +1920,7 @@ Citation confirmed: EMNLP 2021, ACL Anthology page found (<https://aclanthology.
 | Venue | International Conference on Learning Representations (ICLR 2024), conference paper (spotlight, per arXiv comment) |
 | Theme | Knowledge conflicts and outdated context |
 | Type | peer-reviewed paper |
-| Landing page | <https://proceedings.iclr.cc/paper_files/paper/2024/hash/99261adc8a6356b38bcf999bba9a26dc-Abstract-Conference.html>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2305.13300> (HTTP 200, latest v4, 27 Feb 2024; comment "ICLR 2024 (Spotlight)"). OpenReview (<https://openreview.net/forum?id=auKAUJZMO6>, ID from the code repository's BibTeX) was not checked: it showed a "Verifying your browser" page |
+| Landing page | <https://proceedings.iclr.cc/paper_files/paper/2024/hash/99261adc8a6356b38bcf999bba9a26dc-Abstract-Conference.html>: checked 2026-12-13: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2305.13300> (HTTP 200, latest v4, 27 Feb 2024; comment "ICLR 2024 (Spotlight)"). OpenReview (<https://openreview.net/forum?id=auKAUJZMO6>, ID from the code repository's BibTeX) was not checked: it showed a "Verifying your browser" page |
 | Downloaded from | <https://proceedings.iclr.cc/paper_files/paper/2024/file/99261adc8a6356b38bcf999bba9a26dc-Paper-Conference.pdf> |
 | File | `53-xie-2024-knowledge-conflicts/knowledge-conflicts.pdf` (24 pages) |
 | Code / data | <https://github.com/OSU-NLP-Group/LLM-Knowledge-Conflict> (opened, HTTP 200) |
@@ -1950,7 +1950,7 @@ Citation confirmed: authors, year and venue (ICLR 2024) match; arXiv comment add
 | Venue | Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP 2024), pp. 8541–8565, Miami |
 | Theme | Knowledge conflicts and outdated context |
 | Type | survey (peer-reviewed conference paper) |
-| Landing page | <https://aclanthology.org/2024.emnlp-main.486/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2403.08319> (HTTP 200, latest v2, 22 Jun 2024; same seven authors; no venue in the arXiv comment) |
+| Landing page | <https://aclanthology.org/2024.emnlp-main.486/>: checked 2026-12-13: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2403.08319> (HTTP 200, latest v2, 22 Jun 2024; same seven authors; no venue in the arXiv comment) |
 | Downloaded from | <https://aclanthology.org/2024.emnlp-main.486.pdf> |
 | File | `54-xu-2024-knowledge-conflicts-survey/knowledge-conflicts-survey.pdf` (25 pages) |
 | Code / data | Paper list: <https://github.com/pillowsofwind/Knowledge-Conflicts-Survey> (opened, HTTP 200, "[EMNLP 2024] The official GitHub repo …") |
@@ -1982,7 +1982,7 @@ Proposal cites "Xu, R., et al. (2024) … EMNLP 2024 (verify; find the ACL Antho
 | Venue | Transactions of the Association for Computational Linguistics, vol. 12, pp. 157–173 (published 2/2024) |
 | Theme | Long-context LLMs vs. RAG |
 | Type | peer-reviewed paper (journal) |
-| Landing page | <https://aclanthology.org/2024.tacl-1.9/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2307.03172> (HTTP 200, latest v3, 20 Nov 2023; comment "Accepted for publication in … TACL, 2023") |
+| Landing page | <https://aclanthology.org/2024.tacl-1.9/>: checked 2026-12-13: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2307.03172> (HTTP 200, latest v3, 20 Nov 2023; comment "Accepted for publication in … TACL, 2023") |
 | Downloaded from | <https://aclanthology.org/2024.tacl-1.9.pdf> |
 | File | `55-liu-2024-lost-in-the-middle/lost-in-the-middle.pdf` (17 pages) |
 | Code / data | The paper points to nelsonliu.me/papers/lost-in-the-middle (not opened); the code repository <https://github.com/nelson-liu/lost-in-the-middle> was opened (HTTP 200, "Code and data for 'Lost in the Middle …'") |
@@ -2012,7 +2012,7 @@ Citation confirmed: TACL vol. 12 (2024), pp. 157–173, DOI 10.1162/tacl_a_00638
 | Venue | Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing: Industry Track (EMNLP 2024 Industry), pp. 881–893, Miami |
 | Theme | Long-context LLMs vs. RAG |
 | Type | peer-reviewed paper (industry track) |
-| Landing page | <https://aclanthology.org/2024.emnlp-industry.66/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2407.16833> (HTTP 200, latest v2, 17 Oct 2024; comment "Accepted to EMNLP 2024 industry track") |
+| Landing page | <https://aclanthology.org/2024.emnlp-industry.66/>: checked 2026-12-13: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2407.16833> (HTTP 200, latest v2, 17 Oct 2024; comment "Accepted to EMNLP 2024 industry track") |
 | Downloaded from | <https://aclanthology.org/2024.emnlp-industry.66.pdf> |
 | File | `56-li-2024-self-route/self-route.pdf` (13 pages) |
 | Code / data | none found (the paper uses public LongBench and ∞Bench data; no code link in the PDF) |
@@ -2042,7 +2042,7 @@ Proposal cites "Li, Z., et al. (2024) … EMNLP 2024 Industry Track (verify)". C
 | Venue | Findings of the Association for Computational Linguistics: NAACL 2025, pp. 6713–6738 (published under the new title "LOFT: Scalable and More Realistic Long-Context Evaluation") |
 | Theme | Long-context LLMs vs. RAG |
 | Type | peer-reviewed paper (benchmark) |
-| Landing page | <https://aclanthology.org/2025.findings-naacl.374/>: checked 2026-12-13 with Playwright: HTTP 200; same 19 authors and same abstract as the arXiv preprint, but a different title. Also checked <https://arxiv.org/abs/2406.13121> (HTTP 200, only v1, 19 Jun 2024; comment "29 pages. Dataset available at …"; no venue). An OpenReview version titled "Can Long-Context Language Models Subsume Retrieval, SQL, and More?" exists (<https://openreview.net/forum?id=FjeJB0OUhN>) but could not be opened: browser-verification page, and HTTP 403 on the PDF |
+| Landing page | <https://aclanthology.org/2025.findings-naacl.374/>: checked 2026-12-13: HTTP 200; same 19 authors and same abstract as the arXiv preprint, but a different title. Also checked <https://arxiv.org/abs/2406.13121> (HTTP 200, only v1, 19 Jun 2024; comment "29 pages. Dataset available at …"; no venue). An OpenReview version titled "Can Long-Context Language Models Subsume Retrieval, SQL, and More?" exists (<https://openreview.net/forum?id=FjeJB0OUhN>) but could not be opened: browser-verification page, and HTTP 403 on the PDF |
 | Downloaded from | <https://aclanthology.org/2025.findings-naacl.374.pdf> |
 | File | `57-lee-2025-loft/loft.pdf` (26 pages) |
 | Code / data | <https://github.com/google-deepmind/loft> (opened, HTTP 200, "LOFT: A 1 Million+ Token Long-Context Benchmark"; its README still cites the arXiv preprint) |
@@ -2059,7 +2059,7 @@ LOFT is a benchmark of 6 task types and 35 datasets in text, image, video and au
 
 ### Checks
 
-Proposal cites "Lee, J., et al. (2024). Can long-context language models subsume retrieval, RAG, SQL, and more? (LOFT). arXiv:2406.13121" and asks to check the venue. Venue found: published as Findings of NAACL 2025 under a new title, "LOFT: Scalable and More Realistic Long-Context Evaluation". The title, year (2025) and venue in the citation should be updated. The folder slug keeps "2024" as assigned. I did not compare the arXiv v1 with the NAACL version; all numbers above come from the NAACL PDF. I could not confirm whether the OpenReview version was a NeurIPS 2024 submission, because OpenReview blocked automated access.
+Proposal cites "Lee, J., et al. (2024). Can long-context language models subsume retrieval, RAG, SQL, and more? (LOFT). arXiv:2406.13121" and asks to check the venue. Venue found: published as Findings of NAACL 2025 under a new title, "LOFT: Scalable and More Realistic Long-Context Evaluation". The title, year (2025) and venue in the citation should be updated. The folder slug keeps "2024" as assigned. I did not compare the arXiv v1 with the NAACL version; all numbers above come from the NAACL PDF. I could not confirm whether the OpenReview version was a NeurIPS 2024 submission, because the OpenReview page did not load.
 
 ---
 
@@ -2074,7 +2074,7 @@ Proposal cites "Lee, J., et al. (2024). Can long-context language models subsume
 | Venue | Frontiers of Computer Science 18(6), article 186357 (Springer / Higher Education Press), DOI 10.1007/s11704-024-40555-y; also arXiv:2312.17617v3 |
 | Theme | LLM information extraction and structured output |
 | Type | survey |
-| Landing page | <https://arxiv.org/abs/2312.17617>: checked 2026-12-13 with Playwright: HTTP 200, title and ten authors match. Journal page <https://link.springer.com/article/10.1007/s11704-024-40555-y> (HTTP 200): same title and authors, vol. 18, issue 6, article 186357. Crossref lists a CC BY 4.0 licence. |
+| Landing page | <https://arxiv.org/abs/2312.17617>: checked 2026-12-13: HTTP 200, title and ten authors match. Journal page <https://link.springer.com/article/10.1007/s11704-024-40555-y> (HTTP 200): same title and authors, vol. 18, issue 6, article 186357. Crossref lists a CC BY 4.0 licence. |
 | Downloaded from | <https://arxiv.org/pdf/2312.17617v3> |
 | File | `58-xu-2024-generative-ie-survey/generative-ie-survey.pdf` (47 pages) |
 | Code / data | <https://github.com/quqxui/Awesome-LLM4IE-Papers> (opened 2026-12-13): the paper list the survey calls its "LLM4IE repository" (p. 1). No code or data of its own. |
@@ -2106,7 +2106,7 @@ The survey reviews work that uses LLMs to *generate* structured output (entities
 | Venue | preprint (arXiv); no journal reference or venue comment on arXiv |
 | Theme | LLM information extraction and structured output |
 | Type | preprint |
-| Landing page | <https://arxiv.org/abs/2307.09702>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match |
+| Landing page | <https://arxiv.org/abs/2307.09702>: checked 2026-12-13: HTTP 200, title and authors match |
 | Downloaded from | <https://arxiv.org/pdf/2307.09702v4> |
 | File | `59-willard-2023-guided-generation/guided-generation.pdf` (18 pages) |
 | Code / data | <https://github.com/dottxt-ai/outlines> (opened 2026-12-13): repository titled "Structured Outputs", 16.1k stars, actively maintained. The paper cites the older location `github.com/normal-computing/outlines` (p. 17). |
@@ -2138,7 +2138,7 @@ Guided generation masks tokens that would break a constraint at each decoding st
 | Venue | Language Resources and Evaluation 47(2), 269–298 |
 | Theme | LLM information extraction and structured output |
 | Type | peer-reviewed journal article |
-| Landing page | <https://doi.org/10.1007/s10579-012-9179-y> → <https://link.springer.com/article/10.1007/s10579-012-9179-y>: checked 2026-12-13 with Playwright: HTTP 200, title, authors, volume, issue and pages match |
+| Landing page | <https://doi.org/10.1007/s10579-012-9179-y> → <https://link.springer.com/article/10.1007/s10579-012-9179-y>: checked 2026-12-13: HTTP 200, title, authors, volume, issue and pages match |
 | Downloaded from | <https://link.springer.com/content/pdf/10.1007/s10579-012-9179-y.pdf>. This is the publisher PDF, fetched 2026-12-14 through the University of Kaiserslautern library subscription. It is not open access; the authors' former self-archived copy now returns 404. |
 | File | `60-strotgen-2013-heideltime/heideltime.pdf` (30 pages, licensed publisher copy) |
 | Code / data | <https://github.com/HeidelTime/heideltime> (opened 2026-12-13; public repository with per-language `resources/`). The German WikiWarsDE corpus is public, according to the paper. |
@@ -2177,7 +2177,7 @@ Note: the result tables were not re-read for this entry, so no per-language scor
 | Venue | preprint (arXiv); no venue in the arXiv comment or journal reference. v2 reads like an anonymised submission draft. |
 | Theme | Legal NLP and legal QA |
 | Type | survey (preprint) |
-| Landing page | <https://arxiv.org/abs/2302.12039>: checked 2026-12-13 with Playwright: HTTP 200, title matches. Author list differs from the citation: v2 lists Hartung first and adds Jerrold Soh. <https://arxiv.org/abs/2302.12039v1> (HTTP 200) lists Daniel Martin Katz, Dirk Hartung, Lauritz Gerlach, Abhik Jana, Michael J. Bommarito II, matching the citation given. |
+| Landing page | <https://arxiv.org/abs/2302.12039>: checked 2026-12-13: HTTP 200, title matches. Author list differs from the citation: v2 lists Hartung first and adds Jerrold Soh. <https://arxiv.org/abs/2302.12039v1> (HTTP 200) lists Daniel Martin Katz, Dirk Hartung, Lauritz Gerlach, Abhik Jana, Michael J. Bommarito II, matching the citation given. |
 | Downloaded from | <https://arxiv.org/pdf/2302.12039v2> |
 | File | `61-hartung-2026-legal-nlp/legal-nlp.pdf` (15 pages) |
 | Code / data | Not opened. The paper's dataset link is a Google Drive folder for reviewers (p. 2), which Sec. 10 (p. 11) says holds full-text PDFs to be treated as confidential, "only for peer review purposes". The final Zenodo/GitHub links are hidden for anonymisation. |
@@ -2209,7 +2209,7 @@ The paper surveys Legal NLP through a hand-curated corpus of technical papers pu
 | Venue | Advances in Neural Information Processing Systems 36 (NeurIPS 2023), Datasets and Benchmarks Track; also arXiv:2308.11462v1 |
 | Theme | Legal NLP and legal QA |
 | Type | benchmark (peer-reviewed) |
-| Landing page | <https://arxiv.org/abs/2308.11462>: checked 2026-12-13 with Playwright: HTTP 200, title and 40 authors match. Proceedings page <https://proceedings.neurips.cc/paper_files/paper/2023/hash/89e44582fd28ddfea1ea4dcb0ebbf4b0-Abstract-Datasets_and_Benchmarks.html> (HTTP 200, checked 2026-12-14): same title, track "Datasets_and_Benchmarks", publication date 2023-12-15. It lists the 6th author as "Aditya K", not "Aditya Narayana". OpenReview showed a browser check and was not needed. |
+| Landing page | <https://arxiv.org/abs/2308.11462>: checked 2026-12-13: HTTP 200, title and 40 authors match. Proceedings page <https://proceedings.neurips.cc/paper_files/paper/2023/hash/89e44582fd28ddfea1ea4dcb0ebbf4b0-Abstract-Datasets_and_Benchmarks.html> (HTTP 200, checked 2026-12-14): same title, track "Datasets_and_Benchmarks", publication date 2023-12-15. It lists the 6th author as "Aditya K", not "Aditya Narayana". OpenReview showed a browser check and was not needed. |
 | Downloaded from | <https://arxiv.org/pdf/2308.11462v1> (only version). The NeurIPS proceedings PDF is at <https://proceedings.neurips.cc/paper_files/paper/2023/file/89e44582fd28ddfea1ea4dcb0ebbf4b0-Paper-Datasets_and_Benchmarks.pdf> (not downloaded). |
 | File | `62-guha-2023-legalbench/legalbench.pdf` (143 pages) |
 | Code / data | <https://github.com/HazyResearch/legalbench> (opened 2026-12-13; 665 stars; tasks, evaluation code, CHANGELOG). <https://huggingface.co/datasets/nguha/legalbench> (opened 2026-12-13): 162 subsets, licence tag cc-by-4.0. Per-task licences vary: CC BY 4.0, CC BY-NC 4.0, CC BY-SA 4.0, CC BY-NC-SA 4.0, MIT and CC BY-NC 3.0 (Table 8, p. 34). |
@@ -2240,7 +2240,7 @@ LegalBench is a legal reasoning benchmark of 162 tasks, built mostly by legal pr
 | Venue | Journal of Empirical Legal Studies 22(2), 216–242 (2025), DOI 10.1111/jels.12413 (per Crossref, licence CC BY-NC 4.0); also arXiv:2405.20362v1 |
 | Theme | Legal NLP and legal QA |
 | Type | peer-reviewed paper (journal); file is the preprint |
-| Landing page | <https://arxiv.org/abs/2405.20362>: checked 2026-12-13 with Playwright: HTTP 200, title and six authors match. Journal page <https://doi.org/10.1111/jels.12413> → onlinelibrary.wiley.com: BLOCKED (Cloudflare "Just a moment…", HTTP 403, checked 2026-12-14). Journal metadata was verified through Crossref. |
+| Landing page | <https://arxiv.org/abs/2405.20362>: checked 2026-12-13: HTTP 200, title and six authors match. Journal page <https://doi.org/10.1111/jels.12413> → onlinelibrary.wiley.com: HTTP 403, checked 2026-12-14. Journal metadata was verified through Crossref. |
 | Downloaded from | <https://arxiv.org/pdf/2405.20362v1> (only arXiv version) |
 | File | `63-magesh-2025-legal-hallucinations/legal-hallucinations.pdf` (38 pages) |
 | Code / data | none found. The arXiv comment says "Our dataset, tool outputs, and labels will be made available upon publication"; I did not locate the release. |
@@ -2257,7 +2257,7 @@ The paper is the first preregistered evaluation of commercial RAG-based legal re
 
 ### Checks
 
-- "Journal of Empirical Legal Studies (verify)": confirmed through Crossref: JELS 22(2), 216–242, issued 2025-04-23, DOI 10.1111/jels.12413. The Wiley page itself was blocked. The file is arXiv v1 (May 2024), whose comment says it already includes the Westlaw AI-AR evaluation. The journal version may differ in numbers and wording, which I did not check.
+- "Journal of Empirical Legal Studies (verify)": confirmed through Crossref: JELS 22(2), 216–242, issued 2025-04-23, DOI 10.1111/jels.12413. The Wiley page itself returned HTTP 403. The file is arXiv v1 (May 2024), whose comment says it already includes the Westlaw AI-AR evaluation. The journal version may differ in numbers and wording, which I did not check.
 - Authors: confirmed (six, Magesh first).
 - Internal inconsistency in the arXiv text: Westlaw accuracy is 42% on p. 3 and in Fig. 4 but 41% on p. 13; Practical Law is 20% in the figure and 19% on p. 13 (footnote 18 explains the latter).
 
@@ -2272,7 +2272,7 @@ The paper is the first preregistered evaluation of commercial RAG-based legal re
 | Venue | Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics (EACL 2024), Volume 1: Long Papers, pp. 2015–2027, St. Julian's, Malta. ACL Anthology 2024.eacl-long.122 |
 | Theme | Legal NLP and legal QA |
 | Type | peer-reviewed paper (with dataset) |
-| Landing page | <https://aclanthology.org/2024.eacl-long.122/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match; DOI 10.18653/v1/2024.eacl-long.122, pp. 2015–2027 |
+| Landing page | <https://aclanthology.org/2024.eacl-long.122/>: checked 2026-12-13: HTTP 200, title and authors match; DOI 10.18653/v1/2024.eacl-long.122, pp. 2015–2027 |
 | Downloaded from | <https://aclanthology.org/2024.eacl-long.122.pdf> |
 | File | `64-buttner-2024-gerlayqa/gerlayqa.pdf` (13 pages) |
 | Code / data | <https://github.com/trusthlt/eacl24-german-legal-questions> (opened 2026-12-13): `data/` holds GerLayQA.json, BGB train/dev/eval splits, `bgb.json` (BGB paragraphs as the retrieval collection), StGB and ZPO QA files, and an extended `bgb_eval_qa.json`. The repository's LICENSE file is Apache-2.0. The README states no separate data licence. It says the authors "do not claim ownership or hold any copyrights over the data", that the data is "strictly for non-commercial, scientific research purposes", and that commercial use "is expressly prohibited". |
@@ -2304,7 +2304,7 @@ The paper builds GerLayQA from the paid Q&A forum frage-einen-anwalt.de, where l
 | Venue | Proceedings of the ACM/IEEE Joint Conference on Digital Libraries in 2020 (JCDL '20), Virtual Event, pp. 385–388, ACM, DOI 10.1145/3383583.3398616 (per Crossref); also arXiv:2005.13342v1 (comment: "Accepted at ACM/IEEE Joint Conference on Digital Libraries (JCDL) 2020") |
 | Theme | Legal NLP and legal QA |
 | Type | peer-reviewed paper (short paper, 4 pages) |
-| Landing page | <https://arxiv.org/abs/2005.13342>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match; arXiv metadata carries DOI 10.1145/3383583.3398616. ACM page <https://doi.org/10.1145/3383583.3398616> → dl.acm.org: BLOCKED (Cloudflare "Just a moment…", HTTP 403, checked 2026-12-14). JCDL pages and venue were verified through Crossref. |
+| Landing page | <https://arxiv.org/abs/2005.13342>: checked 2026-12-13: HTTP 200, title and authors match; arXiv metadata carries DOI 10.1145/3383583.3398616. ACM page <https://doi.org/10.1145/3383583.3398616> → dl.acm.org: HTTP 403, checked 2026-12-14. JCDL pages and venue were verified through Crossref. |
 | Downloaded from | <https://arxiv.org/pdf/2005.13342v1> (only version; the PDF footer calls it a "Preprint from https://ostendorff.org/pub/") |
 | File | `65-ostendorff-2020-open-legal-data/open-legal-data.pdf` (4 pages) |
 | Code / data | Opened 2026-12-13/14: <https://github.com/openlegaldata> (organisation; `oldp` platform code under the MIT License per its README; `legal-reference-extraction`; `oldp-toolkit`). <https://de.openlegaldata.io/> serves German laws and court decisions through a REST API and an MCP server. The site says its datasets are under the Open Database License (ODbL 1.0) and its code under MIT. Dumps are on Hugging Face, e.g. <https://huggingface.co/datasets/openlegaldata/court-decisions-germany> (German, 100K–1M rows, gated: you must accept conditions to access the files). The 2019 release (<https://openlegaldata.io/research/2019/02/19/court-decision-dataset.html>) has 100,000 decisions and 444,000 citations; its page states no licence. |
@@ -2321,7 +2321,7 @@ The short paper argues that legal information systems are mostly commercial, cou
 
 ### Checks
 
-- "JCDL 2020 (verify)": confirmed. JCDL '20, pp. 385–388, DOI 10.1145/3383583.3398616 (Crossref and the arXiv comment). The ACM page itself was blocked.
+- "JCDL 2020 (verify)": confirmed. JCDL '20, pp. 385–388, DOI 10.1145/3383583.3398616 (Crossref and the arXiv comment). The ACM page itself returned HTTP 403.
 - "Note what data it offers and under what licence": in 2020 the paper offered laws and court decisions with extracted metadata (more than 250,000 documents), citations and NER, plus source code. The paper states no licence. Today the platform says its datasets are ODbL 1.0 and its code is MIT; the Hugging Face dumps are gated behind accepting conditions. ODbL is share-alike for databases, which matters if the thesis benchmark redistributes derived data. Historical law versions are not mentioned in the paper or on the home page; this is unverified.
 
 ---
@@ -2337,7 +2337,7 @@ The short paper argues that legal information systems are mostly commercial, cou
 | Venue | preprint (arXiv), cs.SE; no venue comment or journal reference. The PDF's DOE notice mentions "the publisher, by accepting the article for publication", but names no venue. |
 | Theme | Building-code and regulatory compliance checking |
 | Type | preprint (case study) |
-| Landing page | <https://arxiv.org/abs/2510.02634>: checked 2026-12-13 with Playwright: HTTP 200, title and five authors match |
+| Landing page | <https://arxiv.org/abs/2510.02634>: checked 2026-12-13: HTTP 200, title and five authors match |
 | Downloaded from | <https://arxiv.org/pdf/2510.02634v1> (only version) |
 | File | `66-wan-2025-building-code-review/building-code-review.pdf` (19 pages) |
 | Code / data | none found (no repository or data link in the paper) |
@@ -2354,7 +2354,7 @@ The paper proposes an agent framework for automated code review in which LLM age
 
 ### Checks
 
-- Search-summary claim "Compares tool-calling agents over MCP with RAG for ASHRAE 90.1-2022 compliance": broadly confirmed, but it overstates the evidence. The MCP-vs-RAG comparison is a qualitative demonstration on a single lighting-power query (Fig. 7, pp. 12–14), not a systematic comparison. The cross-model test measures latency and tokens only (Fig. 6). The abstract's claim that "MCP agent pipelines perform better than RAG reasoning pipelines" rests on that one example.
+- The description "Compares tool-calling agents over MCP with RAG for ASHRAE 90.1-2022 compliance": broadly confirmed, but it overstates the evidence. The MCP-vs-RAG comparison is a qualitative demonstration on a single lighting-power query (Fig. 7, pp. 12–14), not a systematic comparison. The cross-model test measures latency and tokens only (Fig. 6). The abstract's claim that "MCP agent pipelines perform better than RAG reasoning pipelines" rests on that one example.
 - Citation: authors, title and arXiv ID are correct; it is a 2025 preprint (v1, 3 Oct 2025) with no venue found. The PDF has a broken cross-reference ("Error! Reference source not found.", p. 12).
 
 ---
@@ -2370,7 +2370,7 @@ The paper proposes an agent framework for automated code review in which LLM age
 | Venue | Computational Linguistics 49(4), pp. 777–840 (MIT Press); earlier preprint arXiv:2112.12870 (v2, Aug 2022) |
 | Theme | Attribution evaluation and LLM-as-judge |
 | Type | peer-reviewed paper (journal article) |
-| Landing page | <https://aclanthology.org/2023.cl-4.2/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. DOI 10.1162/coli_a_00486. arXiv page <https://arxiv.org/abs/2112.12870> also HTTP 200, same 10 authors. |
+| Landing page | <https://aclanthology.org/2023.cl-4.2/>: checked 2026-12-13: HTTP 200, title and authors match. DOI 10.1162/coli_a_00486. arXiv page <https://arxiv.org/abs/2112.12870> also HTTP 200, same 10 authors. |
 | Downloaded from | <https://aclanthology.org/2023.cl-4.2.pdf> |
 | File | `67-rashkin-2023-ais/ais.pdf` (64 pages) |
 | Code / data | <https://github.com/google-research-datasets/AIS> (annotation guidelines and annotated data; opened, HTTP 200) |
@@ -2404,7 +2404,7 @@ The article defines Attributable to Identified Sources (AIS): a generated senten
 | Venue | Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing (EMNLP 2023), pp. 6465–6488; preprint arXiv:2305.14627 (v2, 31 Oct 2023) |
 | Theme | Attribution evaluation and LLM-as-judge |
 | Type | peer-reviewed paper / benchmark |
-| Landing page | <https://aclanthology.org/2023.emnlp-main.398/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. DOI 10.18653/v1/2023.emnlp-main.398. arXiv page <https://arxiv.org/abs/2305.14627> also HTTP 200. |
+| Landing page | <https://aclanthology.org/2023.emnlp-main.398/>: checked 2026-12-13: HTTP 200, title and authors match. DOI 10.18653/v1/2023.emnlp-main.398. arXiv page <https://arxiv.org/abs/2305.14627> also HTTP 200. |
 | Downloaded from | <https://aclanthology.org/2023.emnlp-main.398.pdf> |
 | File | `68-gao-2023-alce/alce.pdf` (24 pages) |
 | Code / data | <https://github.com/princeton-nlp/ALCE> (opened, HTTP 200) |
@@ -2438,7 +2438,7 @@ ALCE is a benchmark in which a system must retrieve passages from a large corpus
 | Venue | Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics: System Demonstrations (EACL 2024 Demos), pp. 150–158; preprint arXiv:2309.15217 (v2, 28 Apr 2025) |
 | Theme | Attribution evaluation and LLM-as-judge |
 | Type | peer-reviewed paper (system demonstration) |
-| Landing page | <https://aclanthology.org/2024.eacl-demo.16/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match (Anthology title casing "RAGAs"). DOI 10.18653/v1/2024.eacl-demo.16. arXiv page <https://arxiv.org/abs/2309.15217> also HTTP 200. |
+| Landing page | <https://aclanthology.org/2024.eacl-demo.16/>: checked 2026-12-13: HTTP 200, title and authors match (Anthology title casing "RAGAs"). DOI 10.18653/v1/2024.eacl-demo.16. arXiv page <https://arxiv.org/abs/2309.15217> also HTTP 200. |
 | Downloaded from | <https://aclanthology.org/2024.eacl-demo.16.pdf> |
 | File | `69-es-2024-ragas/ragas.pdf` (9 pages) |
 | Code / data | <https://github.com/explodinggradients/ragas> (opened; now redirects to <https://github.com/vibrantlabsai/ragas>); WikiEval dataset <https://huggingface.co/datasets/explodinggradients/WikiEval> (opened; redirects to `vibrantlabsai/WikiEval`) |
@@ -2473,7 +2473,7 @@ RAGAS is a toolkit for reference-free evaluation of RAG pipelines, with three LL
 | Venue | Advances in Neural Information Processing Systems 36 (NeurIPS 2023), Datasets and Benchmarks Track, pp. 46595–46623; preprint arXiv:2306.05685 (v4, 24 Dec 2023) |
 | Theme | Attribution evaluation and LLM-as-judge |
 | Type | peer-reviewed paper / benchmark |
-| Landing page | <https://proceedings.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html>: checked 2026-12-13 with Playwright: HTTP 200, title and 13 authors match; page states "Datasets and Benchmarks Track". DOI 10.52202/075280-2020. arXiv page <https://arxiv.org/abs/2306.05685> also HTTP 200. |
+| Landing page | <https://proceedings.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html>: checked 2026-12-13: HTTP 200, title and 13 authors match; page states "Datasets and Benchmarks Track". DOI 10.52202/075280-2020. arXiv page <https://arxiv.org/abs/2306.05685> also HTTP 200. |
 | Downloaded from | <https://proceedings.neurips.cc/paper_files/paper/2023/file/91f18a1287b398d378ef22505bf41832-Paper-Datasets_and_Benchmarks.pdf> |
 | File | `70-zheng-2023-llm-as-judge/llm-as-judge.pdf` (29 pages) |
 | Code / data | <https://github.com/lm-sys/FastChat/tree/main/fastchat/llm_judge> (MT-bench questions, 3K expert votes, 30K Arena conversations; opened, HTTP 200) |
@@ -2507,7 +2507,7 @@ The paper asks whether strong LLMs can replace humans in judging open-ended chat
 | Venue | Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (ACL 2025), Volume 2: Short Papers, pp. 238–255; preprint arXiv:2406.18403 (v3, 2 Jun 2025) |
 | Theme | Attribution evaluation and LLM-as-judge |
 | Type | peer-reviewed paper / benchmark |
-| Landing page | <https://aclanthology.org/2025.acl-short.20/>: checked 2026-12-13 with Playwright: HTTP 200, title and 20 authors match. DOI 10.18653/v1/2025.acl-short.20. arXiv page <https://arxiv.org/abs/2406.18403> also HTTP 200. |
+| Landing page | <https://aclanthology.org/2025.acl-short.20/>: checked 2026-12-13: HTTP 200, title and 20 authors match. DOI 10.18653/v1/2025.acl-short.20. arXiv page <https://arxiv.org/abs/2406.18403> also HTTP 200. |
 | Downloaded from | <https://aclanthology.org/2025.acl-short.20.pdf> |
 | File | `71-bavaresco-2025-llm-judges/llm-judges.pdf` (18 pages) |
 | Code / data | <https://github.com/dmg-illc/JUDGE-BENCH> (opened, HTTP 200) |
@@ -2542,7 +2542,7 @@ The paper builds JUDGE-BENCH, 20 English (or English-paired) datasets with human
 | Venue | Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (ACL 2018), Volume 1: Long Papers, pp. 1383–1392 |
 | Theme | Significance, power and annotator agreement |
 | Type | peer-reviewed paper (position/survey paper) |
-| Landing page | <https://aclanthology.org/P18-1128/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. DOI 10.18653/v1/P18-1128. |
+| Landing page | <https://aclanthology.org/P18-1128/>: checked 2026-12-13: HTTP 200, title and authors match. DOI 10.18653/v1/P18-1128. |
 | Downloaded from | <https://aclanthology.org/P18-1128.pdf> |
 | File | `72-dror-2018-significance/significance.pdf` (10 pages) |
 | Code / data | <https://github.com/rtmdrr/testSignificanceNLP> (implementations of the tests; opened, HTTP 200) |
@@ -2575,7 +2575,7 @@ The paper explains how to choose a significance test when comparing two NLP syst
 | Venue | Proceedings of the 2004 Conference on Empirical Methods in Natural Language Processing (EMNLP 2004), pp. 388–395, Barcelona |
 | Theme | Significance, power and annotator agreement |
 | Type | peer-reviewed paper |
-| Landing page | <https://aclanthology.org/W04-3250/>: checked 2026-12-13 with Playwright: HTTP 200, title and author match. No DOI listed. |
+| Landing page | <https://aclanthology.org/W04-3250/>: checked 2026-12-13: HTTP 200, title and author match. No DOI listed. |
 | Downloaded from | <https://aclanthology.org/W04-3250.pdf> |
 | File | `73-koehn-2004-significance/significance.pdf` (8 pages) |
 | Code / data | none found |
@@ -2609,7 +2609,7 @@ BLEU is a corpus-level score, not a mean of per-sentence scores, so the usual t-
 | Venue | Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP 2020), pp. 9263–9274 (online) |
 | Theme | Significance, power and annotator agreement |
 | Type | peer-reviewed paper |
-| Landing page | <https://aclanthology.org/2020.emnlp-main.745/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. DOI 10.18653/v1/2020.emnlp-main.745. |
+| Landing page | <https://aclanthology.org/2020.emnlp-main.745/>: checked 2026-12-13: HTTP 200, title and authors match. DOI 10.18653/v1/2020.emnlp-main.745. |
 | Downloaded from | <https://aclanthology.org/2020.emnlp-main.745.pdf> |
 | File | `74-card-2020-statistical-power/statistical-power.pdf` (12 pages) |
 | Code / data | <https://github.com/dallascard/NLP-power-analysis> (power-analysis notebooks; opened, HTTP 200) |
@@ -2642,7 +2642,7 @@ The paper argues that many NLP experiments are underpowered: they are unlikely t
 | Venue | preprint (arXiv), arXiv:2411.00640 [stat.AP], v1 (1 Nov 2024; PDF dated 4 Nov 2024); no peer-reviewed venue found |
 | Theme | Significance, power and annotator agreement |
 | Type | preprint |
-| Landing page | <https://arxiv.org/abs/2411.00640>: checked 2026-12-13 with Playwright: HTTP 200, title and author match. Only v1 exists; arXiv comment "14 pages". |
+| Landing page | <https://arxiv.org/abs/2411.00640>: checked 2026-12-13: HTTP 200, title and author match. Only v1 exists; arXiv comment "14 pages". |
 | Downloaded from | <https://arxiv.org/pdf/2411.00640v1> |
 | File | `75-miller-2024-error-bars/error-bars.pdf` (14 pages) |
 | Code / data | none found in the paper |
@@ -2675,7 +2675,7 @@ The paper treats eval questions as a random sample from an unseen super-populati
 | Venue | Computational Linguistics 34(4), pp. 555–596 (MIT Press) |
 | Theme | Significance, power and annotator agreement |
 | Type | survey (peer-reviewed journal article) |
-| Landing page | <https://aclanthology.org/J08-4004/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Anthology title carries the prefix "Survey Article:". DOI 10.1162/coli.07-034-R2. |
+| Landing page | <https://aclanthology.org/J08-4004/>: checked 2026-12-13: HTTP 200, title and authors match. Anthology title carries the prefix "Survey Article:". DOI 10.1162/coli.07-034-R2. |
 | Downloaded from | <https://aclanthology.org/J08-4004.pdf> |
 | File | `76-artstein-2008-inter-coder-agreement/inter-coder-agreement.pdf` (42 pages) |
 | Code / data | none found |
@@ -2709,7 +2709,7 @@ The article surveys chance-corrected agreement coefficients for corpus annotatio
 | Venue | University of Pennsylvania ScholarlyCommons, Departmental Papers (ASC), Annenberg School for Communication, item 42 (not peer reviewed) |
 | Theme | Significance, power and annotator agreement |
 | Type | technical note / departmental working paper |
-| Landing page | <https://repository.upenn.edu/asc_papers/43> (redirects to <https://repository.upenn.edu/items/034a6030-c584-4d14-9d3d-7b7e8d16df20>; permalink <https://repository.upenn.edu/handle/20.500.14332/2089>): checked 2026-12-13 with Playwright: HTTP 200, title and author match. Full record: dc.date.issued 2011-01-25, dc.date.submitted 2008-01-22, collection "Departmental Papers (ASC)", file `mwebreliability4.pdf` (355.92 KB). |
+| Landing page | <https://repository.upenn.edu/asc_papers/43> (redirects to <https://repository.upenn.edu/items/034a6030-c584-4d14-9d3d-7b7e8d16df20>; permalink <https://repository.upenn.edu/handle/20.500.14332/2089>): checked 2026-12-13: HTTP 200, title and author match. Full record: dc.date.issued 2011-01-25, dc.date.submitted 2008-01-22, collection "Departmental Papers (ASC)", file `mwebreliability4.pdf` (355.92 KB). |
 | Downloaded from | <https://repository.upenn.edu/bitstreams/0421f871-f005-4322-b06a-a66bec328e3b/download> (served from `https://repository.upenn.edu/server/api/core/bitstreams/0421f871-f005-4322-b06a-a66bec328e3b/content`) |
 | File | `77-krippendorff-2011-alpha/alpha.pdf` (10 pages) |
 | Code / data | none in the note itself; it points to Andrew Hayes's KALPHA SPSS/SAS macros at http://www.afhayes.com (p. 10; link not opened) |
@@ -2727,7 +2727,7 @@ This short note shows step by step how to compute Krippendorff's alpha, defined 
 ### Checks
 
 - Official repository page and PDF: found (UPenn ScholarlyCommons, asc_papers/43; PDF from the repository bitstream).
-- Year: 2011 confirmed for this version (title page "2011.1.25", repository date issued 2011-01-25). The record was first submitted in 2008, so earlier versions existed. A later revision with a literature update dated 2013.9.13 is reported on the Annenberg School site (<https://www.asc.upenn.edu/sites/default/files/2021-03/Computing%20Krippendorff%27s%20Alpha-Reliability.pdf>). That page was BLOCKED by a Cloudflare bot check on 2026-12-13, so the 2013 version was not verified or downloaded.
+- Year: 2011 confirmed for this version (title page "2011.1.25", repository date issued 2011-01-25). The record was first submitted in 2008, so earlier versions existed. A later revision with a literature update dated 2013.9.13 is reported on the Annenberg School site (<https://www.asc.upenn.edu/sites/default/files/2021-03/Computing%20Krippendorff%27s%20Alpha-Reliability.pdf>). That page did not load on 2026-12-13, so the 2013 version was not verified or downloaded.
 - Type: a departmental note, not peer reviewed. The citation as "departmental paper" is correct.
 - Version label: the repository file name is `mwebreliability4.pdf`; the PDF itself has no version number. A "postprint" label mentioned elsewhere online was not visible in the record fields read here.
 
@@ -2744,7 +2744,7 @@ This short note shows step by step how to compute Krippendorff's alpha, defined 
 | Venue | Findings of the Association for Computational Linguistics: ACL 2024 (Bangkok), pp. 11065–11082 |
 | Theme | Synthetic benchmarks and data contamination |
 | Type | survey (peer-reviewed, Findings) |
-| Landing page | <https://aclanthology.org/2024.findings-acl.658/>: checked 2026-12-13 with Playwright: HTTP 200, title and all seven authors match, Findings of ACL 2024, pages 11065–11082, DOI 10.18653/v1/2024.findings-acl.658. arXiv page <https://arxiv.org/abs/2406.15126> also checked (HTTP 200, same title and authors, only v1, 14 Jun 2024). |
+| Landing page | <https://aclanthology.org/2024.findings-acl.658/>: checked 2026-12-13: HTTP 200, title and all seven authors match, Findings of ACL 2024, pages 11065–11082, DOI 10.18653/v1/2024.findings-acl.658. arXiv page <https://arxiv.org/abs/2406.15126> also checked (HTTP 200, same title and authors, only v1, 14 Jun 2024). |
 | Downloaded from | <https://aclanthology.org/2024.findings-acl.658.pdf> |
 | File | `78-long-2024-synthetic-data-survey/synthetic-data-survey.pdf` (18 pages) |
 | Code / data | none found (the paper links no repository) |
@@ -2774,7 +2774,7 @@ Venue: the proposal's "Findings of ACL 2024 (verify)" is confirmed (ACL Antholog
 | Venue | Findings of the Association for Computational Linguistics: EMNLP 2023, pp. 10776–10787 |
 | Theme | Synthetic benchmarks and data contamination |
 | Type | peer-reviewed paper (position paper, Findings) |
-| Landing page | <https://aclanthology.org/2023.findings-emnlp.722/>: checked 2026-12-13 with Playwright: HTTP 200, title and all six authors match (the Anthology lists the second author as "Jon Campos"; the PDF and arXiv give "Jon Ander Campos"), Findings of EMNLP 2023, pages 10776–10787, DOI 10.18653/v1/2023.findings-emnlp.722. arXiv page <https://arxiv.org/abs/2310.18018> also checked (HTTP 200, same title and authors, only v1, 27 Oct 2023). |
+| Landing page | <https://aclanthology.org/2023.findings-emnlp.722/>: checked 2026-12-13: HTTP 200, title and all six authors match (the Anthology lists the second author as "Jon Campos"; the PDF and arXiv give "Jon Ander Campos"), Findings of EMNLP 2023, pages 10776–10787, DOI 10.18653/v1/2023.findings-emnlp.722. arXiv page <https://arxiv.org/abs/2310.18018> also checked (HTTP 200, same title and authors, only v1, 27 Oct 2023). |
 | Downloaded from | <https://aclanthology.org/2023.findings-emnlp.722.pdf> |
 | File | `79-sainz-2023-contamination/contamination.pdf` (12 pages) |
 | Code / data | LM Contamination Index (registry of contamination evidence, cited on p. 1): <https://hitz-zentroa.github.io/lm-contamination/> (opened 2026-12-14: HTTP 200, "LM Contamination Index") |
@@ -2804,7 +2804,7 @@ Venue: the proposal's "Findings of EMNLP 2023 (verify)" is confirmed (ACL Anthol
 | Venue | Communications of the ACM 64(12), pp. 86–92 (December 2021); downloaded file is arXiv v8, which says "Published in CACM in December, 2021" |
 | Theme | Synthetic benchmarks and data contamination |
 | Type | peer-reviewed paper (journal article) |
-| Landing page | <https://arxiv.org/abs/1803.09010>: checked 2026-12-13 with Playwright: HTTP 200, title and all seven authors match; latest version v8 (1 Dec 2021); comment "Published in CACM in December, 2021". The CACM DOI page <https://doi.org/10.1145/3458723> was BLOCKED (redirects to dl.acm.org, HTTP 403, Cloudflare "Just a moment…"); journal, volume 64, issue 12, pages 86–92 and authors were confirmed through the Crossref API instead. |
+| Landing page | <https://arxiv.org/abs/1803.09010>: checked 2026-12-13: HTTP 200, title and all seven authors match; latest version v8 (1 Dec 2021); comment "Published in CACM in December, 2021". The CACM DOI page <https://doi.org/10.1145/3458723> was not accessible (redirects to dl.acm.org, HTTP 403); journal, volume 64, issue 12, pages 86–92 and authors were confirmed through the Crossref API instead. |
 | Downloaded from | <https://arxiv.org/pdf/1803.09010v8> |
 | File | `80-gebru-2021-datasheets/datasheets.pdf` (18 pages) |
 | Code / data | none (the paper is a question template; an example datasheet for the Pang and Lee polarity dataset is in the appendix, pp. 14–18) |
@@ -2821,6 +2821,6 @@ The paper proposes that every dataset ship with a "datasheet", by analogy with e
 
 ### Checks
 
-Citation confirmed: Communications of the ACM 64(12), December 2021, pp. 86–92 (pages added via Crossref), DOI 10.1145/3458723. "Gebru, T., et al." expands to the seven authors above. The downloaded file is arXiv v8 (the latest), which is the CACM-era version but not the CACM typeset version; page numbers in this entry refer to the arXiv PDF. The ACM Digital Library page could not be opened by the checker (Cloudflare), so the CACM version itself was not inspected. No issues with the stated reason for inclusion.
+Citation confirmed: Communications of the ACM 64(12), December 2021, pp. 86–92 (pages added via Crossref), DOI 10.1145/3458723. "Gebru, T., et al." expands to the seven authors above. The downloaded file is arXiv v8 (the latest), which is the CACM-era version but not the CACM typeset version; page numbers in this entry refer to the arXiv PDF. The ACM Digital Library page could not be opened (HTTP 403), so the CACM version itself was not inspected. No issues with the stated reason for inclusion.
 
 ---

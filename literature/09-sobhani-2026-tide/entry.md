@@ -7,7 +7,7 @@
 | Venue | preprint (arXiv, v3, 25 Aug 2026). The GitHub repo description says "[EACL'27 (Findings)]"; neither the PDF nor the arXiv record states an acceptance |
 | Theme | Benchmarks |
 | Type | benchmark (preprint) |
-| Landing page | <https://arxiv.org/abs/2608.08512>: checked 2026-12-13 with Playwright: HTTP 200, title and all seven authors match |
+| Landing page | <https://arxiv.org/abs/2608.08512>: checked 2026-12-13: HTTP 200, title and all seven authors match |
 | Downloaded from | <https://arxiv.org/pdf/2608.08512v3> |
 | File | `09-sobhani-2026-tide/tide.pdf` (36 pages) |
 | Code / data | <https://github.com/icsetepa44/TIDE> (pipeline code and a "TIDE DATA" folder; MIT licence) and <https://huggingface.co/datasets/mahbubhimel/TIDE> (HTTP 200, gated: users must accept conditions; card says MIT). Licence conflict: the paper (App. A.2.1, p. 13) says the data are released under CC BY-NC-SA 4.0 because the National Board of Revenue's permission covers academic research only. Treat the data as research-only and non-commercial. |

@@ -7,7 +7,7 @@
 | Venue | Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing (EMNLP 2021), pp. 7052–7063 |
 | Theme | Knowledge conflicts and outdated context |
 | Type | peer-reviewed paper |
-| Landing page | <https://aclanthology.org/2021.emnlp-main.565/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2109.05052> (HTTP 200, latest v2, 12 Jan 2022; comment "Accepted to Empirical Methods in Natural Language Processing (EMNLP) 2021") |
+| Landing page | <https://aclanthology.org/2021.emnlp-main.565/>: checked 2026-12-13: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2109.05052> (HTTP 200, latest v2, 12 Jan 2022; comment "Accepted to Empirical Methods in Natural Language Processing (EMNLP) 2021") |
 | Downloaded from | <https://aclanthology.org/2021.emnlp-main.565.pdf> |
 | File | `52-longpre-2021-knowledge-conflicts/knowledge-conflicts.pdf` (12 pages) |
 | Code / data | <https://github.com/apple/ml-knowledge-conflicts> (opened, HTTP 200; now served as apple-aiml-research/ml-knowledge-conflicts) |

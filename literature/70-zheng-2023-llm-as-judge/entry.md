@@ -7,7 +7,7 @@
 | Venue | Advances in Neural Information Processing Systems 36 (NeurIPS 2023), Datasets and Benchmarks Track, pp. 46595–46623; preprint arXiv:2306.05685 (v4, 24 Dec 2023) |
 | Theme | Attribution evaluation and LLM-as-judge |
 | Type | peer-reviewed paper / benchmark |
-| Landing page | <https://proceedings.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html>: checked 2026-12-13 with Playwright: HTTP 200, title and 13 authors match; page states "Datasets and Benchmarks Track". DOI 10.52202/075280-2020. arXiv page <https://arxiv.org/abs/2306.05685> also HTTP 200. |
+| Landing page | <https://proceedings.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html>: checked 2026-12-13: HTTP 200, title and 13 authors match; page states "Datasets and Benchmarks Track". DOI 10.52202/075280-2020. arXiv page <https://arxiv.org/abs/2306.05685> also HTTP 200. |
 | Downloaded from | <https://proceedings.neurips.cc/paper_files/paper/2023/file/91f18a1287b398d378ef22505bf41832-Paper-Datasets_and_Benchmarks.pdf> |
 | File | `70-zheng-2023-llm-as-judge/llm-as-judge.pdf` (29 pages) |
 | Code / data | <https://github.com/lm-sys/FastChat/tree/main/fastchat/llm_judge> (MT-bench questions, 3K expert votes, 30K Arena conversations; opened, HTTP 200) |

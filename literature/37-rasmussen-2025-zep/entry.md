@@ -7,7 +7,7 @@
 | Venue | preprint (arXiv), cs.CL |
 | Theme | Temporal memory and knowledge graphs (contrast only) |
 | Type | preprint (industry system paper) |
-| Landing page | <https://arxiv.org/abs/2501.13956>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match; no later version |
+| Landing page | <https://arxiv.org/abs/2501.13956>: checked 2026-12-13: HTTP 200, title and authors match; no later version |
 | Downloaded from | <https://arxiv.org/pdf/2501.13956v1> |
 | File | `37-rasmussen-2025-zep/zep.pdf` (12 pages) |
 | Code / data | Graphiti engine: <https://github.com/getzep/graphiti> (opened 2026-12-13: HTTP 200, Apache-2.0). Zep itself is a commercial service. Benchmarks used: DMR (from MemGPT) and LongMemEval. The paper says its experiment notebooks "will be made publicly available" (p. 5); not checked further. |

@@ -7,7 +7,7 @@
 | Venue | Transactions of the Association for Computational Linguistics, vol. 13, pp. 529–556 (published 6/2025) |
 | Theme | Conditional answers and abstention |
 | Type | survey (peer-reviewed journal) |
-| Landing page | <https://aclanthology.org/2025.tacl-1.26/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2407.18418> (HTTP 200, latest v3, 12 Feb 2025; comment "TACL 2024") |
+| Landing page | <https://aclanthology.org/2025.tacl-1.26/>: checked 2026-12-13: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2407.18418> (HTTP 200, latest v3, 12 Feb 2025; comment "TACL 2024") |
 | Downloaded from | <https://aclanthology.org/2025.tacl-1.26.pdf> |
 | File | `51-wen-2025-abstention-survey/abstention-survey.pdf` (28 pages) |
 | Code / data | Paper list: <https://github.com/chenjux/abstention> (opened, HTTP 200) |

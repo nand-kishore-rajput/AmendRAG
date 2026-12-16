@@ -7,7 +7,7 @@
 | Venue | Proceedings of the 2004 Conference on Empirical Methods in Natural Language Processing (EMNLP 2004), pp. 388–395, Barcelona |
 | Theme | Significance, power and annotator agreement |
 | Type | peer-reviewed paper |
-| Landing page | <https://aclanthology.org/W04-3250/>: checked 2026-12-13 with Playwright: HTTP 200, title and author match. No DOI listed. |
+| Landing page | <https://aclanthology.org/W04-3250/>: checked 2026-12-13: HTTP 200, title and author match. No DOI listed. |
 | Downloaded from | <https://aclanthology.org/W04-3250.pdf> |
 | File | `73-koehn-2004-significance/significance.pdf` (8 pages) |
 | Code / data | none found |

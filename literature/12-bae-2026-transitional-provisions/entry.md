@@ -7,7 +7,7 @@
 | Venue | Preprint (arXiv); "Submitted to Artificial Intelligence and Law" per the arXiv comment (not yet accepted) |
 | Theme | Benchmarks: which version applies |
 | Type | Preprint (benchmark / test bed) |
-| Landing page | <https://arxiv.org/abs/2611.24055>: checked 2026-12-13 with Playwright: HTTP 200, title and author match. Single author; v1 of 18 Nov 2026 is the only version. |
+| Landing page | <https://arxiv.org/abs/2611.24055>: checked 2026-12-13: HTTP 200, title and author match. Single author; v1 of 18 Nov 2026 is the only version. |
 | Downloaded from | <https://arxiv.org/pdf/2611.24055v1> |
 | File | `12-bae-2026-transitional-provisions/transitional-provisions.pdf` (51 pages) |
 | Code / data | <https://github.com/nepersoned/lextemporis> (loads; code, data, prompts and model responses). The repo title uses an older paper title ("LexTemporis: Grading Executable Legal Rules Against Answer Keys Independent of the Grader's Reading"). |

@@ -4,10 +4,10 @@
 |---|---|
 | Authors | Denis Merigoux, Nicolas Chataing, Jonathan Protzenko |
 | Year | 2021 |
-| Venue | Proceedings of the ACM on Programming Languages 5 (ICFP), Article 77, 29 pp. (article number from a search result quoting the HAL record; the ACM page was blocked, see Checks) |
+| Venue | Proceedings of the ACM on Programming Languages 5 (ICFP), Article 77, 29 pp. (article number from a search result quoting the HAL record; the ACM page was not accessible, see Checks) |
 | Theme | Neuro-symbolic methods and rules as code |
 | Type | Peer-reviewed paper (journal-published conference paper) |
-| Landing page | <https://arxiv.org/abs/2103.03198>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match; links DOI 10.1145/3473582. 🚫 BLOCKED: <https://doi.org/10.1145/3473582> → dl.acm.org showed a Cloudflare "Just a moment..." page (HTTP 403). HAL (hal.inria.fr/hal-03159939) and DBLP were blocked by an Anubis bot check. Microsoft Research page <https://www.microsoft.com/en-us/research/publication/catala-a-programming-language-for-the-law/> loads and says "ICFP 2021, July 2021". |
+| Landing page | <https://arxiv.org/abs/2103.03198>: checked 2026-12-13: HTTP 200, title and authors match; links DOI 10.1145/3473582. Not accessible: <https://doi.org/10.1145/3473582> → dl.acm.org (HTTP 403). HAL (hal.inria.fr/hal-03159939) and DBLP did not load. Microsoft Research page <https://www.microsoft.com/en-us/research/publication/catala-a-programming-language-for-the-law/> loads and says "ICFP 2021, July 2021". |
 | Downloaded from | <https://arxiv.org/pdf/2103.03198v2> |
 | File | `36-merigoux-2021-catala/catala.pdf` (29 pages, arXiv v2 of 2 Jul 2021) |
 | Code / data | <https://github.com/CatalaLang/catala> (loads; compiler); artifact <https://doi.org/10.5281/zenodo.4775161> (loads; Zenodo, v1.0.0, 20 May 2021) |
@@ -31,5 +31,5 @@ How Catala handles exceptions and legal change over time (the question on the li
 ### Checks
 
 - Citation (authors, 2021, PACMPL 5 ICFP, arXiv:2103.03198): confirmed from the arXiv page (DOI 10.1145/3473582) and the Microsoft Research page (ICFP 2021). Article number 77 (pp. 77:1–29) comes from a web-search result quoting the HAL record; I could not open ACM, HAL or DBLP to confirm it.
-- BLOCKED: <https://doi.org/10.1145/3473582> (ACM DL, Cloudflare). The publisher's open-access PDF (<https://dl.acm.org/doi/pdf/10.1145/3473582>) was also blocked; arXiv v2 (2 Jul 2021) was used instead. arXiv v2 carries no PACMPL header, so page layout and minor wording may differ from the published version.
+- Not accessible: <https://doi.org/10.1145/3473582> (ACM DL, HTTP 403). The publisher's open-access PDF (<https://dl.acm.org/doi/pdf/10.1145/3473582>) was also not accessible; arXiv v2 (2 Jul 2021) was used instead. arXiv v2 carries no PACMPL header, so page layout and minor wording may differ from the published version.
 - "Note how Catala handles exceptions and legal change over time": exceptions confirmed as the core feature; change over time not addressed in this paper (see above).

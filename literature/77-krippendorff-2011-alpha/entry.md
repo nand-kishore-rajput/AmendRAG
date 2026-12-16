@@ -7,7 +7,7 @@
 | Venue | University of Pennsylvania ScholarlyCommons, Departmental Papers (ASC), Annenberg School for Communication, item 42 (not peer reviewed) |
 | Theme | Significance, power and annotator agreement |
 | Type | technical note / departmental working paper |
-| Landing page | <https://repository.upenn.edu/asc_papers/43> (redirects to <https://repository.upenn.edu/items/034a6030-c584-4d14-9d3d-7b7e8d16df20>; permalink <https://repository.upenn.edu/handle/20.500.14332/2089>): checked 2026-12-13 with Playwright: HTTP 200, title and author match. Full record: dc.date.issued 2011-01-25, dc.date.submitted 2008-01-22, collection "Departmental Papers (ASC)", file `mwebreliability4.pdf` (355.92 KB). |
+| Landing page | <https://repository.upenn.edu/asc_papers/43> (redirects to <https://repository.upenn.edu/items/034a6030-c584-4d14-9d3d-7b7e8d16df20>; permalink <https://repository.upenn.edu/handle/20.500.14332/2089>): checked 2026-12-13: HTTP 200, title and author match. Full record: dc.date.issued 2011-01-25, dc.date.submitted 2008-01-22, collection "Departmental Papers (ASC)", file `mwebreliability4.pdf` (355.92 KB). |
 | Downloaded from | <https://repository.upenn.edu/bitstreams/0421f871-f005-4322-b06a-a66bec328e3b/download> (served from `https://repository.upenn.edu/server/api/core/bitstreams/0421f871-f005-4322-b06a-a66bec328e3b/content`) |
 | File | `77-krippendorff-2011-alpha/alpha.pdf` (10 pages) |
 | Code / data | none in the note itself; it points to Andrew Hayes's KALPHA SPSS/SAS macros at http://www.afhayes.com (p. 10; link not opened) |
@@ -25,6 +25,6 @@ This short note shows step by step how to compute Krippendorff's alpha, defined 
 ### Checks
 
 - Official repository page and PDF: found (UPenn ScholarlyCommons, asc_papers/43; PDF from the repository bitstream).
-- Year: 2011 confirmed for this version (title page "2011.1.25", repository date issued 2011-01-25). The record was first submitted in 2008, so earlier versions existed. A later revision with a literature update dated 2013.9.13 is reported on the Annenberg School site (<https://www.asc.upenn.edu/sites/default/files/2021-03/Computing%20Krippendorff%27s%20Alpha-Reliability.pdf>). That page was BLOCKED by a Cloudflare bot check on 2026-12-13, so the 2013 version was not verified or downloaded.
+- Year: 2011 confirmed for this version (title page "2011.1.25", repository date issued 2011-01-25). The record was first submitted in 2008, so earlier versions existed. A later revision with a literature update dated 2013.9.13 is reported on the Annenberg School site (<https://www.asc.upenn.edu/sites/default/files/2021-03/Computing%20Krippendorff%27s%20Alpha-Reliability.pdf>). That page did not load on 2026-12-13, so the 2013 version was not verified or downloaded.
 - Type: a departmental note, not peer reviewed. The citation as "departmental paper" is correct.
 - Version label: the repository file name is `mwebreliability4.pdf`; the PDF itself has no version number. A "postprint" label mentioned elsewhere online was not visible in the record fields read here.

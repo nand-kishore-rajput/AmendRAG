@@ -7,7 +7,7 @@
 | Venue | Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (ACL 2025), Volume 2: Short Papers, pp. 238–255; preprint arXiv:2406.18403 (v3, 2 Jun 2025) |
 | Theme | Attribution evaluation and LLM-as-judge |
 | Type | peer-reviewed paper / benchmark |
-| Landing page | <https://aclanthology.org/2025.acl-short.20/>: checked 2026-12-13 with Playwright: HTTP 200, title and 20 authors match. DOI 10.18653/v1/2025.acl-short.20. arXiv page <https://arxiv.org/abs/2406.18403> also HTTP 200. |
+| Landing page | <https://aclanthology.org/2025.acl-short.20/>: checked 2026-12-13: HTTP 200, title and 20 authors match. DOI 10.18653/v1/2025.acl-short.20. arXiv page <https://arxiv.org/abs/2406.18403> also HTTP 200. |
 | Downloaded from | <https://aclanthology.org/2025.acl-short.20.pdf> |
 | File | `71-bavaresco-2025-llm-judges/llm-judges.pdf` (18 pages) |
 | Code / data | <https://github.com/dmg-illc/JUDGE-BENCH> (opened, HTTP 200) |

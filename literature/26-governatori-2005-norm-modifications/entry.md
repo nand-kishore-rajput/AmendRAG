@@ -7,7 +7,7 @@
 | Venue | Legal Knowledge and Information Systems: JURIX 2005, the Eighteenth Annual Conference (eds. M.-F. Moens and P. Spyns), Frontiers in Artificial Intelligence and Applications vol. 134, IOS Press, pp. 13–22 |
 | Theme | Models of legal change and time |
 | Type | peer-reviewed paper |
-| Landing page | <https://jurix.nl/pdf/j05-03.pdf>: checked 2026-12-13 with Playwright: HTTP 200, serves the PDF directly (JURIX Foundation site); title and all five authors match. No IOS Press DOI page was found for this volume. Pages 13–22 confirmed from the DBLP table of contents (<https://vldb.org/dblp/db/conf/jurix/jurix2005.html>, via WebFetch) and the first author's publication list (<http://www.governatori.net/publications.html>). |
+| Landing page | <https://jurix.nl/pdf/j05-03.pdf>: checked 2026-12-13: HTTP 200, serves the PDF directly (JURIX Foundation site); title and all five authors match. No IOS Press DOI page was found for this volume. Pages 13–22 confirmed from the DBLP table of contents (<https://vldb.org/dblp/db/conf/jurix/jurix2005.html>, via WebFetch) and the first author's publication list (<http://www.governatori.net/publications.html>). |
 | Downloaded from | <https://jurix.nl/pdf/j05-03.pdf> |
 | File | `26-governatori-2005-norm-modifications/norm-modifications.pdf` (10 pages) |
 | Code / data | none found |

@@ -7,7 +7,7 @@
 | Venue | preprint (arXiv), arXiv:2411.00640 [stat.AP], v1 (1 Nov 2024; PDF dated 4 Nov 2024); no peer-reviewed venue found |
 | Theme | Significance, power and annotator agreement |
 | Type | preprint |
-| Landing page | <https://arxiv.org/abs/2411.00640>: checked 2026-12-13 with Playwright: HTTP 200, title and author match. Only v1 exists; arXiv comment "14 pages". |
+| Landing page | <https://arxiv.org/abs/2411.00640>: checked 2026-12-13: HTTP 200, title and author match. Only v1 exists; arXiv comment "14 pages". |
 | Downloaded from | <https://arxiv.org/pdf/2411.00640v1> |
 | File | `75-miller-2024-error-bars/error-bars.pdf` (14 pages) |
 | Code / data | none found in the paper |

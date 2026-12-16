@@ -7,7 +7,7 @@
 | Venue | Language Resources and Evaluation 47(2), 269–298 |
 | Theme | LLM information extraction and structured output |
 | Type | peer-reviewed journal article |
-| Landing page | <https://doi.org/10.1007/s10579-012-9179-y> → <https://link.springer.com/article/10.1007/s10579-012-9179-y>: checked 2026-12-13 with Playwright: HTTP 200, title, authors, volume, issue and pages match |
+| Landing page | <https://doi.org/10.1007/s10579-012-9179-y> → <https://link.springer.com/article/10.1007/s10579-012-9179-y>: checked 2026-12-13: HTTP 200, title, authors, volume, issue and pages match |
 | Downloaded from | <https://link.springer.com/content/pdf/10.1007/s10579-012-9179-y.pdf>. This is the publisher PDF, fetched 2026-12-14 through the University of Kaiserslautern library subscription. It is not open access; the authors' former self-archived copy now returns 404. |
 | File | `60-strotgen-2013-heideltime/heideltime.pdf` (30 pages, licensed publisher copy) |
 | Code / data | <https://github.com/HeidelTime/heideltime> (opened 2026-12-13; public repository with per-language `resources/`). The German WikiWarsDE corpus is public, according to the paper. |

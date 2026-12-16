@@ -7,7 +7,7 @@
 | Venue | Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP), pp. 6769–6781 |
 | Theme | Sparse, dense and hybrid retrieval |
 | Type | peer-reviewed paper |
-| Landing page | <https://aclanthology.org/2020.emnlp-main.550/>: checked 2026-12-13 with Playwright: HTTP 200, title and all 8 authors match; EMNLP 2020, pages 6769–6781, DOI 10.18653/v1/2020.emnlp-main.550 |
+| Landing page | <https://aclanthology.org/2020.emnlp-main.550/>: checked 2026-12-13: HTTP 200, title and all 8 authors match; EMNLP 2020, pages 6769–6781, DOI 10.18653/v1/2020.emnlp-main.550 |
 | Downloaded from | <https://aclanthology.org/2020.emnlp-main.550.pdf> |
 | File | `43-karpukhin-2020-dpr/dpr.pdf` (13 pages, ACL Anthology version) |
 | Code / data | <https://github.com/facebookresearch/DPR> (named in the paper, footnote 1; HTTP 200 on 2026-12-13; archived by the owner on 31 Oct 2023, read-only) |

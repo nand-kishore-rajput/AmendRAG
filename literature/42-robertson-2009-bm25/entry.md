@@ -7,7 +7,7 @@
 | Venue | Foundations and Trends in Information Retrieval 3(4), 333–389 (as printed on p. 333 of the PDF) |
 | Theme | Sparse, dense and hybrid retrieval |
 | Type | survey (peer-reviewed monograph) |
-| Landing page | <https://doi.org/10.1561/1500000019>: checked 2026-12-13 with Playwright: HTTP 403, redirects to www.emerald.com (the FnT journals are now on Emerald) and shows a Cloudflare "Just a moment..." bot check (BLOCKED). nowpublishers.com/article/Details/INR-019 redirects to the same blocked page. Title and authors confirmed through Crossref and the PDF itself |
+| Landing page | <https://doi.org/10.1561/1500000019>: checked 2026-12-13: HTTP 403, redirects to www.emerald.com (the FnT journals are now on Emerald) and the page did not load. nowpublishers.com/article/Details/INR-019 redirects to the same page. Title and authors confirmed through Crossref and the PDF itself |
 | Downloaded from | <https://www.staff.city.ac.uk/~sbrp622/papers/foundations_bm25_review.pdf> (first author Stephen Robertson's own staff site at City, University of London) |
 | File | `42-robertson-2009-bm25/bm25.pdf` (59 pages; publisher-typeset version with the FnTIR header "Vol. 3, No. 4 (2009) 333–389", DOI 10.1561/1500000019) |
 | Code / data | none (the monograph lists open-source implementations in Section 3.9, p. 369) |
@@ -24,4 +24,4 @@ The monograph presents the Probabilistic Relevance Framework (PRF), the 1970s–
 
 ### Checks
 
-Citation confirmed against the PDF: FnTIR Vol. 3, No. 4 (2009), pp. 333–389, DOI 10.1561/1500000019. Discrepancy: the current Crossref record (publisher now Emerald) gives volume 4, issue 1–2, pages 1–174 and a 17 Sep 2009 date; this conflicts with the printed header and looks like a metadata error after the move to Emerald, so cite 3(4), 333–389. Access: the publisher page is BLOCKED by a Cloudflare check; the copy used is the first author's self-hosted PDF of the typeset version. The file name "foundations_bm25_review.pdf" suggests a review copy, but its header, DOI and page numbering (333–389) match the published version; I did not compare it line by line with the publisher PDF.
+Citation confirmed against the PDF: FnTIR Vol. 3, No. 4 (2009), pp. 333–389, DOI 10.1561/1500000019. Discrepancy: the current Crossref record (publisher now Emerald) gives volume 4, issue 1–2, pages 1–174 and a 17 Sep 2009 date; this conflicts with the printed header and looks like a metadata error after the move to Emerald, so cite 3(4), 333–389. Access: the publisher page was not accessible; the copy used is the first author's self-hosted PDF of the typeset version. The file name "foundations_bm25_review.pdf" suggests a review copy, but its header, DOI and page numbering (333–389) match the published version; I did not compare it line by line with the publisher PDF.

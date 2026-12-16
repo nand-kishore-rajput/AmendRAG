@@ -7,7 +7,7 @@
 | Venue | Proceedings of the Natural Legal Language Processing Workshop 2025 (NLLP 2025), pp. 396–407, ACL |
 | Theme | Legal consolidation |
 | Type | peer-reviewed paper (workshop) |
-| Landing page | <https://aclanthology.org/2025.nllp-1.29/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match |
+| Landing page | <https://aclanthology.org/2025.nllp-1.29/>: checked 2026-12-13: HTTP 200, title and authors match |
 | Downloaded from | <https://aclanthology.org/2025.nllp-1.29.pdf> |
 | File | `19-prior-2025-consolidation-risks/consolidation-risks.pdf` (12 pages) |
 | Code / data | No code or dataset link in the paper or on the landing page. The raw input is the daily archive <https://github.com/QuantLaw/gesetze-im-internet> (opened 2026-12-13: public, BSD-3-Clause, snapshots kept as git tags, 2,185 tags). The 908-pair benchmark itself was not found online. |

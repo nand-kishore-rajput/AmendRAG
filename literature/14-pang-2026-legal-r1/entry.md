@@ -7,7 +7,7 @@
 | Venue | Preprint (arXiv); no venue given (no arXiv comment) |
 | Theme | Agentic retrieval |
 | Type | Preprint |
-| Landing page | <https://arxiv.org/abs/2610.18611>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. v1 of 13 Oct 2026 is the only version. |
+| Landing page | <https://arxiv.org/abs/2610.18611>: checked 2026-12-13: HTTP 200, title and authors match. v1 of 13 Oct 2026 is the only version. |
 | Downloaded from | <https://arxiv.org/pdf/2610.18611v1> |
 | File | `14-pang-2026-legal-r1/legal-r1.pdf` (21 pages) |
 | Code / data | <https://github.com/killerqueen-wonder/Legal-R1> (loads; "agentic retrieval for legal LLM") |

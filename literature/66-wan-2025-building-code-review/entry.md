@@ -7,7 +7,7 @@
 | Venue | preprint (arXiv), cs.SE; no venue comment or journal reference. The PDF's DOE notice mentions "the publisher, by accepting the article for publication", but names no venue. |
 | Theme | Building-code and regulatory compliance checking |
 | Type | preprint (case study) |
-| Landing page | <https://arxiv.org/abs/2510.02634>: checked 2026-12-13 with Playwright: HTTP 200, title and five authors match |
+| Landing page | <https://arxiv.org/abs/2510.02634>: checked 2026-12-13: HTTP 200, title and five authors match |
 | Downloaded from | <https://arxiv.org/pdf/2510.02634v1> (only version) |
 | File | `66-wan-2025-building-code-review/building-code-review.pdf` (19 pages) |
 | Code / data | none found (no repository or data link in the paper) |
@@ -24,5 +24,5 @@ The paper proposes an agent framework for automated code review in which LLM age
 
 ### Checks
 
-- Search-summary claim "Compares tool-calling agents over MCP with RAG for ASHRAE 90.1-2022 compliance": broadly confirmed, but it overstates the evidence. The MCP-vs-RAG comparison is a qualitative demonstration on a single lighting-power query (Fig. 7, pp. 12–14), not a systematic comparison. The cross-model test measures latency and tokens only (Fig. 6). The abstract's claim that "MCP agent pipelines perform better than RAG reasoning pipelines" rests on that one example.
+- The description "Compares tool-calling agents over MCP with RAG for ASHRAE 90.1-2022 compliance": broadly confirmed, but it overstates the evidence. The MCP-vs-RAG comparison is a qualitative demonstration on a single lighting-power query (Fig. 7, pp. 12–14), not a systematic comparison. The cross-model test measures latency and tokens only (Fig. 6). The abstract's claim that "MCP agent pipelines perform better than RAG reasoning pipelines" rests on that one example.
 - Citation: authors, title and arXiv ID are correct; it is a 2025 preprint (v1, 3 Oct 2025) with no venue found. The PDF has a broken cross-reference ("Error! Reference source not found.", p. 12).

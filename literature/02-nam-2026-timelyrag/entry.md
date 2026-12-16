@@ -7,7 +7,7 @@
 | Venue | Findings of the Association for Computational Linguistics: EMNLP 2026, pp. 8414–8430 (ACL Anthology 2026.findings-emnlp.398); also arXiv:2609.11572v1 |
 | Theme | Version- and time-aware RAG |
 | Type | peer-reviewed paper (with synthetic benchmark) |
-| Landing page | <https://arxiv.org/abs/2609.11572>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Published version: <https://aclanthology.org/2026.findings-emnlp.398/> (HTTP 200, same title and six authors, DOI 10.18653/2026.findings-emnlp.398 as given in the page metadata) |
+| Landing page | <https://arxiv.org/abs/2609.11572>: checked 2026-12-13: HTTP 200, title and authors match. Published version: <https://aclanthology.org/2026.findings-emnlp.398/> (HTTP 200, same title and six authors, DOI 10.18653/2026.findings-emnlp.398 as given in the page metadata) |
 | Downloaded from | <https://arxiv.org/pdf/2609.11572v1> |
 | File | `02-nam-2026-timelyrag/timelyrag.pdf` (17 pages) |
 | Code / data | <https://github.com/kaist-dmlab/TimelyRAG> (opened 2026-12-13): code plus `datasets.zip` and `TimelyQABench_datasets.py`; README lists four domains with 30,000 documents and 3,000 queries each. No LICENSE file in the repo, although the paper's Ethics Statement (p. 10) says resources are released "under a permissive open-source license". Data are Korean and LLM-generated. |

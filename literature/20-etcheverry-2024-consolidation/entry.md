@@ -7,7 +7,7 @@
 | Venue | Proceedings of the Natural Legal Language Processing Workshop 2024 (NLLP 2024), pp. 166–175, ACL. Also posted as arXiv:2501.16794v1 (28 Jan 2025). |
 | Theme | Legal consolidation |
 | Type | peer-reviewed paper (workshop) |
-| Landing page | <https://aclanthology.org/2024.nllp-1.13/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match |
+| Landing page | <https://aclanthology.org/2024.nllp-1.13/>: checked 2026-12-13: HTTP 200, title and authors match |
 | Downloaded from | <https://aclanthology.org/2024.nllp-1.13.pdf> |
 | File | `20-etcheverry-2024-consolidation/consolidation.pdf` (10 pages) |
 | Code / data | Dataset: <https://huggingface.co/datasets/DoctrineAI/legal_consolidation> (link taken from the arXiv HTML footnote; checked via the HF API on 2026-12-13: public, not gated, French, licence "ludov.1.0" (presumably Etalab Licence Ouverte; LICENSE file not opened), last modified 2024-03-18). No code found. |

@@ -7,7 +7,7 @@
 | Venue | NeurIPS 2021 Track on Datasets and Benchmarks (Proceedings of the NeurIPS Track on Datasets and Benchmarks, vol. 1, round 2) |
 | Theme | Temporal QA and temporal reasoning |
 | Type | peer-reviewed paper (benchmark) |
-| Landing page | <https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/hash/1f0e3dad99908345f7439f8ffabdffc4-Abstract-round2.html>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match (the page metadata lists William Yang Wang twice, a proceedings-site glitch). Also checked <https://arxiv.org/abs/2108.06314> (HTTP 200, latest v5, 25 Oct 2021; comment "Accepted to NeurIPS21 (dataset track)") and <https://neurips.cc/virtual/2021/29880> (HTTP 200) |
+| Landing page | <https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/hash/1f0e3dad99908345f7439f8ffabdffc4-Abstract-round2.html>: checked 2026-12-13: HTTP 200, title and authors match (the page metadata lists William Yang Wang twice, a proceedings-site glitch). Also checked <https://arxiv.org/abs/2108.06314> (HTTP 200, latest v5, 25 Oct 2021; comment "Accepted to NeurIPS21 (dataset track)") and <https://neurips.cc/virtual/2021/29880> (HTTP 200) |
 | Downloaded from | <https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/file/1f0e3dad99908345f7439f8ffabdffc4-Paper-round2.pdf> |
 | File | `46-chen-2021-timeqa/timeqa.pdf` (13 pages) |
 | Code / data | <https://github.com/wenhuchen/Time-Sensitive-QA> (opened, HTTP 200: "Code and Data for NeurIPS2021 Paper") |

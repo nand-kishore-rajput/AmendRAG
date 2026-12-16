@@ -7,7 +7,7 @@
 | Venue | Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP 2020), pp. 9263–9274 (online) |
 | Theme | Significance, power and annotator agreement |
 | Type | peer-reviewed paper |
-| Landing page | <https://aclanthology.org/2020.emnlp-main.745/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. DOI 10.18653/v1/2020.emnlp-main.745. |
+| Landing page | <https://aclanthology.org/2020.emnlp-main.745/>: checked 2026-12-13: HTTP 200, title and authors match. DOI 10.18653/v1/2020.emnlp-main.745. |
 | Downloaded from | <https://aclanthology.org/2020.emnlp-main.745.pdf> |
 | File | `74-card-2020-statistical-power/statistical-power.pdf` (12 pages) |
 | Code / data | <https://github.com/dallascard/NLP-power-analysis> (power-analysis notebooks; opened, HTTP 200) |

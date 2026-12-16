@@ -7,7 +7,7 @@
 | Venue | Journal of Empirical Legal Studies 22(2), 216–242 (2025), DOI 10.1111/jels.12413 (per Crossref, licence CC BY-NC 4.0); also arXiv:2405.20362v1 |
 | Theme | Legal NLP and legal QA |
 | Type | peer-reviewed paper (journal); file is the preprint |
-| Landing page | <https://arxiv.org/abs/2405.20362>: checked 2026-12-13 with Playwright: HTTP 200, title and six authors match. Journal page <https://doi.org/10.1111/jels.12413> → onlinelibrary.wiley.com: BLOCKED (Cloudflare "Just a moment…", HTTP 403, checked 2026-12-14). Journal metadata was verified through Crossref. |
+| Landing page | <https://arxiv.org/abs/2405.20362>: checked 2026-12-13: HTTP 200, title and six authors match. Journal page <https://doi.org/10.1111/jels.12413> → onlinelibrary.wiley.com: HTTP 403, checked 2026-12-14. Journal metadata was verified through Crossref. |
 | Downloaded from | <https://arxiv.org/pdf/2405.20362v1> (only arXiv version) |
 | File | `63-magesh-2025-legal-hallucinations/legal-hallucinations.pdf` (38 pages) |
 | Code / data | none found. The arXiv comment says "Our dataset, tool outputs, and labels will be made available upon publication"; I did not locate the release. |
@@ -24,6 +24,6 @@ The paper is the first preregistered evaluation of commercial RAG-based legal re
 
 ### Checks
 
-- "Journal of Empirical Legal Studies (verify)": confirmed through Crossref: JELS 22(2), 216–242, issued 2025-04-23, DOI 10.1111/jels.12413. The Wiley page itself was blocked. The file is arXiv v1 (May 2024), whose comment says it already includes the Westlaw AI-AR evaluation. The journal version may differ in numbers and wording, which I did not check.
+- "Journal of Empirical Legal Studies (verify)": confirmed through Crossref: JELS 22(2), 216–242, issued 2025-04-23, DOI 10.1111/jels.12413. The Wiley page itself returned HTTP 403. The file is arXiv v1 (May 2024), whose comment says it already includes the Westlaw AI-AR evaluation. The journal version may differ in numbers and wording, which I did not check.
 - Authors: confirmed (six, Magesh first).
 - Internal inconsistency in the arXiv text: Westlaw accuracy is 42% on p. 3 and in Fig. 4 but 41% on p. 13; Practical Law is 20% in the figure and 19% on p. 13 (footnote 18 explains the latter).

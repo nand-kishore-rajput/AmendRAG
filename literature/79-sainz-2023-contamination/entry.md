@@ -7,7 +7,7 @@
 | Venue | Findings of the Association for Computational Linguistics: EMNLP 2023, pp. 10776–10787 |
 | Theme | Synthetic benchmarks and data contamination |
 | Type | peer-reviewed paper (position paper, Findings) |
-| Landing page | <https://aclanthology.org/2023.findings-emnlp.722/>: checked 2026-12-13 with Playwright: HTTP 200, title and all six authors match (the Anthology lists the second author as "Jon Campos"; the PDF and arXiv give "Jon Ander Campos"), Findings of EMNLP 2023, pages 10776–10787, DOI 10.18653/v1/2023.findings-emnlp.722. arXiv page <https://arxiv.org/abs/2310.18018> also checked (HTTP 200, same title and authors, only v1, 27 Oct 2023). |
+| Landing page | <https://aclanthology.org/2023.findings-emnlp.722/>: checked 2026-12-13: HTTP 200, title and all six authors match (the Anthology lists the second author as "Jon Campos"; the PDF and arXiv give "Jon Ander Campos"), Findings of EMNLP 2023, pages 10776–10787, DOI 10.18653/v1/2023.findings-emnlp.722. arXiv page <https://arxiv.org/abs/2310.18018> also checked (HTTP 200, same title and authors, only v1, 27 Oct 2023). |
 | Downloaded from | <https://aclanthology.org/2023.findings-emnlp.722.pdf> |
 | File | `79-sainz-2023-contamination/contamination.pdf` (12 pages) |
 | Code / data | LM Contamination Index (registry of contamination evidence, cited on p. 1): <https://hitz-zentroa.github.io/lm-contamination/> (opened 2026-12-14: HTTP 200, "LM Contamination Index") |

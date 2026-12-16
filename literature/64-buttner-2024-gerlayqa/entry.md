@@ -7,7 +7,7 @@
 | Venue | Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics (EACL 2024), Volume 1: Long Papers, pp. 2015–2027, St. Julian's, Malta. ACL Anthology 2024.eacl-long.122 |
 | Theme | Legal NLP and legal QA |
 | Type | peer-reviewed paper (with dataset) |
-| Landing page | <https://aclanthology.org/2024.eacl-long.122/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match; DOI 10.18653/v1/2024.eacl-long.122, pp. 2015–2027 |
+| Landing page | <https://aclanthology.org/2024.eacl-long.122/>: checked 2026-12-13: HTTP 200, title and authors match; DOI 10.18653/v1/2024.eacl-long.122, pp. 2015–2027 |
 | Downloaded from | <https://aclanthology.org/2024.eacl-long.122.pdf> |
 | File | `64-buttner-2024-gerlayqa/gerlayqa.pdf` (13 pages) |
 | Code / data | <https://github.com/trusthlt/eacl24-german-legal-questions> (opened 2026-12-13): `data/` holds GerLayQA.json, BGB train/dev/eval splits, `bgb.json` (BGB paragraphs as the retrieval collection), StGB and ZPO QA files, and an extended `bgb_eval_qa.json`. The repository's LICENSE file is Apache-2.0. The README states no separate data licence. It says the authors "do not claim ownership or hold any copyrights over the data", that the data is "strictly for non-commercial, scientific research purposes", and that commercial use "is expressly prohibited". |

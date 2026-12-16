@@ -7,7 +7,7 @@
 | Venue | ICLR 2023 (the PDF header reads "Published as a conference paper at ICLR 2023") |
 | Theme | Agentic retrieval (foundation) |
 | Type | Peer-reviewed paper |
-| Landing page | <https://arxiv.org/abs/2210.03629>: checked 2026-12-13 with Playwright: HTTP 200, title and all seven authors match. The OpenReview forum <https://openreview.net/forum?id=WE_vluYUL-X> returned a "Verifying your browser" page (BLOCKED for the headless browser). |
+| Landing page | <https://arxiv.org/abs/2210.03629>: checked 2026-12-13: HTTP 200, title and all seven authors match. The OpenReview forum <https://openreview.net/forum?id=WE_vluYUL-X> showed a "Verifying your browser" page and could not be checked. |
 | Downloaded from | <https://arxiv.org/pdf/2210.03629v3> |
 | File | `15-yao-2023-react/react.pdf` (33 pages, incl. appendices) |
 | Code / data | <https://react-lm.github.io/> (project page, loads; links code) |

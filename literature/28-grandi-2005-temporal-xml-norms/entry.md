@@ -7,7 +7,7 @@
 | Venue | Data & Knowledge Engineering 54(3), pp. 327–354 (Elsevier) |
 | Theme | Models of legal change and time |
 | Type | peer-reviewed paper (journal article) |
-| Landing page | <https://doi.org/10.1016/j.datak.2004.11.002>: checked 2026-12-13 with Playwright: resolves to linkinghub.elsevier.com (HTTP 200), but ScienceDirect served an error page ("There was a problem providing the content you requested"), which blocks automated browsers, so the publisher page could not be read. Title, the three authors, volume 54(3) and the DOI are confirmed by the first author's publication list (<https://www-db.disi.unibo.it/people/fgrandi/papers/pubs.html>) and by DBLP (journals/dke/GrandiMT05, seen in search results; dblp.org returned a bot block). Pages 327–354 come from DBLP; the author's list has a typo ("pp. 327-254"). |
+| Landing page | <https://doi.org/10.1016/j.datak.2004.11.002>: checked 2026-12-13: resolves to linkinghub.elsevier.com (HTTP 200), but ScienceDirect served an error page ("There was a problem providing the content you requested"), so the publisher page could not be read. Title, the three authors, volume 54(3) and the DOI are confirmed by the first author's publication list (<https://www-db.disi.unibo.it/people/fgrandi/papers/pubs.html>) and by DBLP (journals/dke/GrandiMT05, seen in search results; the dblp.org page did not load). Pages 327–354 come from DBLP; the author's list has a typo ("pp. 327-254"). |
 | Downloaded from | <https://www-db.disi.unibo.it/people/fgrandi/papers/DKE-TNorm.pdf> (author's preprint, linked from the author's publication list) |
 | File | `28-grandi-2005-temporal-xml-norms/temporal-xml-norms.pdf` (33 pages) |
 | Code / data | none found |

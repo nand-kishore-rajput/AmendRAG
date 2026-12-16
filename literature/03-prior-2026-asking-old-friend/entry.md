@@ -7,7 +7,7 @@
 | Venue | ICAIL 2026 (International Conference on Artificial Intelligence and Law, June 8–12, Singapore, ACM), per the PDF running header and the arXiv comment ("Accepted as full paper at ICAIL 2026. Nominated for the Best Paper Award") |
 | Theme | Version- and time-aware RAG |
 | Type | peer-reviewed paper (with benchmark) |
-| Landing page | <https://arxiv.org/abs/2605.23497>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. v1 22 May 2026; v2 25 Sep 2026 |
+| Landing page | <https://arxiv.org/abs/2605.23497>: checked 2026-12-13: HTTP 200, title and authors match. v1 22 May 2026; v2 25 Sep 2026 |
 | Downloaded from | <https://arxiv.org/pdf/2605.23497v2> |
 | File | `03-prior-2026-asking-old-friend/asking-old-friend.pdf` (10 pages) |
 | Code / data | <https://github.com/TUMLegalTech/temporal_bias> (opened 2026-12-13): `qa_set.xlsx` (the 312 QA pairs) and `Prompts/`. No LICENSE file and no licence in the sidebar, so reuse terms are unclear. The README says BauGB rows 19–35 duplicate rows 2–18 and that removing them leaves 295 distinct questions. Statute versions are not included; they come from buzer.de, a private site of unofficial consolidated versions. |

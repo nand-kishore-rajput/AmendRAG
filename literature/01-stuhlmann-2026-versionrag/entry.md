@@ -7,7 +7,7 @@
 | Venue | Preprint (arXiv); accepted to Findings of EACL 2027 per the arXiv comment |
 | Theme | Version- and time-aware RAG |
 | Type | Preprint (accepted conference paper) |
-| Landing page | <https://arxiv.org/abs/2510.08109>: checked 2026-12-13 with Playwright: HTTP 200, title matches. v2 has five authors, while the proposal cites three (v1). |
+| Landing page | <https://arxiv.org/abs/2510.08109>: checked 2026-12-13: HTTP 200, title matches. v2 has five authors, while the proposal cites three (v1). |
 | Downloaded from | <https://arxiv.org/pdf/2510.08109v2> and <https://arxiv.org/pdf/2510.08109v1> |
 | File | `01-stuhlmann-2026-versionrag/versionrag-v2.pdf` (28 pages); `versionrag-v1.pdf` (25 pages, the version the proposal cites) |
 | Code / data | <https://github.com/jofulab/versionrag> (loads); <https://huggingface.co/VersionRAG> (loads). The legal data is Crown copyright, released under the Open Government Licence v3.0. |

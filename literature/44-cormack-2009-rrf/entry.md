@@ -7,7 +7,7 @@
 | Venue | Proceedings of the 32nd International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR '09), Boston, pp. 758–759 (short paper / poster, 2 pages) |
 | Theme | Sparse, dense and hybrid retrieval |
 | Type | peer-reviewed paper (2-page short paper) |
-| Landing page | <https://doi.org/10.1145/1571941.1572114>: checked 2026-12-13 with Playwright: HTTP 403, Cloudflare "Just a moment..." bot check on dl.acm.org (BLOCKED). Title, three authors, proceedings title and pages 758–759 confirmed through Crossref (api.crossref.org/works/10.1145/1571941.1572114) |
+| Landing page | <https://doi.org/10.1145/1571941.1572114>: checked 2026-12-13: HTTP 403 on dl.acm.org. Title, three authors, proceedings title and pages 758–759 confirmed through Crossref (api.crossref.org/works/10.1145/1571941.1572114) |
 | Downloaded from | <https://cormack.uwaterloo.ca/cormacksigir09-rrf.pdf> (first author's own home page at the University of Waterloo; the old URL plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf redirects there) |
 | File | `44-cormack-2009-rrf/rrf.pdf` (2 pages, author's copy with the SIGIR'09 copyright block but no proceedings page numbers) |
 | Code / data | none |
@@ -24,4 +24,4 @@ The authors look for an unsupervised way to combine rankings from several retrie
 
 ### Checks
 
-Citation confirmed through Crossref and the PDF: three authors, SIGIR 2009, DOI 10.1145/1571941.1572114, pages 758–759. The proposal's reason ("the fusion method in the hybrid baseline") fits the paper. Access: ACM DL BLOCKED by Cloudflare for the helper; the copy used is the first author's self-hosted PDF. The PDF lists Büttcher's affiliation as "Google, Redmond, WA", while Crossref says "Google, Mountain View, CA"; this does not affect the citation.
+Citation confirmed through Crossref and the PDF: three authors, SIGIR 2009, DOI 10.1145/1571941.1572114, pages 758–759. The proposal's reason ("the fusion method in the hybrid baseline") fits the paper. Access: the ACM DL page was not accessible (HTTP 403); the copy used is the first author's self-hosted PDF. The PDF lists Büttcher's affiliation as "Google, Redmond, WA", while Crossref says "Google, Mountain View, CA"; this does not affect the citation.

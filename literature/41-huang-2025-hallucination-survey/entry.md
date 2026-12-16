@@ -7,7 +7,7 @@
 | Venue | ACM Transactions on Information Systems 43(2), pp. 1–55, DOI 10.1145/3703155; arXiv comment "Accepted by ACM Transactions on Information Systems (TOIS)" |
 | Theme | Foundations: LLMs and RAG |
 | Type | survey (peer-reviewed journal article) |
-| Landing page | <https://arxiv.org/abs/2311.05232>: checked 2026-12-13 with Playwright: HTTP 200, title and all 11 authors match; latest v2 (19 Nov 2024); related DOI 10.1145/3703155. Journal volume, issue and pages taken from Crossref (api.crossref.org/works/10.1145/3703155); the ACM DL page itself was not opened (dl.acm.org shows a Cloudflare check to the helper) |
+| Landing page | <https://arxiv.org/abs/2311.05232>: checked 2026-12-13: HTTP 200, title and all 11 authors match; latest v2 (19 Nov 2024); related DOI 10.1145/3703155. Journal volume, issue and pages taken from Crossref (api.crossref.org/works/10.1145/3703155); the ACM DL page itself was not opened (dl.acm.org returned HTTP 403) |
 | Downloaded from | <https://arxiv.org/pdf/2311.05232v2> |
 | File | `41-huang-2025-hallucination-survey/hallucination-survey.pdf` (58 pages, arXiv v2 in ACM TOIS format) |
 | Code / data | none found in the PDF |
@@ -24,4 +24,4 @@ The survey proposes a taxonomy that splits LLM hallucination into *factuality* h
 
 ### Checks
 
-Venue and year verified: ACM TOIS, volume 43, issue 2, pages 1–55, published online 24 January 2025 (Crossref), so "ACM Transactions on Information Systems (2025)" is correct. The arXiv v2 PDF carries a placeholder ACM footer ("Vol. 1, No. 1, Article 1, January 2024", p. 1); do not cite those numbers. The article number could not be verified (not in the Crossref record I read, and the ACM page is behind a bot check).
+Venue and year verified: ACM TOIS, volume 43, issue 2, pages 1–55, published online 24 January 2025 (Crossref), so "ACM Transactions on Information Systems (2025)" is correct. The arXiv v2 PDF carries a placeholder ACM footer ("Vol. 1, No. 1, Article 1, January 2024", p. 1); do not cite those numbers. The article number could not be verified (not in the Crossref record, and the ACM page was not accessible).

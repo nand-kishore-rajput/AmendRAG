@@ -7,7 +7,7 @@
 | Venue | preprint (arXiv); arXiv comment "Ongoing Work"; no journal reference |
 | Theme | Foundations: LLMs and RAG |
 | Type | survey (preprint) |
-| Landing page | <https://arxiv.org/abs/2312.10997>: checked 2026-12-13 with Playwright: HTTP 200, title and all 10 authors match; latest version v5 (27 Mar 2024) |
+| Landing page | <https://arxiv.org/abs/2312.10997>: checked 2026-12-13: HTTP 200, title and all 10 authors match; latest version v5 (27 Mar 2024) |
 | Downloaded from | <https://arxiv.org/pdf/2312.10997v5> |
 | File | `40-gao-2024-rag-survey/rag-survey.pdf` (21 pages, arXiv v5) |
 | Code / data | <https://github.com/Tongji-KGLLM/RAG-Survey> (resource list named in footnote 1, p. 1; HTTP 200 on 2026-12-13) |

@@ -7,7 +7,7 @@
 | Venue | arXiv preprint (v5, 11 Sep 2025). A 6-page version appears in *Legal Knowledge and Information Systems (JURIX 2025)*, Frontiers in Artificial Intelligence and Applications vol. 416, IOS Press, pp. 282–287, DOI 10.3233/FAIA251598, under a slightly different title: "… A Hierarchical, Temporal, and Deterministic Approach" |
 | Theme | Version- and time-aware RAG |
 | Type | preprint (extended version of a peer-reviewed short paper); conceptual framework |
-| Landing page | <https://arxiv.org/abs/2505.00039>: checked 2026-12-13 with Playwright: HTTP 200, title and author match. JURIX page <https://doi.org/10.3233/FAIA251598> → ebooks.iospress.nl: HTTP 200, title differs ("Hierarchical" instead of "Structural") |
+| Landing page | <https://arxiv.org/abs/2505.00039>: checked 2026-12-13: HTTP 200, title and author match. JURIX page <https://doi.org/10.3233/FAIA251598> → ebooks.iospress.nl: HTTP 200, title differs ("Hierarchical" instead of "Structural") |
 | Downloaded from | <https://arxiv.org/pdf/2505.00039v5> |
 | File | `05-demartim-2025-sat-graph-rag/sat-graph-rag.pdf` (22 pages) |
 | Code / data | None found for this paper; v5 describes only a "conceptual architecture" (arXiv comment). The follow-up API specification is at <https://github.com/hmartim/sat-graph-api> (MIT; see entry 06). arXiv licence CC BY 4.0. |

@@ -7,7 +7,7 @@
 | Venue | Communications of the ACM 64(12), pp. 86–92 (December 2021); downloaded file is arXiv v8, which says "Published in CACM in December, 2021" |
 | Theme | Synthetic benchmarks and data contamination |
 | Type | peer-reviewed paper (journal article) |
-| Landing page | <https://arxiv.org/abs/1803.09010>: checked 2026-12-13 with Playwright: HTTP 200, title and all seven authors match; latest version v8 (1 Dec 2021); comment "Published in CACM in December, 2021". The CACM DOI page <https://doi.org/10.1145/3458723> was BLOCKED (redirects to dl.acm.org, HTTP 403, Cloudflare "Just a moment…"); journal, volume 64, issue 12, pages 86–92 and authors were confirmed through the Crossref API instead. |
+| Landing page | <https://arxiv.org/abs/1803.09010>: checked 2026-12-13: HTTP 200, title and all seven authors match; latest version v8 (1 Dec 2021); comment "Published in CACM in December, 2021". The CACM DOI page <https://doi.org/10.1145/3458723> was not accessible (redirects to dl.acm.org, HTTP 403); journal, volume 64, issue 12, pages 86–92 and authors were confirmed through the Crossref API instead. |
 | Downloaded from | <https://arxiv.org/pdf/1803.09010v8> |
 | File | `80-gebru-2021-datasheets/datasheets.pdf` (18 pages) |
 | Code / data | none (the paper is a question template; an example datasheet for the Pang and Lee polarity dataset is in the appendix, pp. 14–18) |
@@ -24,4 +24,4 @@ The paper proposes that every dataset ship with a "datasheet", by analogy with e
 
 ### Checks
 
-Citation confirmed: Communications of the ACM 64(12), December 2021, pp. 86–92 (pages added via Crossref), DOI 10.1145/3458723. "Gebru, T., et al." expands to the seven authors above. The downloaded file is arXiv v8 (the latest), which is the CACM-era version but not the CACM typeset version; page numbers in this entry refer to the arXiv PDF. The ACM Digital Library page could not be opened by the checker (Cloudflare), so the CACM version itself was not inspected. No issues with the stated reason for inclusion.
+Citation confirmed: Communications of the ACM 64(12), December 2021, pp. 86–92 (pages added via Crossref), DOI 10.1145/3458723. "Gebru, T., et al." expands to the seven authors above. The downloaded file is arXiv v8 (the latest), which is the CACM-era version but not the CACM typeset version; page numbers in this entry refer to the arXiv PDF. The ACM Digital Library page could not be opened (HTTP 403), so the CACM version itself was not inspected. No issues with the stated reason for inclusion.

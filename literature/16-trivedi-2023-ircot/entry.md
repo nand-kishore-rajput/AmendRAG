@@ -7,7 +7,7 @@
 | Venue | Proceedings of the 61st Annual Meeting of the ACL (Volume 1: Long Papers), pp. 10014–10037 |
 | Theme | Agentic retrieval (foundation) |
 | Type | Peer-reviewed paper |
-| Landing page | <https://aclanthology.org/2023.acl-long.557/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match; DOI 10.18653/v1/2023.acl-long.557 |
+| Landing page | <https://aclanthology.org/2023.acl-long.557/>: checked 2026-12-13: HTTP 200, title and authors match; DOI 10.18653/v1/2023.acl-long.557 |
 | Downloaded from | <https://aclanthology.org/2023.acl-long.557.pdf> |
 | File | `16-trivedi-2023-ircot/ircot.pdf` (24 pages) |
 | Code / data | <https://github.com/stonybrooknlp/ircot> (loads) |

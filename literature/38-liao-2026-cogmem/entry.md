@@ -7,7 +7,7 @@
 | Venue | Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026), main conference, pp. 23325–23345, ACL |
 | Theme | Temporal memory and knowledge graphs (contrast only) |
 | Type | peer-reviewed paper |
-| Landing page | <https://aclanthology.org/2026.emnlp-main.1014/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match |
+| Landing page | <https://aclanthology.org/2026.emnlp-main.1014/>: checked 2026-12-13: HTTP 200, title and authors match |
 | Downloaded from | <https://aclanthology.org/2026.emnlp-main.1014.pdf> |
 | File | `38-liao-2026-cogmem/cogmem.pdf` (21 pages) |
 | Code / data | Code: <https://github.com/Silent-Rain02/CogMem> (from the abstract; checked via the GitHub API on 2026-12-13: public, MIT, last push 2026-11-16). Benchmarks: LoCoMo and LongMemEval. |

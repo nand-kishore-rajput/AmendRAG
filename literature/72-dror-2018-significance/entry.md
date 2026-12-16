@@ -7,7 +7,7 @@
 | Venue | Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (ACL 2018), Volume 1: Long Papers, pp. 1383–1392 |
 | Theme | Significance, power and annotator agreement |
 | Type | peer-reviewed paper (position/survey paper) |
-| Landing page | <https://aclanthology.org/P18-1128/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. DOI 10.18653/v1/P18-1128. |
+| Landing page | <https://aclanthology.org/P18-1128/>: checked 2026-12-13: HTTP 200, title and authors match. DOI 10.18653/v1/P18-1128. |
 | Downloaded from | <https://aclanthology.org/P18-1128.pdf> |
 | File | `72-dror-2018-significance/significance.pdf` (10 pages) |
 | Code / data | <https://github.com/rtmdrr/testSignificanceNLP> (implementations of the tests; opened, HTTP 200) |

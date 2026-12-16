@@ -7,7 +7,7 @@
 | Venue | Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (ACL 2022), Volume 1: Long Papers, pp. 3627–3637, Dublin |
 | Theme | Conditional answers and abstention |
 | Type | peer-reviewed paper (benchmark) |
-| Landing page | <https://aclanthology.org/2022.acl-long.253/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2110.06884> (HTTP 200, only v1, 13 Oct 2021, no venue comment) |
+| Landing page | <https://aclanthology.org/2022.acl-long.253/>: checked 2026-12-13: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2110.06884> (HTTP 200, only v1, 13 Oct 2021, no venue comment) |
 | Downloaded from | <https://aclanthology.org/2022.acl-long.253.pdf> |
 | File | `50-sun-2022-conditionalqa/conditionalqa.pdf` (11 pages) |
 | Code / data | <https://haitian-sun.github.io/conditionalqa/> (opened, HTTP 200, "ConditionalQA Homepage") |

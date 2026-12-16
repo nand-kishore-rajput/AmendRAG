@@ -7,7 +7,7 @@
 | Venue | Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics: System Demonstrations (EACL 2024 Demos), pp. 150–158; preprint arXiv:2309.15217 (v2, 28 Apr 2025) |
 | Theme | Attribution evaluation and LLM-as-judge |
 | Type | peer-reviewed paper (system demonstration) |
-| Landing page | <https://aclanthology.org/2024.eacl-demo.16/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match (Anthology title casing "RAGAs"). DOI 10.18653/v1/2024.eacl-demo.16. arXiv page <https://arxiv.org/abs/2309.15217> also HTTP 200. |
+| Landing page | <https://aclanthology.org/2024.eacl-demo.16/>: checked 2026-12-13: HTTP 200, title and authors match (Anthology title casing "RAGAs"). DOI 10.18653/v1/2024.eacl-demo.16. arXiv page <https://arxiv.org/abs/2309.15217> also HTTP 200. |
 | Downloaded from | <https://aclanthology.org/2024.eacl-demo.16.pdf> |
 | File | `69-es-2024-ragas/ragas.pdf` (9 pages) |
 | Code / data | <https://github.com/explodinggradients/ragas> (opened; now redirects to <https://github.com/vibrantlabsai/ragas>); WikiEval dataset <https://huggingface.co/datasets/explodinggradients/WikiEval> (opened; redirects to `vibrantlabsai/WikiEval`) |

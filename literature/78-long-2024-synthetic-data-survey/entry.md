@@ -7,7 +7,7 @@
 | Venue | Findings of the Association for Computational Linguistics: ACL 2024 (Bangkok), pp. 11065–11082 |
 | Theme | Synthetic benchmarks and data contamination |
 | Type | survey (peer-reviewed, Findings) |
-| Landing page | <https://aclanthology.org/2024.findings-acl.658/>: checked 2026-12-13 with Playwright: HTTP 200, title and all seven authors match, Findings of ACL 2024, pages 11065–11082, DOI 10.18653/v1/2024.findings-acl.658. arXiv page <https://arxiv.org/abs/2406.15126> also checked (HTTP 200, same title and authors, only v1, 14 Jun 2024). |
+| Landing page | <https://aclanthology.org/2024.findings-acl.658/>: checked 2026-12-13: HTTP 200, title and all seven authors match, Findings of ACL 2024, pages 11065–11082, DOI 10.18653/v1/2024.findings-acl.658. arXiv page <https://arxiv.org/abs/2406.15126> also checked (HTTP 200, same title and authors, only v1, 14 Jun 2024). |
 | Downloaded from | <https://aclanthology.org/2024.findings-acl.658.pdf> |
 | File | `78-long-2024-synthetic-data-survey/synthetic-data-survey.pdf` (18 pages) |
 | Code / data | none found (the paper links no repository) |

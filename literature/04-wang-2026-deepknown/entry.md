@@ -7,7 +7,7 @@
 | Venue | preprint (arXiv). The PDF uses the AAAI template with a "Copyright © 2027, AAAI" line, but neither the PDF nor the arXiv comment ("9 pages, 1 figure, 3 tables") states an acceptance |
 | Theme | Version- and time-aware RAG |
 | Type | preprint (deployed system + benchmark) |
-| Landing page | <https://arxiv.org/abs/2609.18769>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match (v1, 16 Sep 2026) |
+| Landing page | <https://arxiv.org/abs/2609.18769>: checked 2026-12-13: HTTP 200, title and authors match (v1, 16 Sep 2026) |
 | Downloaded from | <https://arxiv.org/pdf/2609.18769v1> |
 | File | `04-wang-2026-deepknown/deepknown.pdf` (9 pages) |
 | Code / data | <https://github.com/ASI2030/normative-qa-benchmark> (opened 2026-12-13): the 460-question Chinese benchmark (`data/questions.json`), the 200-question subset, per-question answers, scores and judge rationales for both systems, and the scripts `make_subset.py` and `reproduce_200.py`. Licence per README: question set and records CC BY 4.0, scripts MIT. The ~73,000-document corpus and the DeepKnown system are not released; DeepKnown is a commercial service (<https://yun.dknowc.cn/wlcb/dknowc-chat/>). |

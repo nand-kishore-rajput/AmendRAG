@@ -7,7 +7,7 @@
 | Venue | Transactions of the Association for Computational Linguistics, vol. 12, pp. 157–173 (published 2/2024) |
 | Theme | Long-context LLMs vs. RAG |
 | Type | peer-reviewed paper (journal) |
-| Landing page | <https://aclanthology.org/2024.tacl-1.9/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2307.03172> (HTTP 200, latest v3, 20 Nov 2023; comment "Accepted for publication in … TACL, 2023") |
+| Landing page | <https://aclanthology.org/2024.tacl-1.9/>: checked 2026-12-13: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2307.03172> (HTTP 200, latest v3, 20 Nov 2023; comment "Accepted for publication in … TACL, 2023") |
 | Downloaded from | <https://aclanthology.org/2024.tacl-1.9.pdf> |
 | File | `55-liu-2024-lost-in-the-middle/lost-in-the-middle.pdf` (17 pages) |
 | Code / data | The paper points to nelsonliu.me/papers/lost-in-the-middle (not opened); the code repository <https://github.com/nelson-liu/lost-in-the-middle> was opened (HTTP 200, "Code and data for 'Lost in the Middle …'") |

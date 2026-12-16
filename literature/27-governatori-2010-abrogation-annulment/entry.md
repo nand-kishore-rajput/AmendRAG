@@ -7,7 +7,7 @@
 | Venue | Logic Journal of the IGPL 18(1), pp. 157–194 (Oxford University Press) |
 | Theme | Models of legal change and time |
 | Type | peer-reviewed paper (journal article) |
-| Landing page | <https://doi.org/10.1093/jigpal/jzp075>: checked 2026-12-13 with Playwright: BLOCKED (redirects to academic.oup.com, HTTP 403, Cloudflare "Just a moment…" page), so title and authors could not be confirmed on the publisher page. Volume 18(1), pages 157–194 and the DOI are confirmed by the first author's publication list (<http://www.governatori.net/publications.html>) and by DBLP (journals/igpl/GovernatoriR10, seen in search results; dblp.org itself returned a bot block). |
+| Landing page | <https://doi.org/10.1093/jigpal/jzp075>: checked 2026-12-13: not accessible (redirects to academic.oup.com, HTTP 403), so title and authors could not be confirmed on the publisher page. Volume 18(1), pages 157–194 and the DOI are confirmed by the first author's publication list (<http://www.governatori.net/publications.html>) and by DBLP (journals/igpl/GovernatoriR10, seen in search results; the dblp.org page did not load). |
 | Downloaded from | <http://www.governatori.net/papers/2010/igpl10normchange.pdf> (author's preprint, linked from the author's publication list) |
 | File | `27-governatori-2010-abrogation-annulment/abrogation-annulment.pdf` (41 pages) |
 | Code / data | none found |
@@ -24,4 +24,4 @@ The paper asks how to represent two kinds of norm removal in Defeasible Logic: a
 
 ### Checks
 
-The proposal's description ("formalises abrogation vs. annulment") is confirmed. Citation details (authors, Logic Journal of the IGPL 18(1):157–194, 2010, DOI 10.1093/jigpal/jzp075) agree with the author's list and DBLP. The downloaded file is the authors' preprint; its first page states "This is the preprint version of the article … accepted for publication in the Logic Journal of the IGLP [sic] © Oxford University Press, 2010" (p. 1), so its page numbers (1–41) differ from the journal's 157–194. Access: the publisher page is behind a Cloudflare check for automated browsers and is paywalled; use the university library via the DOI for the version of record.
+The proposal's description ("formalises abrogation vs. annulment") is confirmed. Citation details (authors, Logic Journal of the IGPL 18(1):157–194, 2010, DOI 10.1093/jigpal/jzp075) agree with the author's list and DBLP. The downloaded file is the authors' preprint; its first page states "This is the preprint version of the article … accepted for publication in the Logic Journal of the IGLP [sic] © Oxford University Press, 2010" (p. 1), so its page numbers (1–41) differ from the journal's 157–194. Access: the publisher page is paywalled; use the university library via the DOI for the version of record.

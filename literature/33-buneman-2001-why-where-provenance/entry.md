@@ -7,7 +7,7 @@
 | Venue | Database Theory — ICDT 2001 (8th International Conference on Database Theory), LNCS 1973, pp. 316–330. Springer |
 | Theme | Temporal data and provenance |
 | Type | peer-reviewed paper |
-| Landing page | <https://doi.org/10.1007/3-540-44503-X_20>: checked 2026-12-13 with Playwright: HTTP 200 (Springer Nature Link), title, authors, ICDT 2001 and pages 316–330 match. Note: Springer's metadata lists the third author as "Wang-Chiew, Tan" (given and family name swapped) |
+| Landing page | <https://doi.org/10.1007/3-540-44503-X_20>: checked 2026-12-13: HTTP 200 (Springer Nature Link), title, authors, ICDT 2001 and pages 316–330 match. Note: Springer's metadata lists the third author as "Wang-Chiew, Tan" (given and family name swapped) |
 | Downloaded from | <https://homepages.inf.ed.ac.uk/opb/papers/ICDT2001.pdf> (Peter Buneman's own publication list, University of Edinburgh) |
 | File | `33-buneman-2001-why-where-provenance/why-where-provenance.pdf` (15 pages, authors' version with its own page numbers 1–15) |
 | Code / data | none |

@@ -7,7 +7,7 @@
 | Venue | RuleML 2013 (Theory, Practice, and Applications of Rules on the Web), L. Morgenstern et al. (eds.), LNCS 8035, pp. 13–18, Springer (tutorial paper) |
 | Theme | Models of legal change and time |
 | Type | peer-reviewed paper (6-page tutorial) |
-| Landing page | <https://doi.org/10.1007/978-3-642-39617-5_4> → <https://link.springer.com/chapter/10.1007/978-3-642-39617-5_4>: checked 2026-12-13 with Playwright: HTTP 200, title and all six authors match, pp. 13–18 |
+| Landing page | <https://doi.org/10.1007/978-3-642-39617-5_4> → <https://link.springer.com/chapter/10.1007/978-3-642-39617-5_4>: checked 2026-12-13: HTTP 200, title and all six authors match, pp. 13–18 |
 | Downloaded from | <https://link.springer.com/content/pdf/10.1007/978-3-642-39617-5_4.pdf>. This is the publisher PDF, fetched 2026-12-14 through the University of Kaiserslautern library subscription. It is not open access. |
 | File | `29-athan-2013-legalruleml/legalruleml.pdf` (6 pages, licensed publisher copy) |
 | Code / data | The OASIS LegalRuleML Core Specification is the standard this tutorial introduces (not opened here). |

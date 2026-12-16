@@ -7,7 +7,7 @@
 | Venue | preprint (arXiv); no venue in the arXiv comment or journal reference. v2 reads like an anonymised submission draft. |
 | Theme | Legal NLP and legal QA |
 | Type | survey (preprint) |
-| Landing page | <https://arxiv.org/abs/2302.12039>: checked 2026-12-13 with Playwright: HTTP 200, title matches. Author list differs from the citation: v2 lists Hartung first and adds Jerrold Soh. <https://arxiv.org/abs/2302.12039v1> (HTTP 200) lists Daniel Martin Katz, Dirk Hartung, Lauritz Gerlach, Abhik Jana, Michael J. Bommarito II, matching the citation given. |
+| Landing page | <https://arxiv.org/abs/2302.12039>: checked 2026-12-13: HTTP 200, title matches. Author list differs from the citation: v2 lists Hartung first and adds Jerrold Soh. <https://arxiv.org/abs/2302.12039v1> (HTTP 200) lists Daniel Martin Katz, Dirk Hartung, Lauritz Gerlach, Abhik Jana, Michael J. Bommarito II, matching the citation given. |
 | Downloaded from | <https://arxiv.org/pdf/2302.12039v2> |
 | File | `61-hartung-2026-legal-nlp/legal-nlp.pdf` (15 pages) |
 | Code / data | Not opened. The paper's dataset link is a Google Drive folder for reviewers (p. 2), which Sec. 10 (p. 11) says holds full-text PDFs to be treated as confidential, "only for peer review purposes". The final Zenodo/GitHub links are hidden for anonymisation. |

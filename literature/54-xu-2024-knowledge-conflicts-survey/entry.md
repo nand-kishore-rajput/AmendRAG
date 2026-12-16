@@ -7,7 +7,7 @@
 | Venue | Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP 2024), pp. 8541–8565, Miami |
 | Theme | Knowledge conflicts and outdated context |
 | Type | survey (peer-reviewed conference paper) |
-| Landing page | <https://aclanthology.org/2024.emnlp-main.486/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2403.08319> (HTTP 200, latest v2, 22 Jun 2024; same seven authors; no venue in the arXiv comment) |
+| Landing page | <https://aclanthology.org/2024.emnlp-main.486/>: checked 2026-12-13: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2403.08319> (HTTP 200, latest v2, 22 Jun 2024; same seven authors; no venue in the arXiv comment) |
 | Downloaded from | <https://aclanthology.org/2024.emnlp-main.486.pdf> |
 | File | `54-xu-2024-knowledge-conflicts-survey/knowledge-conflicts-survey.pdf` (25 pages) |
 | Code / data | Paper list: <https://github.com/pillowsofwind/Knowledge-Conflicts-Survey> (opened, HTTP 200, "[EMNLP 2024] The official GitHub repo …") |

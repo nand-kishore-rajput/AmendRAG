@@ -7,7 +7,7 @@
 | Venue | Preprint (arXiv); no venue given |
 | Theme | Agentic retrieval (survey) |
 | Type | Survey (preprint) |
-| Landing page | <https://arxiv.org/abs/2501.09136>: checked 2026-12-13 with Playwright: HTTP 200, title and five authors match. Versions: v1 15 Jan 2025, v2 3 Feb 2025, v3 4 Feb 2025, v4 1 Apr 2026 (latest). |
+| Landing page | <https://arxiv.org/abs/2501.09136>: checked 2026-12-13: HTTP 200, title and five authors match. Versions: v1 15 Jan 2025, v2 3 Feb 2025, v3 4 Feb 2025, v4 1 Apr 2026 (latest). |
 | Downloaded from | <https://arxiv.org/pdf/2501.09136v4> |
 | File | `18-singh-2025-agentic-rag-survey/agentic-rag-survey.pdf` (42 pages, v4) |
 | Code / data | <https://github.com/asinghcsu/AgenticRAG-Survey> (loads; reading list) |

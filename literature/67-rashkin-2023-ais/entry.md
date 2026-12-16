@@ -7,7 +7,7 @@
 | Venue | Computational Linguistics 49(4), pp. 777–840 (MIT Press); earlier preprint arXiv:2112.12870 (v2, Aug 2022) |
 | Theme | Attribution evaluation and LLM-as-judge |
 | Type | peer-reviewed paper (journal article) |
-| Landing page | <https://aclanthology.org/2023.cl-4.2/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. DOI 10.1162/coli_a_00486. arXiv page <https://arxiv.org/abs/2112.12870> also HTTP 200, same 10 authors. |
+| Landing page | <https://aclanthology.org/2023.cl-4.2/>: checked 2026-12-13: HTTP 200, title and authors match. DOI 10.1162/coli_a_00486. arXiv page <https://arxiv.org/abs/2112.12870> also HTTP 200, same 10 authors. |
 | Downloaded from | <https://aclanthology.org/2023.cl-4.2.pdf> |
 | File | `67-rashkin-2023-ais/ais.pdf` (64 pages) |
 | Code / data | <https://github.com/google-research-datasets/AIS> (annotation guidelines and annotated data; opened, HTTP 200) |

@@ -7,7 +7,7 @@
 | Venue | ICML 2026 Workshop on AI for Law (AI4Law), Seoul (per the PDF footer and the arXiv comment) |
 | Theme | Benchmarks: which version applies |
 | Type | benchmark (workshop paper) |
-| Landing page | <https://arxiv.org/abs/2608.09393>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match (v1, 10 Aug 2026) |
+| Landing page | <https://arxiv.org/abs/2608.09393>: checked 2026-12-13: HTTP 200, title and authors match (v1, 10 Aug 2026) |
 | Downloaded from | <https://arxiv.org/pdf/2608.09393v1> |
 | File | `08-cymbler-2026-fiscalqa-pro/fiscalqa-pro.pdf` (13 pages) |
 | Code / data | <https://github.com/rosecymbler/fiscal-fr-bench> (opened 2026-12-13): code MIT (`LICENSE`); data CC BY 4.0 (`LICENSE-DATA`), with Légifrance/Judilibre Etalab 2.0 attribution. It includes the 32,436 article-version corpus (Parquet), 69,208 jurisprudence links, R3 (221 questions), R2 (43) and R4 (209) tracks with nuggets, and all model responses. Not released: the end-to-end Cprod retriever (proprietary encoder, index and code; App. D, p. 12). Released under the name "Fiscal-FR-Bench v0" (p. 5, footnote 3). |

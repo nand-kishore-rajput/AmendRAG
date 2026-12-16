@@ -7,7 +7,7 @@
 | Venue | preprint (arXiv); no journal reference or venue comment on arXiv |
 | Theme | LLM information extraction and structured output |
 | Type | preprint |
-| Landing page | <https://arxiv.org/abs/2307.09702>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match |
+| Landing page | <https://arxiv.org/abs/2307.09702>: checked 2026-12-13: HTTP 200, title and authors match |
 | Downloaded from | <https://arxiv.org/pdf/2307.09702v4> |
 | File | `59-willard-2023-guided-generation/guided-generation.pdf` (18 pages) |
 | Code / data | <https://github.com/dottxt-ai/outlines> (opened 2026-12-13): repository titled "Structured Outputs", 16.1k stars, actively maintained. The paper cites the older location `github.com/normal-computing/outlines` (p. 17). |

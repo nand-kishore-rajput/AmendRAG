@@ -7,7 +7,7 @@
 | Venue | Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing (EMNLP 2021), pp. 7371–7387 |
 | Theme | Temporal QA and temporal reasoning |
 | Type | peer-reviewed paper (benchmark) |
-| Landing page | <https://aclanthology.org/2021.emnlp-main.586/>: checked 2026-12-13 with Playwright: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2109.06157> (HTTP 200, only v1, 13 Sep 2021; comment "Accepted at EMNLP 2021") |
+| Landing page | <https://aclanthology.org/2021.emnlp-main.586/>: checked 2026-12-13: HTTP 200, title and authors match. Also checked <https://arxiv.org/abs/2109.06157> (HTTP 200, only v1, 13 Sep 2021; comment "Accepted at EMNLP 2021") |
 | Downloaded from | <https://aclanthology.org/2021.emnlp-main.586.pdf> |
 | File | `47-zhang-2021-situatedqa/situatedqa.pdf` (17 pages) |
 | Code / data | <https://situatedqa.github.io/> (opened, HTTP 200, project page with data, code and datasheet) |
