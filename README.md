@@ -10,7 +10,7 @@ The repository holds the thesis proposal, the literature review and the document
 |---|---|
 | Thesis proposal | Written; updated with the literature findings on 2026-12-14. The supervisor's comments of late November 2026 are not yet applied |
 | Literature review | 80 papers checked against their full text (2026-12-14) |
-| Page-by-page paper summaries | Papers 01 to 10 |
+| Page-by-page paper summaries | Papers 01 to 20 |
 | Thesis focus | Recommendation written (2026-12-15), to be discussed with the supervisor |
 | Prototype and benchmark | Not started |
 
